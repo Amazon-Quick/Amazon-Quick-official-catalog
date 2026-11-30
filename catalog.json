@@ -39,7 +39,8 @@
           "path": "plugins/aws-quick/quick-builder-kit",
           "type": "plugin",
           "id": "8bf602e7-972f-4f69-9959-e0bbe3fc0092",
-          "checksum": "sha256:585bf2aef1cdf8f22b6a25a20559966b20fcffc16638d02f8c7fe1b81deada0d"
+          "checksum": "sha256:585bf2aef1cdf8f22b6a25a20559966b20fcffc16638d02f8c7fe1b81deada0d",
+          "priority": 85
         }
       ]
     },
@@ -105,7 +106,8 @@
           "publisher_type": "THIRD_PARTY",
           "company": "Informatica",
           "id": "7734ce63-b63a-4ca7-be3d-e6c3963f5979",
-          "checksum": "sha256:1f6cf9ad0cc1168d3ee1a5e5df487d11f96a6c23d7374c4baedeccb3df101d22"
+          "checksum": "sha256:1f6cf9ad0cc1168d3ee1a5e5df487d11f96a6c23d7374c4baedeccb3df101d22",
+          "priority": 90
         },
         {
           "path": "skills/data-analytics/tableau-about",
@@ -170,7 +172,8 @@
           "company": "Salesforce",
           "id": "d1f22c92-a1cf-4679-a845-3cb5a4ea6f29",
           "checksum": "sha256:aad285c1a29189e3a29283d05323e8633b6b66ad4a5b575da49e429bdb8c97e3",
-          "partner": "tableau"
+          "partner": "tableau",
+          "priority": 75
         }
       ]
     },
@@ -207,7 +210,8 @@
           "path": "plugins/design/presentation-studio",
           "type": "plugin",
           "id": "2115775b-7a93-4057-950d-04d510930412",
-          "checksum": "sha256:a7e119db2043ea1981e646c9b9fb90c2dfc382347c78a62d53cf1ec89ec9de0a"
+          "checksum": "sha256:a7e119db2043ea1981e646c9b9fb90c2dfc382347c78a62d53cf1ec89ec9de0a",
+          "priority": 70
         }
       ]
     },
@@ -435,7 +439,8 @@
           "publisher_type": "THIRD_PARTY",
           "company": "Verisk Analytics",
           "id": "79a4a2f5-d40a-4046-b676-7fe29a381d76",
-          "checksum": "sha256:beb53b5cfc8fb7c4d3bfe717dd3f8d94d454172cfed8b4b036745e2fd157e35d"
+          "checksum": "sha256:beb53b5cfc8fb7c4d3bfe717dd3f8d94d454172cfed8b4b036745e2fd157e35d",
+          "priority": 80
         },
         {
           "path": "plugins/finance/financial-planning-analysis",
@@ -538,13 +543,15 @@
           "path": "plugins/general-productivity/everyday-productivity",
           "type": "plugin",
           "id": "8c61f5a1-6d84-4ca7-bca2-2747ff3aea27",
-          "checksum": "sha256:580477e9242d02a6fb0afd4f8741fd764cb1a147f8f680a7f330ac357954f87c"
+          "checksum": "sha256:580477e9242d02a6fb0afd4f8741fd764cb1a147f8f680a7f330ac357954f87c",
+          "priority": 95
         },
         {
           "path": "plugins/general-productivity/calendar-meetings-assistant",
           "type": "plugin",
           "id": "5c7424b2-b173-4d90-a4d8-94482833747d",
-          "checksum": "sha256:eb31528ba0af108a44f21fd1514a5c6e079fcc0dbc5cfd707931c0d0c6d6451a"
+          "checksum": "sha256:eb31528ba0af108a44f21fd1514a5c6e079fcc0dbc5cfd707931c0d0c6d6451a",
+          "priority": 65
         }
       ]
     },
@@ -655,7 +662,8 @@
           "path": "plugins/hr/people-operations",
           "type": "plugin",
           "id": "0aafa107-0a32-4931-987e-78f63d89ce7f",
-          "checksum": "sha256:7be38ff844b3beefbb6d767843b4c5469f8a2aa32c90393d5bfe5fbaae66f913"
+          "checksum": "sha256:7be38ff844b3beefbb6d767843b4c5469f8a2aa32c90393d5bfe5fbaae66f913",
+          "priority": 60
         }
       ]
     },
@@ -692,7 +700,8 @@
           "path": "plugins/leadership/executive-strategy",
           "type": "plugin",
           "id": "0f8b9b17-1b0e-4538-8977-beb8267e1175",
-          "checksum": "sha256:ed85501444539b788692a1b36a0bc01deb37a4d6e708558c904e4541b678aa30"
+          "checksum": "sha256:ed85501444539b788692a1b36a0bc01deb37a4d6e708558c904e4541b678aa30",
+          "priority": 55
         }
       ]
     },
@@ -791,7 +800,8 @@
           "path": "plugins/software-engineering/engineering-lead",
           "type": "plugin",
           "id": "32575b52-f249-430c-9e5a-f7af8b73d4ac",
-          "checksum": "sha256:b41c8cfcf88b4b55d202eeadcffe8f0234168320dc77c0b244bf33b2f074860b"
+          "checksum": "sha256:b41c8cfcf88b4b55d202eeadcffe8f0234168320dc77c0b244bf33b2f074860b",
+          "priority": 45
         },
         {
           "path": "plugins/software-engineering/engineering-lead-teams",
@@ -1295,8 +1305,7 @@
           "publisher_type": "THIRD_PARTY",
           "company": "Salesforce",
           "id": "034f9b9b-6a0e-4405-87eb-99e3deba2f7f",
-          "checksum": "sha256:0ca25b7f574e25c88c6403be75090eb2b04205134c885bd392b0bedd84d43183",
-          "priority": 70
+          "checksum": "sha256:0ca25b7f574e25c88c6403be75090eb2b04205134c885bd392b0bedd84d43183"
         },
         {
           "path": "skills/sales/win-loss-review",
@@ -1304,8 +1313,7 @@
           "publisher_type": "THIRD_PARTY",
           "company": "Salesforce",
           "id": "d6b1464c-325a-4d8a-9b53-12dbb7b69319",
-          "checksum": "sha256:b229fce2938cc0d3b9ae4b02b6a49d2569e562a01a3292873ecbd4f6a80bd36b",
-          "priority": 90
+          "checksum": "sha256:b229fce2938cc0d3b9ae4b02b6a49d2569e562a01a3292873ecbd4f6a80bd36b"
         },
         {
           "path": "plugins/sales/salesforce-for-sales",
@@ -1346,7 +1354,8 @@
           "path": "plugins/security-compliance/security-compliance-analyst",
           "type": "plugin",
           "id": "4fe73848-b05c-469b-83d2-470047734a14",
-          "checksum": "sha256:522ae651d5beb98fc20d46aa0230e5d6b9e78d0bb69bbb75d106b3feb9903810"
+          "checksum": "sha256:522ae651d5beb98fc20d46aa0230e5d6b9e78d0bb69bbb75d106b3feb9903810",
+          "priority": 50
         }
       ]
     },

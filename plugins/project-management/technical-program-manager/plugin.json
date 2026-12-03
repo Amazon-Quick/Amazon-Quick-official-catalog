@@ -1,0 +1,22 @@
+{
+  "name": "technical-program-manager",
+  "displayName": "Technical Program Manager",
+  "description": "This plugin is for technical program managers who coordinate work across several teams. With its skills, you can find the critical path in a project plan, the tasks with slack, and the schedule risks. You can build a scored risk register and record architecture decisions with the options considered and their consequences. For a release, you can generate grouped release notes from a repository, a commit log, or a changelog. You can also set program goals as objectives and key results (OKRs) or key performance indicators (KPIs), score progress, and turn meeting notes into owned action items. The skills work from documents and notes that you provide, so you don't need a connector. Risk scores are estimates, so validate high-stakes decisions with the accountable owners.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AWS"
+  },
+  "icon": "assets/network.svg",
+  "roles": [
+    "project-management"
+  ],
+  "skills": [
+    "project-management/dependency-critical-path-analyzer",
+    "project-management/risk-register-builder",
+    "software-engineering/architecture-decision-record",
+    "software-engineering/release-notes-generator",
+    "leadership/goal-tracker-reporter",
+    "general-productivity/meeting-notes-to-actions"
+  ],
+  "id": "c54c3e0e-9be5-42b8-a099-6e4051b41c7d"
+}

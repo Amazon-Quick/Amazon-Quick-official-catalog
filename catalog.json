@@ -833,6 +833,18 @@
           "type": "skill",
           "checksum": "sha256:2da7b74d8501c098605971bc1532246e3a6274ddf0c86f624b8f80bdce7ab21a",
           "id": "35f38660-9ebc-4493-9a13-20a95ab748af"
+        },
+        {
+          "path": "plugins/project-management/scrum-lead",
+          "type": "plugin",
+          "id": "ae0703df-b3df-476a-a1ed-cd973518e9cb",
+          "checksum": "sha256:fb797484260122438fdab41a79584dde82d022027bb2f962afa99f0834952022"
+        },
+        {
+          "path": "plugins/project-management/technical-program-manager",
+          "type": "plugin",
+          "id": "c54c3e0e-9be5-42b8-a099-6e4051b41c7d",
+          "checksum": "sha256:e5a788dd2f667af61d2be65f9049e3e132ed94904289ecae0a3f1837292b2ca6"
         }
       ]
     },
@@ -1829,6 +1841,14 @@
         {
           "path": "skills/project-management/standup-summarizer",
           "type": "skill"
+        },
+        {
+          "path": "plugins/project-management/scrum-lead",
+          "type": "plugin"
+        },
+        {
+          "path": "plugins/project-management/technical-program-manager",
+          "type": "plugin"
         }
       ]
     },

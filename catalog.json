@@ -139,7 +139,7 @@
           "publisher_type": "THIRD_PARTY",
           "company": "Salesforce",
           "id": "5cadb40b-e13c-4d5f-8d52-dd977ea441e0",
-          "checksum": "sha256:8d46b1b323df0dc182f19fc3e4f5e13e6f11a2560e2351d57089b40ab23b7c64"
+          "checksum": "sha256:f2251e181dbc4c75a417cda0aef984253f99f8d4ddb71223461c49f502154141"
         },
         {
           "path": "skills/data-analytics/tableau-data-quality-sentinel",
@@ -845,6 +845,12 @@
           "type": "plugin",
           "id": "c54c3e0e-9be5-42b8-a099-6e4051b41c7d",
           "checksum": "sha256:e5a788dd2f667af61d2be65f9049e3e132ed94904289ecae0a3f1837292b2ca6"
+        },
+        {
+          "path": "skills/project-management/sprint-health-report",
+          "type": "skill",
+          "id": "01d232c6-69e1-4449-a7fc-e1880063c763",
+          "checksum": "sha256:6e36805c43d22df771fe10ac1a7daae28632e1a13cf293c214b26af705105be6"
         }
       ]
     },
@@ -1849,6 +1855,10 @@
         {
           "path": "plugins/project-management/technical-program-manager",
           "type": "plugin"
+        },
+        {
+          "path": "skills/project-management/sprint-health-report",
+          "type": "skill"
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
   "name": "technical-program-manager",
   "displayName": "Technical Program Manager",
-  "description": "This plugin is for technical program managers who coordinate work across several teams. With its skills, you can find the critical path in a project plan, the tasks with slack, and the schedule risks. You can build a scored risk register and record architecture decisions with the options considered and their consequences. For a release, you can generate grouped release notes from a repository, a commit log, or a changelog. You can also set program goals as objectives and key results (OKRs) or key performance indicators (KPIs), score progress, and turn meeting notes into owned action items. The skills work from documents and notes that you provide, so you don't need a connector. Risk scores are estimates, so validate high-stakes decisions with the accountable owners.",
-  "version": "1.0.0",
+  "description": "This plugin is for technical program managers who coordinate work across several teams. With its skills, you can roll up a weekly program status with red, amber, and green ratings from stated criteria, milestone slips, risks, and asks. From a project plan, you can find the critical path and the tasks with slack, and you can build a scored risk register. A RACI matrix, a stakeholder map, and a communications plan come from your program scope. Before a launch, you can run a go/no-go review with evidence for each readiness item and a decision log. You can also record architecture decisions, generate release notes, track program goals, and turn meeting notes into owned action items. The status and launch skills read work items from Jira or Asana and change nothing there until you approve. It works with Jira or Asana and with Slack or Microsoft Teams; connect the ones your team uses. Review the results before you share them, and keep go/no-go decisions with the accountable owners.",
+  "version": "1.1.0",
   "author": {
     "name": "AWS"
   },
@@ -11,12 +11,45 @@
     "project-management"
   ],
   "skills": [
+    "project-management/program-status-report",
     "project-management/dependency-critical-path-analyzer",
     "project-management/risk-register-builder",
+    "project-management/raci-stakeholder-planner",
+    "project-management/launch-readiness-review",
     "software-engineering/architecture-decision-record",
     "software-engineering/release-notes-generator",
     "leadership/goal-tracker-reporter",
     "general-productivity/meeting-notes-to-actions"
+  ],
+  "connectors": [
+    {
+      "key": "jira",
+      "label": "Jira Cloud",
+      "description": "Status and launch readiness read milestones, blockers, and launch-blocking tasks across projects; RACI can prefill owners.",
+      "type": "JIRA_CLOUD",
+      "required": false
+    },
+    {
+      "key": "asana",
+      "label": "Asana",
+      "description": "Status and launch readiness read milestones, blockers, and launch-blocking tasks across projects; RACI can prefill owners.",
+      "type": "ASANA",
+      "required": false
+    },
+    {
+      "key": "slack",
+      "label": "Slack",
+      "description": "Status reports and go/no-go decisions post to a channel only after you approve the text.",
+      "type": "SLACK",
+      "required": false
+    },
+    {
+      "key": "teams",
+      "label": "Microsoft Teams",
+      "description": "Status reports and go/no-go decisions post to a channel only after you approve the text.",
+      "type": "MICROSOFT_TEAMS",
+      "required": false
+    }
   ],
   "id": "c54c3e0e-9be5-42b8-a099-6e4051b41c7d"
 }

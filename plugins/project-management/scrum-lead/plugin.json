@@ -1,8 +1,8 @@
 {
   "name": "scrum-lead",
   "displayName": "Scrum Lead",
-  "description": "This plugin is for scrum leads and agile coaches who run the team's sprint cadence. With its skills, you can turn daily standup notes into blockers, progress, and plans. Sprint ceremony notes, such as planning, review, or retrospective notes, become decisions, owned action items, and open questions. You can also build a scored risk register for a sprint or release, with owners and mitigation plans. The skills work from notes and documents that you provide, so you don't need a connector. Review the results with your team before you share them.",
-  "version": "1.0.0",
+  "description": "This plugin is for scrum leads and agile coaches who run the team's sprint cadence. With its skills, you can plan a sprint from the backlog with capacity, a velocity forecast, a sprint goal, and a readiness check. Standup notes become blockers, progress, and plans. A sprint health report shows burndown, carryover, scope change, and aging blockers. For retrospectives, you can choose a format, cluster themes from notes or a chat thread, and leave with owned improvement actions. You can also turn ceremony notes into decisions and action items, and build a scored risk register. The planning, health, and retrospective skills read your backlog and sprints from Jira or Asana and change nothing there until you approve the exact changes. It works with Jira or Asana and with Slack or Microsoft Teams; connect the ones your team uses. Forecasts are estimates for the team to adjust, not targets.",
+  "version": "1.1.0",
   "author": {
     "name": "AWS"
   },
@@ -11,9 +11,42 @@
     "project-management"
   ],
   "skills": [
+    "project-management/sprint-planning-assistant",
     "project-management/standup-summarizer",
+    "project-management/sprint-health-report",
+    "project-management/sprint-retrospective-facilitator",
     "general-productivity/meeting-notes-to-actions",
     "project-management/risk-register-builder"
+  ],
+  "connectors": [
+    {
+      "key": "jira",
+      "label": "Jira Cloud",
+      "description": "Sprint planning, health, and retrospective skills read the backlog, sprints, and past retro actions, and write only the changes you approve.",
+      "type": "JIRA_CLOUD",
+      "required": false
+    },
+    {
+      "key": "asana",
+      "label": "Asana",
+      "description": "Sprint planning, health, and retrospective skills read the backlog, sprints, and past retro actions, and write only the changes you approve.",
+      "type": "ASANA",
+      "required": false
+    },
+    {
+      "key": "slack",
+      "label": "Slack",
+      "description": "The retrospective reads the thread you name; planning and health post summaries only after you approve the text and channel.",
+      "type": "SLACK",
+      "required": false
+    },
+    {
+      "key": "teams",
+      "label": "Microsoft Teams",
+      "description": "The retrospective reads the thread you name; planning and health post summaries only after you approve the text and channel.",
+      "type": "MICROSOFT_TEAMS",
+      "required": false
+    }
   ],
   "id": "ae0703df-b3df-476a-a1ed-cd973518e9cb"
 }

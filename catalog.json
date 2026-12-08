@@ -838,19 +838,49 @@
           "path": "plugins/project-management/scrum-lead",
           "type": "plugin",
           "id": "ae0703df-b3df-476a-a1ed-cd973518e9cb",
-          "checksum": "sha256:fb797484260122438fdab41a79584dde82d022027bb2f962afa99f0834952022"
+          "checksum": "sha256:caab002098f76516478aeaa4fca01ac01df7386198e1e92374ab9754989c6678"
         },
         {
           "path": "plugins/project-management/technical-program-manager",
           "type": "plugin",
           "id": "c54c3e0e-9be5-42b8-a099-6e4051b41c7d",
-          "checksum": "sha256:e5a788dd2f667af61d2be65f9049e3e132ed94904289ecae0a3f1837292b2ca6"
+          "checksum": "sha256:16c0b53fb970fed0b776123e6aa86645fc9886023f8969f6c3b18eef928c65d2"
         },
         {
           "path": "skills/project-management/sprint-health-report",
           "type": "skill",
           "id": "01d232c6-69e1-4449-a7fc-e1880063c763",
           "checksum": "sha256:6e36805c43d22df771fe10ac1a7daae28632e1a13cf293c214b26af705105be6"
+        },
+        {
+          "path": "skills/project-management/sprint-planning-assistant",
+          "type": "skill",
+          "id": "4693ac23-94f2-4ec4-84b5-e254c8982ed8",
+          "checksum": "sha256:c4b5948f0005e94872b80c04ff5a801e4fc7a9ded3d5a179a1145cb935590588"
+        },
+        {
+          "path": "skills/project-management/launch-readiness-review",
+          "type": "skill",
+          "id": "dc8e8650-1f15-4685-9ba9-08d13aa07561",
+          "checksum": "sha256:e648aebad7b9f048878d071a77207582a34bf528cea951dd63b148f458691996"
+        },
+        {
+          "path": "skills/project-management/program-status-report",
+          "type": "skill",
+          "id": "52f4657f-2a77-43e6-a692-bb060ec75234",
+          "checksum": "sha256:d29f30fee6d7145fe384094c5a0c309bcde2083342736ffff15c9b93cea1f52a"
+        },
+        {
+          "path": "skills/project-management/sprint-retrospective-facilitator",
+          "type": "skill",
+          "id": "8bea20e9-021f-448c-9a65-0e99e85ca19e",
+          "checksum": "sha256:952a7c5be991058a319524134b26712378fe65cbf93f8c6295210fb48b856d6a"
+        },
+        {
+          "path": "skills/project-management/raci-stakeholder-planner",
+          "type": "skill",
+          "id": "a8ce08cd-2da1-49f3-a014-414ccdeffe2f",
+          "checksum": "sha256:a77ec55c08b7d9e92eb6ee9b04b823e9801131145cf6981922ad6f3645d09602"
         }
       ]
     },
@@ -1858,6 +1888,26 @@
         },
         {
           "path": "skills/project-management/sprint-health-report",
+          "type": "skill"
+        },
+        {
+          "path": "skills/project-management/sprint-planning-assistant",
+          "type": "skill"
+        },
+        {
+          "path": "skills/project-management/launch-readiness-review",
+          "type": "skill"
+        },
+        {
+          "path": "skills/project-management/program-status-report",
+          "type": "skill"
+        },
+        {
+          "path": "skills/project-management/sprint-retrospective-facilitator",
+          "type": "skill"
+        },
+        {
+          "path": "skills/project-management/raci-stakeholder-planner",
           "type": "skill"
         }
       ]

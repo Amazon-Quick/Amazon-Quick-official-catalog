@@ -28,25 +28,21 @@ What you add from AWS Quick stays linked to its published version, so fixes reac
 | [How to build production skills](https://amazon-quick.github.io/Amazon-Quick-official-catalog/build-skills/) | How to build a skill your team can rely on, with Skill Architect. |
 | [Search the catalog](https://amazon-quick.github.io/Amazon-Quick-official-catalog/skill-catalog/) | Keyword search and filters by type, role, industry, publisher, and connector. |
 
-## Watch how skills work
+## Learn more about building skills
 
-In this session from the AWS Quick channel, Jed Lechner explains what a skill is, how Quick loads one, and how skills work with agents, spaces, and connectors. He shares practices for building skills that others can use, and then demos this catalog.
+The blog post, guide, and workshop here go further into how skills work and how to build your own.
 
-[![Encode Your Enterprise with Agents and Skills on AWS Quick, on YouTube.](https://i.ytimg.com/vi/m9gN2GapOps/hqdefault.jpg)](https://www.youtube.com/watch?v=m9gN2GapOps)
+- [How skills and agents work in AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/), on the AWS Machine Learning Blog, explains how skills, agents, and your data work together.
+- [Teach agents with skills](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html), in the AWS Quick User Guide, covers creating, sharing, and publishing skills.
+- [Build production agent skills on AWS Quick](https://catalog.us-east-1.prod.workshops.aws/workshops/81cb0167-8214-4a0b-8e88-9af25f8e491c/en-US) is a workshop that builds a skill step by step with Skill Architect.
 
-## Learn more
+## Give feedback
 
-These go further into how skills work and how to build them.
-
-- [How skills and agents work in AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/), on the AWS Machine Learning Blog.
-- [Build production agent skills on AWS Quick](https://catalog.us-east-1.prod.workshops.aws/workshops/81cb0167-8214-4a0b-8e88-9af25f8e491c/en-US), a workshop that builds a skill step by step with Skill Architect.
-- [Teach agents with skills](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html), in the AWS Quick User Guide.
+To report a problem with a skill or plugin, or to ask for a new one, [open an issue](https://github.com/Amazon-Quick/amazon-quick-official-catalog/issues). If the catalog helped you, star this repository so other people can find it.
 
 ## Contributing
 
-To report a problem with a skill or plugin, or to ask for a new one, [open an issue](https://github.com/Amazon-Quick/amazon-quick-official-catalog/issues). For how to contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-If the catalog helped you, star this repository so other people can find it.
+To add your own work to the catalog, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

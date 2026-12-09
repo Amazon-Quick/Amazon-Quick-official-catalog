@@ -20,16 +20,19 @@ What you add from AWS Quick stays linked to its published version, so fixes reac
 
 [Search the catalog](skill-catalog.md) for the task you want done, such as "status update", or for a tool you already use, such as Outlook. Each skill and plugin is filed under a role, such as sales, or an industry, such as healthcare, so you can also narrow the results by either one. When you find one, [install it in AWS Quick](install.md).
 
-## Watch how skills work
+## Learn more about building skills
 
-In this session from the AWS Quick channel, Jed Lechner explains what a skill is, how Quick loads one, and how skills work with agents, spaces, and connectors. He shares practices for building skills that others can use, and then demos this catalog.
+The blog post, guide, workshop, and video here go further into how skills work and how to build your own.
+
+- [How skills and agents work in AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/), on the AWS Machine Learning Blog, explains how skills, agents, and your data work together.
+- [Teach agents with skills](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html), in the AWS Quick User Guide, covers creating, sharing, and publishing skills.
+- [Build production agent skills on AWS Quick](https://catalog.us-east-1.prod.workshops.aws/workshops/81cb0167-8214-4a0b-8e88-9af25f8e491c/en-US) is a workshop that builds a skill step by step with Skill Architect.
+- [Encode Your Enterprise with Agents & Skills on Amazon Quick](https://www.youtube.com/watch?v=m9gN2GapOps), a session on the AWS Quick YouTube channel, explains what a skill is and how Quick loads one, shares practices for building skills that others can use, and demos this catalog.
 
 <div class="video-embed">
-  <iframe src="https://www.youtube-nocookie.com/embed/m9gN2GapOps" title="Encode Your Enterprise with Agents and Skills on AWS Quick (video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/m9gN2GapOps" title="Encode Your Enterprise with Agents and Skills on Amazon Quick (video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-If the video doesn't load, [watch it on YouTube](https://www.youtube.com/watch?v=m9gN2GapOps).
+## Give feedback
 
-## Learn more
-
-For how skills, agents, and your data work together, read [How skills and agents work in AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/) on the AWS Machine Learning Blog. To report a problem with a skill or plugin, or to ask for a new one, [open an issue](https://github.com/Amazon-Quick/amazon-quick-official-catalog/issues). If the catalog helped you, [star the repository on GitHub](https://github.com/Amazon-Quick/amazon-quick-official-catalog) so other people can find it.
+To report a problem with a skill or plugin, or to ask for a new one, [open an issue](https://github.com/Amazon-Quick/amazon-quick-official-catalog/issues). If the catalog helped you, [star the repository on GitHub](https://github.com/Amazon-Quick/amazon-quick-official-catalog) so other people can find it.

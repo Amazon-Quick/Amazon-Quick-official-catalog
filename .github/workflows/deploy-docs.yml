@@ -22,11 +22,11 @@ jobs:
     if: github.repository == 'Amazon-Quick/Amazon-Quick-official-catalog'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version-file: .python-version
 
       - name: Install uv
         run: pip install uv
@@ -35,7 +35,7 @@ jobs:
         run: uv sync --dev
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
 
       - name: Generate catalog pages
         run: uv run python -m scripts.catalog_pages
@@ -46,7 +46,7 @@ jobs:
       - name: Index the site for catalog search
         run: uv run python -m pagefind --site site --exclude-selectors .headerlink
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -59,4 +59,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

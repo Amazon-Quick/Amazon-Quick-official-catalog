@@ -30,7 +30,10 @@ icon-sync = "scripts.icon_sync:main"
 [dependency-groups]
 dev = [
     "bandit[toml]>=1,<2",
-    "cisco-ai-skill-scanner>=2,<3",
+    # 2.3 flags tableau-workbook-authoring's references/schemas.tar.xz as a
+    # Critical ARCHIVE_ZIP_BOMB (30 Tableau XSD versions, 27 KB to 7.4 MB).
+    # Hold at 2.1 until that finding is reviewed; then remove the upper bound.
+    "cisco-ai-skill-scanner>=2,<2.2",
     "click>=8,<9",
     "jsonschema>=4,<5",
     "loguru>=0.7,<1",

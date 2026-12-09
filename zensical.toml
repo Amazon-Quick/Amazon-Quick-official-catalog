@@ -1,18 +1,20 @@
 [project]
 site_name = "AWS Quick Official Catalog"
 site_url = "https://amazon-quick.github.io/Amazon-Quick-official-catalog/"
-site_description = "Browse and install reusable agent skills for AWS Quick on desktop, including skills for productivity, business roles, and industry-specific work."
+site_description = "Skills and plugins for AWS Quick, from AWS and partners, organized by role and industry. Install them in AWS Quick and use them on web, desktop, and mobile."
 site_author = "Amazon Web Services"
 repo_name = "Amazon-Quick/amazon-quick-official-catalog"
 repo_url = "https://github.com/Amazon-Quick/amazon-quick-official-catalog"
 copyright = "© Amazon Web Services, Inc. or its affiliates. All rights reserved."
 extra_css = ["assets/stylesheets/custom.css"]
+extra_javascript = [{ path = "assets/javascripts/skill-viewer.js", type = "module" }]
 nav = [
     { Home = "index.md" },
-    { "What is a skill?" = "getting-started.md" },
-    { "Install a skill" = "install.md" },
-    { "Build skills" = "build-skills.md" },
-    { "Skill catalog" = "skill-catalog.md" },
+    { "What are skills?" = "getting-started.md" },
+    { "What are plugins?" = "plugins.md" },
+    { "How to install skills or plugins in Quick?" = "install.md" },
+    { "How to build production skills" = "build-skills.md" },
+    { "Search the catalog" = "skill-catalog.md" },
 ]
 
 [project.theme]

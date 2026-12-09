@@ -1,21 +1,540 @@
+/*
+ * The site follows the AWS Quick web app's design tokens, read from its
+ * stylesheet on 2026-12-08: the violet primary, its light wash for selected
+ * items, near-black text, a light gray page with white cards, 12 px corners on
+ * cards and 8 px corners on controls. Every component below uses these tokens,
+ * so buttons, inputs, cards, and tags look the same on every page.
+ *
+ * Contrast, measured in the browser against WCAG 1.4.3's 4.5:1 minimum: primary
+ * #4200db is 8.86:1 on the page and 9.31:1 on white, body text #131920 is
+ * 17.68:1 on white, and secondary text #5e5e5e is 6.17:1 on the page.
+ */
 :root > * {
-  --md-primary-fg-color: #C95100;
-  --md-primary-fg-color--light: #E06B1F;
-  --md-primary-fg-color--dark: #A34200;
-  --md-accent-fg-color: #FFC435;
-  --md-accent-fg-color--transparent: rgba(255, 196, 53, 0.1);
+  --quick-primary: #4200db;
+  --quick-primary-dark: #35009e;
+  --quick-primary-light: #8575ff;
+  --quick-primary-wash: #e8e6ff;
+  --quick-text: #131920;
+  --quick-text-secondary: #5e5e5e;
+  --quick-page: #f9f9fb;
+  --quick-surface: #ffffff;
+  --quick-border: #dedee3;
+  --quick-control-border: #8c8c94;
+  --quick-radius-card: 12px;
+  --quick-radius-control: 8px;
+  --quick-control-height: 36px;
+  --quick-shadow-control: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --quick-font: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+
+  --md-text-font: "Amazon Ember";
+  --md-primary-fg-color: var(--quick-primary);
+  --md-primary-fg-color--light: var(--quick-primary-light);
+  --md-primary-fg-color--dark: var(--quick-primary-dark);
+  --md-accent-fg-color: var(--quick-primary);
+  --md-accent-fg-color--transparent: var(--quick-primary-wash);
+  --md-default-bg-color: var(--quick-page);
+  --md-default-fg-color: var(--quick-text);
+  --md-default-fg-color--light: var(--quick-text-secondary);
+  --md-default-fg-color--lightest: var(--quick-border);
+  --md-typeset-color: var(--quick-text);
+  --md-typeset-a-color: var(--quick-primary);
+  --md-code-bg-color: #f3f3f7;
+
+  --pf-text: var(--quick-text);
+  --pf-text-secondary: var(--quick-text-secondary);
+  --pf-text-muted: var(--quick-text-secondary);
+  --pf-background: var(--quick-surface);
+  --pf-border: var(--quick-control-border);
+  --pf-border-focus: var(--quick-primary);
+  --pf-outline-focus: var(--quick-primary);
+  --pf-hover: var(--quick-primary-wash);
+  --pf-border-radius: var(--quick-radius-control);
+  --pf-input-height: var(--quick-control-height);
+  --pf-input-font-size: 14px;
+  --pf-font: var(--quick-font);
 }
 
-.md-content img[alt="AWS Quick Official Catalog logo"] {
+body,
+input,
+button {
+  font-family: var(--quick-font);
+}
+
+/*
+ * Layout: one grid on every page, with the navigation, the article, and the
+ * page outline side by side and the header aligned to the same edges. The
+ * article column is about 75 characters wide (Baymard Institute and WCAG 1.4.8
+ * put the comfortable range at 50 to 80). The theme scales the root font size
+ * up on wide screens, so the whole grid grows with the window.
+ */
+.md-grid {
+  max-width: 66rem;
+}
+
+/* Navigation: the selected page gets the primary wash, as in AWS Quick. */
+.md-nav__link {
+  border-radius: var(--quick-radius-control);
+}
+
+.md-sidebar--primary .md-nav__link--active,
+.md-sidebar--primary .md-nav__item .md-nav__link--active {
+  background: var(--quick-primary-wash);
+  color: var(--quick-text);
+}
+
+.md-sidebar--primary .md-nav__link:not(.md-nav__link--active):hover {
+  background: #f0f0f5;
+  color: var(--quick-text);
+}
+
+.md-content img[alt="AWS Quick Official Catalog logo."] {
   display: block;
-  margin: 0 auto;
+  width: 5rem;
+  margin: 0 0 0.5rem;
 }
 
-.md-content h1#aws-quick-official-skills-catalog {
-  text-align: center;
+.md-content h1#aws-quick-official-catalog + p {
+  border-left: 4px solid var(--quick-primary);
+  padding-left: 1rem;
 }
 
-.md-content h1#aws-quick-official-skills-catalog + p {
-  border-bottom: 2px solid var(--md-primary-fg-color);
-  padding-bottom: 1em;
+/* An embedded video keeps a 16:9 frame at any width, with card corners. */
+.video-embed {
+  margin: 16px 0;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--quick-border);
+  border-radius: var(--quick-radius-card);
+  overflow: hidden;
+  background: #000000;
+}
+
+.video-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/*
+ * Buttons. Every button on the site is one of three kinds, sized like AWS
+ * Quick's controls: primary (filled), secondary (outlined, for an action
+ * beside other content), and text (for going back or clearing).
+ */
+.md-typeset .md-button,
+.md-typeset .catalog-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: var(--quick-control-height);
+  padding: 0 14px;
+  border: 1px solid var(--quick-primary-light);
+  border-radius: var(--quick-radius-control);
+  background: var(--quick-surface);
+  color: var(--quick-primary);
+  font-family: var(--quick-font);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.md-typeset .md-button:not([disabled]):hover,
+.md-typeset .md-button:not([disabled]):focus-visible,
+.md-typeset .catalog-button:not([disabled]):hover,
+.md-typeset .catalog-button:not([disabled]):focus-visible {
+  border-color: var(--quick-primary-dark);
+  background: var(--quick-primary-wash);
+  color: var(--quick-primary-dark);
+}
+
+.md-typeset .md-button--primary {
+  border-color: var(--quick-primary);
+  background: var(--quick-primary);
+  color: #ffffff;
+}
+
+.md-typeset .md-button--primary:not([disabled]):hover,
+.md-typeset .md-button--primary:not([disabled]):focus-visible {
+  border-color: var(--quick-primary-dark);
+  background: var(--quick-primary-dark);
+  color: #ffffff;
+}
+
+.md-typeset .catalog-button--text {
+  border-color: transparent;
+  background: transparent;
+  padding: 0 8px;
+}
+
+.md-typeset .catalog-button--text:not([disabled]):hover,
+.md-typeset .catalog-button--text:not([disabled]):focus-visible {
+  border-color: transparent;
+}
+
+.md-typeset .md-button[disabled],
+.md-typeset .catalog-button[disabled] {
+  border-color: var(--quick-border);
+  color: var(--quick-text-secondary);
+  opacity: 0.6;
+  cursor: default;
+}
+
+.md-typeset a.catalog-back {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.md-typeset a.catalog-back:hover {
+  text-decoration: underline;
+}
+
+/* Search page. */
+.catalog-search {
+  margin: 1.5em 0 2em;
+}
+
+.catalog-search pagefind-input {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.catalog-filters pagefind-filter-dropdown {
+  --pf-border: var(--quick-control-border);
+}
+
+.md-typeset ul.catalog-results {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .catalog-results > li.catalog-result {
+  margin: 0;
+  padding: 16px;
+  list-style: none;
+  border: 1px solid var(--quick-border);
+  border-radius: var(--quick-radius-card);
+  background: var(--quick-surface);
+}
+
+.md-typeset .catalog-result p {
+  margin: 4px 0 0;
+}
+
+.md-typeset .catalog-result-link {
+  color: var(--quick-text);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.md-typeset .catalog-result-link:hover,
+.md-typeset .catalog-result-link:focus-visible {
+  color: var(--quick-primary);
+  text-decoration: underline;
+}
+
+.catalog-result-details {
+  font-size: 0.65rem;
+  color: var(--quick-text-secondary);
+}
+
+/*
+ * A result shows the first lines of its description, so the list stays
+ * scannable: a link, its details, and a short snippet (Nielsen Norman Group,
+ * "The Anatomy of a Search-Results Page"). The full text is on the item's page.
+ */
+.md-typeset .catalog-result p.catalog-result-excerpt {
+  font-size: 0.75rem;
+  color: var(--quick-text-secondary);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+/* The panel that opens a result on the search page. */
+.catalog-panel {
+  width: min(56rem, 94vw);
+  max-height: 88vh;
+  padding: 0;
+  border: 1px solid var(--quick-border);
+  border-radius: var(--quick-radius-card);
+  background: var(--quick-surface);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+}
+
+.catalog-panel::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.catalog-panel-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: var(--quick-surface);
+  border-bottom: 1px solid var(--quick-border);
+}
+
+.catalog-panel-body {
+  padding: 0 24px 24px;
+  overflow-y: auto;
+  max-height: calc(88vh - 3.5em);
+}
+
+/* Read-only details shown as tags on each item page. */
+.md-typeset ul.catalog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset ul.catalog-tags > li.catalog-tag {
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid var(--quick-border);
+  border-radius: 999px;
+  background: var(--quick-surface);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.catalog-tag-label {
+  color: var(--quick-text-secondary);
+}
+
+.md-typeset a.catalog-source {
+  margin: 0 0 8px;
+}
+
+/* The header's site search matches the inputs on the page. */
+.md-header {
+  background: var(--quick-surface);
+  color: var(--quick-text);
+  box-shadow: 0 1px 0 var(--quick-border);
+}
+
+.md-search__form {
+  border: 1px solid var(--quick-control-border);
+  border-radius: var(--quick-radius-control);
+  background: var(--quick-surface);
+  box-shadow: var(--quick-shadow-control);
+}
+
+.md-search__form:hover {
+  background: var(--quick-surface);
+  border-color: var(--quick-primary);
+}
+
+/* The file viewer on each skill page. */
+.skill-viewer {
+  display: grid;
+  grid-template-columns: minmax(8rem, 10rem) minmax(0, 1fr);
+  margin: 16px 0 32px;
+  border: 1px solid var(--quick-border);
+  border-radius: var(--quick-radius-card);
+  background: var(--quick-surface);
+  overflow: hidden;
+}
+
+.skill-viewer-tree {
+  padding: 8px;
+  border-right: 1px solid var(--quick-border);
+  background: var(--quick-page);
+  font-size: 0.7rem;
+  overflow-y: auto;
+  max-height: 36rem;
+}
+
+.md-typeset .skill-viewer-tree ul,
+[dir] .md-typeset .skill-viewer-tree ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The theme indents list items with a [dir] rule, so these match it. */
+[dir] .md-typeset .skill-viewer-tree li {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.md-typeset .skill-viewer-tree details {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: none;
+  overflow: visible;
+}
+
+[dir] .md-typeset .skill-viewer-tree details > ul,
+[dir] .md-typeset .skill-viewer-tree details > :not(summary) {
+  margin: 0;
+  padding: 0 0 0 0.75rem;
+}
+
+.md-typeset .skill-viewer-tree details > summary {
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: var(--quick-radius-control);
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.md-typeset .skill-viewer-tree summary::after {
+  display: none;
+}
+
+/* A chevron shows that a folder opens and closes, and turns when it's open. */
+.md-typeset .skill-viewer-tree summary::before {
+  content: "";
+  position: static;
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  margin: 0 0.5em 0.1em 0.1em;
+  border-right: 0.12em solid currentColor;
+  border-bottom: 0.12em solid currentColor;
+  background: none;
+  mask-image: none;
+  -webkit-mask-image: none;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+
+.md-typeset .skill-viewer-tree details[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.skill-viewer-file {
+  display: block;
+  width: 100%;
+  padding: 4px 8px;
+  border-radius: var(--quick-radius-control);
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.skill-viewer-file:hover,
+.skill-viewer-file:focus-visible,
+.md-typeset .skill-viewer-tree summary:hover {
+  background: #f0f0f5;
+}
+
+.skill-viewer-file[aria-current="true"] {
+  background: var(--quick-primary-wash);
+  color: var(--quick-text);
+  font-weight: 500;
+}
+
+.skill-viewer-preview {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.md-typeset .skill-viewer-path {
+  margin: 0;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--quick-border);
+  font-family: var(--md-code-font-family);
+  font-size: 0.7rem;
+}
+
+.skill-viewer-body {
+  padding: 0 16px 16px;
+  overflow: auto;
+  max-height: 36rem;
+}
+
+.skill-viewer-body[aria-busy="true"] {
+  opacity: 0.5;
+}
+
+.skill-file-image {
+  max-width: 100%;
+  margin-top: 16px;
+}
+
+.md-typeset .skill-file-heading {
+  margin: 1.2em 0 0.5em;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.md-typeset .skill-file-h1 {
+  font-size: 1.25em;
+}
+
+.md-typeset .skill-file-h2 {
+  font-size: 1.1em;
+}
+
+.md-typeset .skill-file-h3,
+.md-typeset .skill-file-h4,
+.md-typeset .skill-file-h5,
+.md-typeset .skill-file-h6 {
+  font-size: 1em;
+}
+
+/* Rounded corners on the theme's own blocks, to match the cards. */
+.md-typeset pre > code,
+.md-typeset .highlight,
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--quick-radius-control);
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--quick-border);
+  border-radius: var(--quick-radius-card);
+  background: var(--quick-surface);
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .md-button,
+  .md-typeset .catalog-button,
+  .md-typeset .skill-viewer-tree summary::before {
+    transition: none;
+  }
+}
+
+@media (max-width: 44em) {
+  .skill-viewer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .skill-viewer-tree {
+    max-height: 12rem;
+    border-right: none;
+    border-bottom: 1px solid var(--quick-border);
+  }
 }

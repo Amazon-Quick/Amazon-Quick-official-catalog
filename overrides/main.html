@@ -1,10 +1,12 @@
 {% extends "base.html" %}
 
 {% block htmltitle %}
+  {#- Search results show about 60 characters of a title, so a long page name drops the site name. -#}
   {% if page.meta and page.meta.homepage %}
     <title>{{ config.site_name }}</title>
   {% elif page.meta and page.meta.title %}
-    <title>{{ page.meta.title }} - {{ config.site_name }}</title>
+    {% set full_title = page.meta.title ~ " - " ~ config.site_name %}
+    <title>{{ full_title if full_title | length <= 60 else page.meta.title }}</title>
   {% elif page.title %}
     <title>{{ page.title | striptags }} - {{ config.site_name }}</title>
   {% else %}
@@ -47,6 +49,19 @@
         "name": config.site_name,
         "url": config.site_url,
         "description": config.site_description
+      } | tojson }}
+    </script>
+    <script type="application/ld+json">
+      {{ {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Encode Your Enterprise with Agents & Skills on Amazon Quick",
+        "description": "Jed Lechner explains what a skill is, how its structure and progressive disclosure work, and how skills work with agents, spaces, connectors, and tools, and then demos the official skills catalog.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/m9gN2GapOps/hqdefault.jpg",
+        "uploadDate": "2026-10-30T12:00:00-07:00",
+        "duration": "PT35M11S",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/m9gN2GapOps",
+        "contentUrl": "https://www.youtube.com/watch?v=m9gN2GapOps"
       } | tojson }}
     </script>
   {% endif %}

@@ -1,28 +1,54 @@
 ---
-title: Install skills in AWS Quick on desktop
-description: Find, preview, and install official agent skills from the AWS Quick desktop application on macOS or Windows.
+title: How to install skills or plugins in Quick?
+description: Install a skill or plugin from the AWS Quick Official Catalog directly in AWS Quick, connect what it needs, and keep it up to date.
 ---
 
-# Install skills in AWS Quick on desktop
+# How to install skills or plugins in Quick?
 
-You install skills from the catalog directly in AWS Quick on desktop, so you don't need to download anything from this site.
+Every skill and plugin in this catalog is already in AWS Quick, so you don't download or copy anything from this site. You install it from **Customize** in Quick, and it's ready in your next conversation. Skills and plugins install the same way, so one set of steps covers both.
 
 ## Prerequisites
 
-You need AWS Quick on desktop, installed and signed in. [Getting started](https://docs.aws.amazon.com/quick/latest/userguide/getting-started-desktop.html) in the AWS Quick User Guide has the download links for macOS and Windows and the sign-in steps. If your organization uses an Enterprise account, an administrator has to set up sign-in before you download the application, as [Setting up AWS Quick on desktop for enterprise deployments](https://docs.aws.amazon.com/quick/latest/userguide/desktop-enterprise-setup.html) describes.
+You need an AWS Quick account and access to the **Customize** menu. You can sign up at [aws.com/quick](https://aws.com/quick), or use the account your organization set up, as [What is AWS Quick?](https://docs.aws.amazon.com/quick/latest/userguide/what-is.html) describes. Install from AWS Quick on a computer. The iOS and Android app runs the skills you've installed, but you add and manage them on a computer ([feature availability on mobile](https://docs.aws.amazon.com/quick/latest/userguide/mobile-feature-availability.html)).
 
-## Find and install a skill
+## Install a skill or plugin
 
-1. In AWS Quick on desktop, choose **Customize > Skills**, and then choose **Browse all**.
-1. In the **Add to Quick** window, choose the **Official** tab. It lists the same skills as the [skill catalog](skill-catalog.md) on this site.
-1. Search for a skill by name, or filter by owner or category, and then choose a skill to preview it.
-1. Choose **Install**. The skill's card then shows an **Installed** badge, as in Figure 1.
-1. If the skill's README lists a connector, such as Outlook or Slack, find the connector on the **Connectors** tab under **Customize** and install it. Some cloud connectors don't appear there until they're added in AWS Quick on the web, by you or by an administrator who shares them with you. After that, you can install them from the **Connectors** tab. For more information, see [Connectors](https://docs.aws.amazon.com/quick/latest/userguide/connections-desktop.html) in the AWS Quick User Guide.
+Start from **Discover**, which lists what AWS Quick and its partners publish beside what your organization shares.
 
-![The Official tab of the Add to Quick window. Cards for official AWS Quick skills show either an Installed badge or an Install button.](assets/images/install-official-catalog.png)
+1. In AWS Quick, choose **Customize**, and then choose **Discover**.
 
-*Figure 1: The Official tab of the Add to Quick window*
+   ![The Discover tab in Customize, with sections to browse by industry, role, and capability type.](assets/images/install-discover.png)
 
-## After you install a skill
+   *Figure 1: The Discover tab in AWS Quick*
 
-A skill you install from the catalog is a reference to the published version, so it updates automatically when a new version is published, and you get fixes without installing it again. If you want to change a skill for your own work, duplicate it. The copy is a separate skill that you own and can edit. For more about managing your skills, see [Skills](https://docs.aws.amazon.com/quick/latest/userguide/skills-desktop.html) in the AWS Quick User Guide.
+1. Scroll to the **Official** section, and then choose **Browse all**. The page opens on official skills, the same ones this catalog lists. The source menu switches between **Official** and **My organization**.
+
+   ![The Browse all page in AWS Quick with the source menu open on Official, above cards that each have a plus button.](assets/images/install-official-catalog.png)
+
+   *Figure 2: Official skills on the Browse all page*
+
+1. To find one, search by name, or filter by industry, role, or owner. To see plugins instead, change **Skills** to **Plugins**.
+
+1. Choose the **+** button on its card to install it right away, or choose the card to open its details page and then choose **Install**.
+
+The **Skills** and **Plugins** tabs in **Customize** each have their own **Browse all** button, which opens the same page with that type already chosen.
+
+A plugin's details page lists the skills and connectors it includes. Installing the plugin installs every skill in it at once. For what a plugin contains, see [What are plugins?](plugins.md).
+
+## Connect what it needs
+
+A skill points to the connectors it uses rather than containing them. A plugin's details page in Quick lists its connectors under **Capabilities** and marks the ones it requires. You can install the plugin first and set up anything that's missing afterward. To see what a single skill connects to, find it with [Search the catalog](skill-catalog.md), and its page lists those connectors. You sign in to each connector with your own account.
+
+To add a connector, choose **Customize**, and then choose **Connectors**. Some connectors appear only after you, or an administrator who shares them with you, add them in AWS Quick on the web. For setup steps for each application, see [Integration-specific guides](https://docs.aws.amazon.com/quick/latest/userguide/integration-guides.html).
+
+## Use and update what you installed
+
+To use a skill, ask for the task in your own words, or name the skill in your message. Quick loads a skill when your request matches its description, as [What are skills?](getting-started.md) explains.
+
+A skill or plugin you install from the catalog stays linked to the published version, so you get fixes without installing it again. If you want to change one for your own work, duplicate it, and the copy is yours to edit. The copy stops receiving catalog updates.
+
+Your administrator decides what's available in your account. Through [custom permissions](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html#skill-admin-controls), an administrator can restrict skills, plugins, or sharing them. If you can't find **Customize** or a catalog item, ask your administrator.
+
+## Next steps
+
+To find a skill for your work, [search the catalog](skill-catalog.md). For every action on the **Skills** page, such as sharing and disabling skills, see [Teach agents with skills](https://docs.aws.amazon.com/quick/latest/userguide/working-with-skills.html) in the AWS Quick User Guide. To build your own skill to the same standard as the catalog, read [How to build production skills](build-skills.md).

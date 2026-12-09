@@ -37,8 +37,14 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
+      - name: Generate catalog pages
+        run: uv run python -m scripts.catalog_pages
+
       - name: Build site
         run: uv run zensical build
+
+      - name: Index the site for catalog search
+        run: uv run python -m pagefind --site site --exclude-selectors .headerlink
 
       - uses: actions/upload-pages-artifact@v3
         with:

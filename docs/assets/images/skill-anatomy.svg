@@ -1,0 +1,97 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='500' viewBox='0 0 1000 500' font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+  <title>A skill is a folder the agent loads in steps</title>
+  <desc>Left, the markdown-to-docx skill folder from the AWS Quick official catalog. It holds the required SKILL.md, with frontmatter (name, description, inputs, tools) and instructions (goal, rules, gotchas, workflows), plus the scripts, references, assets, and evals folders. Right, how Quick loads it. First, Quick discovers the skill from the name and description in its frontmatter. When a request matches, Quick activates the skill and loads the instructions. Last, it loads only the files a step names.</desc>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#F6F4FF'/>
+      <stop offset='1' stop-color='#FFF7F3'/>
+    </linearGradient>
+    <filter id='lift' x='-10%' y='-10%' width='120%' height='140%'>
+      <feDropShadow dx='0' dy='3' stdDeviation='4' flood-color='#3D405B' flood-opacity='0.14'/>
+    </filter>
+    <marker id='arrow' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='5' markerHeight='5' orient='auto-start-reverse'>
+      <path d='M0,0 L10,5 L0,10 z' fill='#8A8FA0'/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-size: 30px; font-weight: 700; fill: #23253A; letter-spacing: -0.01em; }
+    .kicker { font-size: 14px; font-weight: 700; fill: #6842FF; letter-spacing: 0.12em; }
+    .label { font-size: 13px; font-weight: 700; fill: #5A5E78; letter-spacing: 0.1em; }
+    .mono { font-size: 17px; font-weight: 700; fill: #23253A; font-family: Menlo, Consolas, monospace; }
+    .mono-small { font-size: 14px; font-weight: 700; fill: #23253A; font-family: Menlo, Consolas, monospace; }
+    .name { font-size: 16px; font-weight: 700; fill: #23253A; }
+    .what { font-size: 14px; fill: #5A5E78; }
+    .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+    .badge-text { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .link { stroke: #8A8FA0; stroke-width: 2; fill: none; stroke-dasharray: 3 5; stroke-linecap: round; }
+  </style>
+  <rect width='1000' height='500' rx='24' fill='url(#bg)'/>
+  <text x='48' y='58' class='kicker'>WHAT'S INSIDE A SKILL</text>
+  <text x='48' y='96' class='title'>A skill is a folder the agent loads in steps</text>
+
+  <g id='folder-card' filter='url(#lift)'>
+    <rect x='40' y='124' width='536' height='346' rx='20' fill='#FFFFFF'/>
+  </g>
+  <g id='folder'>
+    <path d='M64,146 L92,146 L100,154 L124,154 L124,182 L64,182 Z' fill='#4A4E6E'/>
+    <path d='M64,160 L124,160 L124,182 L64,182 Z' fill='#5B5F82'/>
+    <text x='138' y='172' class='mono'>markdown-to-docx/</text>
+  </g>
+  <g id='skill-md'>
+    <rect x='64' y='198' width='488' height='154' rx='14' fill='#FBFAFF' stroke='#E3E5EA' stroke-width='1.5'/>
+    <text x='84' y='226' class='mono-small'>SKILL.md</text>
+    <rect x='164' y='212' width='76' height='20' rx='10' fill='#23253A'/>
+    <text x='202' y='226' class='tag' fill='#FFFFFF' text-anchor='middle'>REQUIRED</text>
+    <rect x='80' y='240' width='456' height='48' rx='10' fill='#EEE9FF'/>
+    <rect x='80' y='240' width='6' height='48' rx='3' fill='#6842FF'/>
+    <text x='100' y='260' class='name'>Frontmatter</text>
+    <text x='100' y='279' class='what'>name, description, inputs, tools</text>
+    <rect x='80' y='296' width='456' height='48' rx='10' fill='#FFF1EC'/>
+    <rect x='80' y='296' width='6' height='48' rx='3' fill='#D96B4F'/>
+    <text x='100' y='316' class='name'>Instructions</text>
+    <text x='100' y='335' class='what'>goal, rules, gotchas, workflows</text>
+  </g>
+  <g id='files'>
+    <rect x='64' y='366' width='113' height='84' rx='12' fill='#F1F2F5'/>
+    <text x='78' y='396' class='mono-small'>scripts/</text>
+    <text x='78' y='418' class='what'>tested Python</text>
+    <rect x='189' y='366' width='113' height='84' rx='12' fill='#F1F2F5'/>
+    <text x='203' y='396' class='mono-small'>references/</text>
+    <text x='203' y='418' class='what'>Word mapping</text>
+    <rect x='314' y='366' width='113' height='84' rx='12' fill='#F1F2F5'/>
+    <text x='328' y='396' class='mono-small'>assets/</text>
+    <text x='328' y='418' class='what'>icon</text>
+    <rect x='439' y='366' width='113' height='84' rx='12' fill='#F1F2F5'/>
+    <text x='453' y='396' class='mono-small'>evals/</text>
+    <text x='453' y='418' class='what'>test cases</text>
+  </g>
+
+  <g id='load-card' filter='url(#lift)'>
+    <rect x='620' y='124' width='340' height='346' rx='20' fill='#FFFFFF'/>
+  </g>
+  <g id='load-steps'>
+    <text x='644' y='154' class='label'>HOW QUICK LOADS IT</text>
+    <rect x='644' y='170' width='292' height='84' rx='12' fill='#EEE9FF'/>
+    <circle cx='668' cy='194' r='12' fill='#6842FF'/><text x='668' y='199' class='badge-text' text-anchor='middle'>1</text>
+    <text x='690' y='199' class='name'>Discover</text>
+    <text x='668' y='224' class='what'>Reads the name and description</text>
+    <text x='668' y='242' class='what'>of every skill, in every chat</text>
+
+    <rect x='644' y='266' width='292' height='84' rx='12' fill='#FFF1EC'/>
+    <circle cx='668' cy='290' r='12' fill='#D96B4F'/><text x='668' y='295' class='badge-text' text-anchor='middle'>2</text>
+    <text x='690' y='295' class='name'>Activate</text>
+    <text x='668' y='320' class='what'>When a request matches, loads</text>
+    <text x='668' y='338' class='what'>the full instructions</text>
+
+    <rect x='644' y='362' width='292' height='84' rx='12' fill='#F1F2F5'/>
+    <circle cx='668' cy='386' r='12' fill='#4A4E6E'/><text x='668' y='391' class='badge-text' text-anchor='middle'>3</text>
+    <text x='690' y='391' class='name'>Load files</text>
+    <text x='668' y='416' class='what'>Loads only the files a step</text>
+    <text x='668' y='434' class='what'>names, when it needs them</text>
+  </g>
+  <g id='links'>
+    <path d='M536,264 C580,264 600,212 642,212' class='link' marker-end='url(#arrow)'/>
+    <path d='M536,320 C580,320 600,308 642,308' class='link' marker-end='url(#arrow)'/>
+    <path d='M552,408 C590,408 610,404 642,404' class='link' marker-end='url(#arrow)'/>
+  </g>
+</svg>

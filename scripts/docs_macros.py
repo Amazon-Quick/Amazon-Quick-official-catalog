@@ -1,7 +1,9 @@
-"""Macros module for dynamic catalog generation.
+"""Macros for the docs site.
 
-Reads catalog.json for categorization and asset type, then pulls
-display data from each asset's SKILL.md frontmatter.
+`skill_catalog()` lists every released skill and plugin from catalog.json, in a
+Roles section and an Industries section, with one table for each role or
+industry. Each row links to the item's generated page under catalog/, which
+scripts/catalog_pages.py writes before the build.
 """
 
 import json
@@ -11,88 +13,95 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel
 
-REPO_URL = "https://github.com/Amazon-Quick/amazon-quick-official-catalog"
+FRONTMATTER = re.compile(r"^---\s*\n(.+?)\n---", re.DOTALL)
+DESCRIPTION_LENGTH = 140
+SECTIONS = (("roles", "Roles"), ("industries", "Industries"))
 
 
-class AssetEntry(BaseModel):
-    path: str
-    type: str
-    name: str = ""
-    display_name: str = ""
-    icon: str = ""
-    description: str = ""
-    last_updated: str = "—"
-
-    @property
-    def label(self) -> str:
-        return self.display_name or self.name
-
-
-class Category(BaseModel):
+class CatalogRow(BaseModel):
     name: str
-    assets: list[AssetEntry] = []
+    asset_type: str
+    description: str
+    page: str
 
 
-def define_env(env):
-    @env.macro
-    def skill_catalog() -> str:
-        project_dir = Path(__file__).resolve().parent.parent
-        catalog_path = project_dir / "catalog.json"
+class CatalogGroup(BaseModel):
+    name: str
+    rows: list[CatalogRow]
 
-        if not catalog_path.exists():
-            return "_No catalog found._"
 
-        catalog_data = json.loads(catalog_path.read_text(encoding="utf-8"))
-        categories = _build_categories(project_dir, catalog_data)
+class CatalogSection(BaseModel):
+    name: str
+    groups: list[CatalogGroup]
 
-        if not categories:
-            return "_No assets found._"
 
+class CatalogListing:
+    """Reads catalog.json into a Roles section and an Industries section."""
+
+    def __init__(self, project_dir: Path) -> None:
+        self.project_dir = project_dir
+
+    def sections(self) -> list[CatalogSection]:
+        """Return each section that has assets, with its groups in catalog order."""
+        catalog = json.loads(
+            (self.project_dir / "catalog.json").read_text(encoding="utf-8")
+        )
         sections = []
-        for cat in categories:
-            lines = [
-                f"## {cat.name}\n",
-                "| Name | Type | Description | Updated |",
-                "|------|------|-------------|---------|",
-            ]
-            for a in cat.assets:
-                desc = _truncate(a.description, 100)
-                dl_url = f"{REPO_URL}/tree/main/{a.path}"
-                lines.append(
-                    f"| {a.icon} [{a.label}]({dl_url}) | {a.type.capitalize()} | {desc} | {a.last_updated} |"
-                )
-            sections.append("\n".join(lines))
+        for key, title in SECTIONS:
+            groups = []
+            for group in catalog.get(key, []):
+                rows = [self._row(asset) for asset in group.get("assets", [])]
+                if rows:
+                    groups.append(CatalogGroup(name=group["name"], rows=rows))
+            if groups:
+                sections.append(CatalogSection(name=title, groups=groups))
+        return sections
 
-        return "\n\n".join(sections)
+    def _row(self, asset: dict) -> CatalogRow:
+        folder = self.project_dir / asset["path"]
+        if asset["type"] == "plugin":
+            manifest = json.loads((folder / "plugin.json").read_text(encoding="utf-8"))
+            name = manifest.get("displayName") or folder.name
+            description = manifest.get("description", "")
+        else:
+            frontmatter = _frontmatter(folder / "SKILL.md")
+            name = frontmatter.get("display_name") or folder.name
+            description = frontmatter.get("description", "")
+        return CatalogRow(
+            name=name,
+            asset_type=asset["type"],
+            description=str(description),
+            page=f"catalog/{asset['type']}s/{folder.name}.md",
+        )
 
 
-def _build_categories(project_dir: Path, catalog_data: dict) -> list[Category]:
-    categories = []
-    for cat_data in catalog_data.get("categories", []):
-        entries = []
-        for asset in cat_data.get("assets", []):
-            asset_path = project_dir / asset["path"]
-            skill_file = asset_path / "SKILL.md"
-            frontmatter = _parse_frontmatter(skill_file) if skill_file.exists() else {}
-            entries.append(
-                AssetEntry(
-                    path=asset["path"],
-                    type=asset["type"],
-                    name=frontmatter.get("name", asset_path.name),
-                    display_name=frontmatter.get("display_name", ""),
-                    icon=frontmatter.get("icon", ""),
-                    description=frontmatter.get("description", ""),
-                    last_updated=frontmatter.get("last_updated", "—"),
-                )
+class CatalogTableRenderer:
+    """Renders each section as a heading with one table per group under it."""
+
+    def render(self, sections: list[CatalogSection]) -> str:
+        """Return the sections, with level-3 section and level-4 group headings."""
+        parts = []
+        for section in sections:
+            parts.append(f"### {section.name}")
+            parts.extend(self._table(group) for group in section.groups)
+        return "\n\n".join(parts)
+
+    def _table(self, group: CatalogGroup) -> str:
+        lines = [
+            f"#### {group.name}\n",
+            "| Name | Type | Description |",
+            "| --- | --- | --- |",
+        ]
+        for row in group.rows:
+            lines.append(
+                f"| [{_cell(row.name)}]({row.page}) | {row.asset_type.capitalize()}"
+                f" | {_cell(_truncate(row.description))} |"
             )
-        if entries:
-            categories.append(Category(name=cat_data["name"], assets=entries))
-    return categories
+        return "\n".join(lines)
 
 
-def _parse_frontmatter(path: Path) -> dict:
-    content = path.read_text(encoding="utf-8")
-    match = re.match(r"^(?:---|\_{3,})\s*\n(.+?)\n(?:---|\_{3,})", content, re.DOTALL)
+def _frontmatter(path: Path) -> dict:
+    match = FRONTMATTER.match(path.read_text(encoding="utf-8"))
     if not match:
         return {}
     try:
@@ -101,8 +110,21 @@ def _parse_frontmatter(path: Path) -> dict:
         return {}
 
 
-def _truncate(text: str, length: int) -> str:
-    text = text.replace("|", "\\|").replace("\n", " ")
-    if len(text) <= length:
+def _truncate(text: str) -> str:
+    text = " ".join(text.split())
+    if len(text) <= DESCRIPTION_LENGTH:
         return text
-    return text[: length - 1] + "…"
+    return text[: DESCRIPTION_LENGTH - 1].rstrip() + "…"
+
+
+def _cell(text: str) -> str:
+    return text.replace("|", "\\|")
+
+
+def define_env(env):
+    listing = CatalogListing(project_dir=Path(__file__).resolve().parent.parent)
+    renderer = CatalogTableRenderer()
+
+    @env.macro
+    def skill_catalog() -> str:
+        return renderer.render(listing.sections())

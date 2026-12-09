@@ -1,0 +1,416 @@
+{
+  "description": "The name the docs site shows for each ConnectorType in plugin.schema.json. Each name is the title of the connector's AWS Quick User Guide page, or the product's own name when the guide has no page. A type with no name shows its type value.",
+  "connector_types": [
+    {
+      "type": "SERVICENOW_NOW_PLATFORM",
+      "name": "ServiceNow"
+    },
+    {
+      "type": "SALESFORCE_CRM",
+      "name": "Salesforce"
+    },
+    {
+      "type": "MICROSOFT_OUTLOOK",
+      "name": "Microsoft Outlook"
+    },
+    {
+      "type": "GOOGLE_DRIVE",
+      "name": "Google Drive"
+    },
+    {
+      "type": "PAGERDUTY_ADVANCE",
+      "name": "PagerDuty Advance"
+    },
+    {
+      "type": "JIRA_CLOUD",
+      "name": "Atlassian Jira Cloud"
+    },
+    {
+      "type": "ATLASSIAN_CONFLUENCE",
+      "name": "Atlassian Confluence Cloud"
+    },
+    {
+      "type": "AMAZON_S3",
+      "name": "Amazon S3"
+    },
+    {
+      "type": "AMAZON_BEDROCK_AGENT_RUNTIME",
+      "name": "Amazon Bedrock Agent"
+    },
+    {
+      "type": "AMAZON_BEDROCK_RUNTIME",
+      "name": "Amazon Bedrock Runtime"
+    },
+    {
+      "type": "AMAZON_BEDROCK_DATA_AUTOMATION_RUNTIME",
+      "name": "Amazon Bedrock Data Automation"
+    },
+    {
+      "type": "AMAZON_TEXTRACT",
+      "name": "Amazon Textract"
+    },
+    {
+      "type": "AMAZON_COMPREHEND",
+      "name": "Amazon Comprehend"
+    },
+    {
+      "type": "AMAZON_COMPREHEND_MEDICAL",
+      "name": "Amazon Comprehend Medical"
+    },
+    {
+      "type": "MICROSOFT_ONEDRIVE",
+      "name": "Microsoft OneDrive"
+    },
+    {
+      "type": "MICROSOFT_SHAREPOINT",
+      "name": "Microsoft SharePoint"
+    },
+    {
+      "type": "MICROSOFT_TEAMS",
+      "name": "Microsoft Teams"
+    },
+    {
+      "type": "SAP_BUSINESSPARTNER",
+      "name": "SAP Business Partner"
+    },
+    {
+      "type": "SAP_PRODUCTMASTERDATA",
+      "name": "SAP Product Master"
+    },
+    {
+      "type": "SAP_PHYSICALINVENTORY",
+      "name": "SAP Physical Inventory Documents"
+    },
+    {
+      "type": "SAP_BILLOFMATERIALS",
+      "name": "SAP Bill of Materials"
+    },
+    {
+      "type": "SAP_MATERIALSTOCK",
+      "name": "SAP Material Stock"
+    },
+    {
+      "type": "ZENDESK_SUITE",
+      "name": "Zendesk Suite"
+    },
+    {
+      "type": "SMARTSHEET",
+      "name": "Smartsheet"
+    },
+    {
+      "type": "SLACK",
+      "name": "Slack"
+    },
+    {
+      "type": "ASANA",
+      "name": "Asana"
+    },
+    {
+      "type": "BAMBOO_HR",
+      "name": "BambooHR"
+    },
+    {
+      "type": "FACTSET",
+      "name": "FactSet"
+    },
+    {
+      "type": "BOX_AGENT",
+      "name": "Box Agent"
+    },
+    {
+      "type": "S_AND_P_GLOBAL_ENERGY",
+      "name": "S&P Global Energy"
+    },
+    {
+      "type": "PAGER_DUTY_AGENT",
+      "name": "PagerDuty Agent"
+    },
+    {
+      "type": "S_AND_P_GLOBAL_MARKET_INTELLIGENCE",
+      "name": "S&P Global Market Intelligence"
+    },
+    {
+      "type": "CANVA_AGENT",
+      "name": "Canva Agent"
+    },
+    {
+      "type": "VISIER_AGENT",
+      "name": "Visier Agent"
+    },
+    {
+      "type": "REVINOVA_AGENT",
+      "name": "Revinova Agent"
+    },
+    {
+      "type": "GITHUB",
+      "name": "GitHub"
+    },
+    {
+      "type": "NOTION",
+      "name": "Notion"
+    },
+    {
+      "type": "LINEAR",
+      "name": "Linear"
+    },
+    {
+      "type": "HUGGINGFACE",
+      "name": "HuggingFace"
+    },
+    {
+      "type": "MONDAY",
+      "name": "Monday.com"
+    },
+    {
+      "type": "HUBSPOT",
+      "name": "HubSpot"
+    },
+    {
+      "type": "INTERCOM",
+      "name": "Intercom"
+    },
+    {
+      "type": "STRIPE",
+      "name": "Stripe"
+    },
+    {
+      "type": "NEW_RELIC",
+      "name": "New Relic"
+    },
+    {
+      "type": "SNOWFLAKE",
+      "name": "Snowflake Cortex Agent"
+    },
+    {
+      "type": "ZAPIER",
+      "name": "Zapier"
+    },
+    {
+      "type": "MOODYS",
+      "name": "Moodys GenAI Ready Data"
+    },
+    {
+      "type": "DROPBOX",
+      "name": "Dropbox"
+    },
+    {
+      "type": "GOOGLE_MEET",
+      "name": "Google Meet"
+    },
+    {
+      "type": "GOOGLE_SHEETS",
+      "name": "Google Sheets"
+    },
+    {
+      "type": "GOOGLE_DOCS",
+      "name": "Google Docs"
+    },
+    {
+      "type": "GOOGLE_SLIDES",
+      "name": "Google Slides"
+    },
+    {
+      "type": "GOOGLE_ANALYTICS",
+      "name": "Google Analytics"
+    },
+    {
+      "type": "GOOGLE_CALENDAR",
+      "name": "Google Calendar"
+    },
+    {
+      "type": "GMAIL",
+      "name": "Gmail"
+    },
+    {
+      "type": "ZOOM",
+      "name": "Zoom"
+    },
+    {
+      "type": "QUICKBOOKS",
+      "name": "QuickBooks"
+    },
+    {
+      "type": "AIRTABLE",
+      "name": "Airtable"
+    },
+    {
+      "type": "MICROSOFT_ONENOTE",
+      "name": "Microsoft OneNote"
+    },
+    {
+      "type": "WORKDAY",
+      "name": "Workday"
+    },
+    {
+      "type": "GOOGLE_CHAT",
+      "name": "Google Chat"
+    },
+    {
+      "type": "SHOPIFY",
+      "name": "Shopify"
+    },
+    {
+      "type": "FIGMA",
+      "name": "Figma"
+    },
+    {
+      "type": "WHATSAPP",
+      "name": "WhatsApp"
+    },
+    {
+      "type": "CALENDLY",
+      "name": "Calendly"
+    },
+    {
+      "type": "GITLAB",
+      "name": "GitLab"
+    },
+    {
+      "type": "BITBUCKET",
+      "name": "Bitbucket"
+    },
+    {
+      "type": "TWILIO",
+      "name": "Twilio"
+    },
+    {
+      "type": "ADOBE",
+      "name": "Adobe Marketing Agent"
+    },
+    {
+      "type": "CISCO_WEBEX_VIDCAST",
+      "name": "Cisco Webex Video Messaging"
+    },
+    {
+      "type": "CISCO_WEBEX_MEETINGS",
+      "name": "Cisco Webex Meetings"
+    },
+    {
+      "type": "DUN_AND_BRADSTREET",
+      "name": "Dun & Bradstreet"
+    },
+    {
+      "type": "AMPLITUDE",
+      "name": "Amplitude"
+    },
+    {
+      "type": "HG_INSIGHTS",
+      "name": "HG Insights"
+    },
+    {
+      "type": "ZOOM_INFO",
+      "name": "ZoomInfo"
+    },
+    {
+      "type": "BOX",
+      "name": "Box"
+    },
+    {
+      "type": "CANVA",
+      "name": "Canva"
+    },
+    {
+      "type": "VISIER",
+      "name": "Visier Agent"
+    },
+    {
+      "type": "CISCO_WORKSPACES",
+      "name": "Cisco Workspaces"
+    },
+    {
+      "type": "BEE",
+      "name": "Bee"
+    },
+    {
+      "type": "AMAZON_SELLING_PARTNER",
+      "name": "Amazon Selling Partner"
+    },
+    {
+      "type": "GONG",
+      "name": "Gong"
+    },
+    {
+      "type": "META_ADS",
+      "name": "Meta ads"
+    },
+    {
+      "type": "VERISK",
+      "name": "Verisk Underwriting Intelligence"
+    },
+    {
+      "type": "DOCUSIGN",
+      "name": "Docusign"
+    },
+    {
+      "type": "EPIQ_AI",
+      "name": "Epiq AI"
+    },
+    {
+      "type": "INFORMATICA_CATALOG_DISCOVERY",
+      "name": "Informatica Catalog Discovery"
+    },
+    {
+      "type": "INFORMATICA_DATA_EXPLORER",
+      "name": "Informatica Data Exploration Agent"
+    },
+    {
+      "type": "LUMINANCE",
+      "name": "Luminance"
+    },
+    {
+      "type": "NET_DOCUMENTS",
+      "name": "NetDocuments"
+    },
+    {
+      "type": "MOODYS_GROWTH_STRATEGY"
+    },
+    {
+      "type": "HARVEY_LEGAL_AI",
+      "name": "Harvey AI"
+    },
+    {
+      "type": "CORNERSTONE_ON_DEMAND",
+      "name": "Cornerstone OnDemand"
+    },
+    {
+      "type": "PLAID",
+      "name": "Plaid"
+    },
+    {
+      "type": "TURBOTAX",
+      "name": "TurboTax"
+    },
+    {
+      "type": "XERO",
+      "name": "Xero"
+    },
+    {
+      "type": "ZOHO_EMAIL",
+      "name": "Zoho Mail"
+    },
+    {
+      "type": "ZOHO_CRM",
+      "name": "Zoho CRM"
+    },
+    {
+      "type": "AWS_EVENTS_CENTRAL",
+      "name": "AWS Events Central"
+    },
+    {
+      "type": "FABRIC_IQ",
+      "name": "Fabric IQ"
+    },
+    {
+      "type": "TABLEAU",
+      "name": "Tableau"
+    },
+    {
+      "type": "CLIO",
+      "name": "Clio"
+    },
+    {
+      "type": "LEGORA",
+      "name": "Legora"
+    }
+  ]
+}

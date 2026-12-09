@@ -12,6 +12,8 @@ build/
 # MkDocs
 site/
 public/
+# Catalog pages that scripts/catalog_pages.py generates before each docs build
+docs/catalog/
 
 # Dependencies
 node_modules/
@@ -33,3 +35,6 @@ Thumbs.db
 *.env
 .env.*
 .kiro
+
+# Agent run records: briefs, reviews, and reports
+.agents/

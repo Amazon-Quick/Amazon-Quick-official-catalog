@@ -1,0 +1,105 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='600' viewBox='0 0 1000 600' font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+  <title>Every change to a skill goes around the same cycle</title>
+  <desc>A ring of steps that runs clockwise: Design, Plan, Build, Review, Save, Audit, Evaluate, Test, and Publish. You do Design, Review, Test, and Publish. Quick does Plan, Build, Save, Audit, and Evaluate with the Skill Architect skill. After Publish, the next change starts again at Design. When an audit or evaluation check fails, the cycle goes back to Build.</desc>
+  <defs>
+    <linearGradient id='you-fill' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0' stop-color='#E98B71'/>
+      <stop offset='1' stop-color='#D96B4F'/>
+    </linearGradient>
+    <linearGradient id='skill-fill' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0' stop-color='#4A4E6E'/>
+      <stop offset='1' stop-color='#34374F'/>
+    </linearGradient>
+    <marker id='arrow-loop' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'>
+      <path d='M0,0 L10,5 L0,10 z' fill='#6842FF'/>
+    </marker>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='#F6F4FF'/>
+      <stop offset='1' stop-color='#FFF7F3'/>
+    </linearGradient>
+    <filter id='lift' x='-10%' y='-10%' width='120%' height='140%'>
+      <feDropShadow dx='0' dy='3' stdDeviation='4' flood-color='#3D405B' flood-opacity='0.14'/>
+    </filter>
+  </defs>
+  <style>
+    .title { font-size: 30px; font-weight: 700; fill: #23253A; letter-spacing: -0.01em; }
+    .kicker { font-size: 14px; font-weight: 700; fill: #6842FF; letter-spacing: 0.12em; }
+    .label { font-size: 13px; font-weight: 700; fill: #5A5E78; letter-spacing: 0.1em; }
+    .seg { stroke: #FFFFFF; stroke-width: 7; stroke-linejoin: round; }
+    .you { fill: url(#you-fill); }
+    .skill { fill: url(#skill-fill); }
+    .step { font-size: 21px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.01em; }
+    .loop { stroke: #6842FF; stroke-width: 3.5; fill: none; stroke-dasharray: 9 7; stroke-linecap: round; }
+    .loop-label { font-size: 20px; font-weight: 700; fill: #5A3BE0; }
+    .who { font-size: 17px; font-weight: 700; fill: #23253A; }
+    .steps { font-size: 15px; fill: #5A5E78; }
+  </style>
+  <rect width='1000' height='600' rx='24' fill='url(#bg)'/>
+  <text x='48' y='58' class='kicker'>HOW A SKILL SHIPS</text>
+  <text x='48' y='96' class='title'>Every change to a skill goes around the same cycle</text>
+  <g id='ring-card' filter='url(#lift)'>
+    <rect x='40' y='124' width='560' height='450' rx='20' fill='#FFFFFF'/>
+  </g>
+  <g id='ring' transform='translate(320,366) scale(0.78) translate(-500,-420)'>
+
+  <g id='segments'>
+    <path id='design' class='seg you' d='M414.5,185.1 A250,250 0 0 1 585.5,185.1 L551.3,279.0 A150,150 0 0 0 448.7,279.0 Z'/>
+    <path id='plan' class='seg skill' d='M585.5,185.1 A250,250 0 0 1 716.5,295.0 L629.9,345.0 A150,150 0 0 0 551.3,279.0 Z'/>
+    <path id='build' class='seg skill' d='M716.5,295.0 A250,250 0 0 1 746.2,463.4 L647.7,446.0 A150,150 0 0 0 629.9,345.0 Z'/>
+    <path id='review' class='seg you' d='M746.2,463.4 A250,250 0 0 1 660.7,611.5 L596.4,534.9 A150,150 0 0 0 647.7,446.0 Z'/>
+    <path id='save' class='seg skill' d='M660.7,611.5 A250,250 0 0 1 500.0,670.0 L500.0,570.0 A150,150 0 0 0 596.4,534.9 Z'/>
+    <path id='audit' class='seg skill' d='M500.0,670.0 A250,250 0 0 1 339.3,611.5 L403.6,534.9 A150,150 0 0 0 500.0,570.0 Z'/>
+    <path id='evaluate' class='seg skill' d='M339.3,611.5 A250,250 0 0 1 253.8,463.4 L352.3,446.0 A150,150 0 0 0 403.6,534.9 Z'/>
+    <path id='test' class='seg you' d='M253.8,463.4 A250,250 0 0 1 283.5,295.0 L370.1,345.0 A150,150 0 0 0 352.3,446.0 Z'/>
+    <path id='publish' class='seg you' d='M283.5,295.0 A250,250 0 0 1 414.5,185.1 L448.7,279.0 A150,150 0 0 0 370.1,345.0 Z'/>
+  </g>
+
+
+  <g id='labels'>
+    <text x='500.0' y='227.0' class='step' text-anchor='middle'>Design</text>
+    <text x='628.6' y='273.8' class='step' text-anchor='middle'>Plan</text>
+    <text x='697.0' y='392.3' class='step' text-anchor='middle'>Build</text>
+    <text x='673.2' y='527.0' class='step' text-anchor='middle'>Review</text>
+    <text x='568.4' y='614.9' class='step' text-anchor='middle'>Save</text>
+    <text x='431.6' y='614.9' class='step' text-anchor='middle'>Audit</text>
+    <text x='326.8' y='527.0' class='step' text-anchor='middle'>Evaluate</text>
+    <text x='303.0' y='392.3' class='step' text-anchor='middle'>Test</text>
+    <text x='371.4' y='273.8' class='step' text-anchor='middle'>Publish</text>
+  </g>
+
+  <g id='fix-loop'>
+    <path d='M411.3,525.7 Q500,430 633.9,396.4' class='loop' marker-end='url(#arrow-loop)'/>
+    <text x='545' y='350' class='loop-label' text-anchor='middle'>a check fails:</text>
+    <text x='545' y='376' class='loop-label' text-anchor='middle'>back to Build</text>
+  </g>
+
+  <g id='next-change'>
+    <path d='M320.0,205.5 A280,280 0 0 1 461.0,142.7' class='loop' marker-end='url(#arrow-loop)'/>
+    <text x='300' y='190' class='loop-label' text-anchor='end'>next change</text>
+  </g>
+
+  </g>
+  <g id='who-card' filter='url(#lift)'>
+    <rect x='624' y='124' width='336' height='450' rx='20' fill='#FFFFFF'/>
+  </g>
+  <g id='who'>
+    <text x='648' y='156' class='label'>WHO DOES EACH STEP</text>
+    <rect x='648' y='176' width='288' height='100' rx='14' fill='#FFF1EC'/>
+    <rect x='668' y='196' width='18' height='18' rx='5' class='you'/>
+    <text x='696' y='211' class='who'>You</text>
+    <text x='668' y='240' class='steps'>Design, Review, Test,</text>
+    <text x='668' y='260' class='steps'>Publish</text>
+    <rect x='648' y='290' width='288' height='100' rx='14' fill='#EEEDF5'/>
+    <rect x='668' y='310' width='18' height='18' rx='5' class='skill'/>
+    <text x='696' y='325' class='who'>Quick with Skill Architect</text>
+    <text x='668' y='354' class='steps'>Plan, Build, Save, Audit,</text>
+    <text x='668' y='374' class='steps'>Evaluate</text>
+    <rect x='648' y='404' width='288' height='146' rx='14' fill='#F6F4FF'/>
+    <line x1='668' y1='432' x2='708' y2='432' class='loop'/>
+    <text x='720' y='438' class='who' style='fill:#5A3BE0'>Back to an earlier step</text>
+    <text x='668' y='468' class='steps'>A failed audit or evaluation</text>
+    <text x='668' y='488' class='steps'>check goes back to Build.</text>
+    <text x='668' y='516' class='steps'>After Publish, the next change</text>
+    <text x='668' y='536' class='steps'>starts again at Design.</text>
+  </g>
+</svg>

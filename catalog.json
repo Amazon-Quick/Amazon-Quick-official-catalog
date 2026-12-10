@@ -41,6 +41,13 @@
           "id": "8bf602e7-972f-4f69-9959-e0bbe3fc0092",
           "checksum": "sha256:585bf2aef1cdf8f22b6a25a20559966b20fcffc16638d02f8c7fe1b81deada0d",
           "priority": 85
+        },
+        {
+          "path": "skills/aws-quick/quick-wrapped",
+          "type": "skill",
+          "priority": 96,
+          "id": "32cfcbf5-c496-4c51-bf6a-1ce962c15fec",
+          "checksum": "sha256:da4dd819bc89b02b5aba2785e5b9e16153d5cf4d76860fe12f626969db729765"
         }
       ]
     },
@@ -445,7 +452,7 @@
         {
           "path": "plugins/finance/financial-planning-analysis",
           "type": "plugin",
-          "checksum": "sha256:8257bfffc3026cb0724d1f96c2dedae35a659460d5959b9e039e617d58dda541",
+          "checksum": "sha256:d7804354a12a34bfbb23ad3096385241d7e21694a4b4c632246a788010104323",
           "id": "8f17c2e0-41c4-48f3-8cb8-cd79680774cd"
         }
       ]
@@ -1597,6 +1604,10 @@
         {
           "path": "plugins/aws-events/reinvent",
           "type": "plugin"
+        },
+        {
+          "path": "skills/aws-quick/quick-wrapped",
+          "type": "skill"
         }
       ]
     },

@@ -1,0 +1,75 @@
+{
+  "name": "product-manager",
+  "displayName": "Product Manager",
+  "description": "This plugin is for product managers who decide what to build and explain why. With its skills, you can write a product requirements document (PRD) or a press release and FAQ after a short discovery interview. You can prioritize the backlog with RICE, WSJF, or MoSCoW and see it as a Now, Next, and Later roadmap. Customer feedback from surveys, tickets, interviews, or a chat channel becomes ranked themes with redacted quotes, each linked to backlog items. You can also build a business case with three financial scenarios, run a SWOT analysis, track product goals, generate release notes, and turn meeting notes into action items. The prioritization and feedback skills read your backlog from Jira or Asana, and no skill changes anything there until you approve the exact changes. It works with Jira or Asana, Slack or Microsoft Teams, and GitHub, GitLab, or Bitbucket; connect the ones your team uses. Scores and forecasts are estimates, so validate important decisions with your team and customers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AWS"
+  },
+  "icon": "assets/lightbulb.svg",
+  "roles": [
+    "product"
+  ],
+  "skills": [
+    "product/prd-writer",
+    "product/backlog-prioritizer",
+    "product/customer-feedback-synthesizer",
+    "leadership/business-case-builder",
+    "leadership/swot-analysis-generator",
+    "leadership/goal-tracker-reporter",
+    "software-engineering/release-notes-generator",
+    "general-productivity/meeting-notes-to-actions"
+  ],
+  "connectors": [
+    {
+      "key": "jira",
+      "label": "Jira Cloud",
+      "description": "Prioritization reads the backlog and writes ranks only after approval; the PRD writer creates an approved epic; feedback reads tagged tickets.",
+      "type": "JIRA_CLOUD",
+      "required": false
+    },
+    {
+      "key": "asana",
+      "label": "Asana",
+      "description": "Prioritization reads the backlog and writes ranks only after approval; the PRD writer creates an approved epic; feedback reads tagged tickets.",
+      "type": "ASANA",
+      "required": false
+    },
+    {
+      "key": "slack",
+      "label": "Slack",
+      "description": "Feedback reads a channel you name; results are shared only after you approve the text and channel.",
+      "type": "SLACK",
+      "required": false
+    },
+    {
+      "key": "teams",
+      "label": "Microsoft Teams",
+      "description": "Feedback reads a channel you name; results are shared only after you approve the text and channel.",
+      "type": "MICROSOFT_TEAMS",
+      "required": false
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "GITHUB",
+      "required": false
+    },
+    {
+      "key": "gitlab",
+      "label": "GitLab",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "GITLAB",
+      "required": false
+    },
+    {
+      "key": "bitbucket",
+      "label": "Bitbucket",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "BITBUCKET",
+      "required": false
+    }
+  ],
+  "id": "8ce12f4d-7871-4515-81d7-1a5d50e802a5"
+}

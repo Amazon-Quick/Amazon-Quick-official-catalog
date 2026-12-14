@@ -1481,6 +1481,37 @@
           "checksum": "sha256:aad5522a5037ef93f329f3f00448a31fe286aa5bd4e9d183ccace24c515b1335"
         }
       ]
+    },
+    {
+      "name": "Product",
+      "slug": "product",
+      "description": "Decide what to build, write requirements, and turn customer feedback into a prioritized roadmap.",
+      "assets": [
+        {
+          "path": "skills/product/prd-writer",
+          "type": "skill",
+          "id": "36bf2281-d543-4402-be9c-391c9368e6f0",
+          "checksum": "sha256:070feeac9a5f83ee14c417ebdce030862787b6f80829930b2ab0093900dcba80"
+        },
+        {
+          "path": "skills/product/backlog-prioritizer",
+          "type": "skill",
+          "id": "fedc2908-7f73-4213-9721-14e5be7e2c70",
+          "checksum": "sha256:8639e0de3b876ebe42e860e4756e0af2dd6a0a5413579113b083f8100aa342ba"
+        },
+        {
+          "path": "skills/product/customer-feedback-synthesizer",
+          "type": "skill",
+          "id": "2e523271-91f3-47a6-9362-395d4e5306ba",
+          "checksum": "sha256:7a479da74c508cabc939231f1ce1b83cea5e09cfa4cba8ee014965d330596cd8"
+        },
+        {
+          "path": "plugins/product/product-manager",
+          "type": "plugin",
+          "id": "8ce12f4d-7871-4515-81d7-1a5d50e802a5",
+          "checksum": "sha256:5d09c91eb6ff6495da33aeba491899214819cb007372bf8e77afdc1fb130e8c5"
+        }
+      ]
     }
   ],
   "roles": [
@@ -2248,6 +2279,29 @@
         },
         {
           "path": "plugins/software-engineering/engineering-lead-teams",
+          "type": "plugin"
+        }
+      ]
+    },
+    {
+      "slug": "product",
+      "name": "Product",
+      "description": "For product managers who define what to build, prioritize the backlog, and turn customer feedback into roadmaps.",
+      "assets": [
+        {
+          "path": "skills/product/prd-writer",
+          "type": "skill"
+        },
+        {
+          "path": "skills/product/backlog-prioritizer",
+          "type": "skill"
+        },
+        {
+          "path": "skills/product/customer-feedback-synthesizer",
+          "type": "skill"
+        },
+        {
+          "path": "plugins/product/product-manager",
           "type": "plugin"
         }
       ]

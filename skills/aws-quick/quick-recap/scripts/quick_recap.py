@@ -416,6 +416,18 @@ class ChatStatsCalculator:
         result.longest_message_words = max(counts, default=0)
 
 
+# The AWS Quick sandbox runs a script with type hints kept as text and no importable
+# module, so each model is rebuilt here, once every model exists, to resolve its hints.
+for _model in [
+    value
+    for value in list(globals().values())
+    if isinstance(value, type)
+    and issubclass(value, BaseModel)
+    and value is not BaseModel
+]:
+    _model.model_rebuild(force=True, _types_namespace=globals())
+
+
 class StoryRenderer:
     """Builds the story page from the template text and a story (pure)."""
 

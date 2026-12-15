@@ -1,9 +1,9 @@
 ---
-description: "Exact queries and counting rules for the Quick Wrapped chat stats, so every run gets the same numbers."
-last_updated: 2026-12-09
+description: "Exact queries and counting rules for the Quick recap chat stats, so every run gets the same numbers."
+last_updated: 2026-12-10
 ---
 
-# Quick Wrapped: chat stat queries
+# Quick recap: chat stat queries
 
 Run these with `query_conversations`. It returns at most 1,000 rows per call, so always page with `LIMIT 1000 OFFSET n` and keep going until a page returns fewer than 1,000 rows. A single unpaged call silently drops rows and changes every count.
 
@@ -36,6 +36,14 @@ SELECT SUM(lower(content) LIKE '%can you%') AS can_you, SUM(lower(content) LIKE 
 ```
 
 The counts are messages that contain the phrase, not every use. The go-to ask is the highest of the first four. The query returns only totals, so no message text is read.
+
+## Word count (counts only)
+
+```
+SELECT timestamp, CASE WHEN length(trim(content)) = 0 THEN 0 ELSE length(trim(content)) - length(replace(trim(content), ' ', '')) + 1 END AS words FROM session_messages WHERE role='user' AND timestamp >= START AND length(content) < 2000 ORDER BY timestamp, id LIMIT 1000 OFFSET n
+```
+
+Page it like the others and pass every row as `message_words`, `{"timestamp": ..., "words": ...}`, to the `stats` command. The query counts words in the database and returns only a number per message, so no message text is read. The command returns `words`, `pages` (words divided by 250) and `longest_message_words`. Use them as they are.
 
 ## Time zone
 

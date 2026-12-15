@@ -1,15 +1,33 @@
 """
-description: Unit tests for the Quick Wrapped chat stats, with injected rows and no filesystem.
-last_updated: 2026-12-09
+description: Unit tests for the Quick recap chat stats, with injected rows and no filesystem. They load the script the way AWS Quick does.
+last_updated: 2026-12-10
 """
 
 import datetime as dt
+import importlib.util
+import sys
 import unittest
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from quick_wrapped_models import ChatSession, StatsRequest
-from quick_wrapped_stats import ChatStatsCalculator
+SKILL_DIR = Path(__file__).resolve().parents[3]
 
+
+def load() -> dict[str, object]:
+    """Load the script as one module from its file path, with no import path."""
+    path = SKILL_DIR / "scripts" / "quick_recap.py"
+    spec = importlib.util.spec_from_file_location("quick_recap", path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules["quick_recap"] = module
+    spec.loader.exec_module(module)
+    return vars(module)
+
+
+QR = load()
+
+ChatSession = QR["ChatSession"]
+StatsRequest = QR["StatsRequest"]
+ChatStatsCalculator = QR["ChatStatsCalculator"]
 LA = "America/Los_Angeles"
 
 
@@ -18,7 +36,7 @@ def stamp(year: int, month: int, day: int, hour: int, zone: str = LA) -> float:
     return dt.datetime(year, month, day, hour, tzinfo=ZoneInfo(zone)).timestamp()
 
 
-def request(**overrides: object) -> StatsRequest:
+def request(**overrides: object):
     fields: dict[str, object] = {"year": 2026, "time_zone": LA}
     fields.update(overrides)
     return StatsRequest.model_validate(fields)
@@ -72,6 +90,17 @@ class TestChatStatsCalculator(unittest.TestCase):
         ).compute()
         self.assertEqual((result.project.chats, result.project.span_days), (2, 10))
         self.assertEqual(result.title_words[0].word, "atlas")
+
+    def test_compute_totals_words_pages_and_longest_message(self) -> None:
+        rows = [
+            {"timestamp": stamp(2026, 4, 1, 9), "words": 300},
+            {"timestamp": stamp(2026, 4, 2, 9), "words": 200},
+            {"timestamp": stamp(2025, 12, 31, 20), "words": 999},
+        ]
+        result = ChatStatsCalculator(request(message_words=rows)).compute()
+        self.assertEqual(
+            (result.words, result.pages, result.longest_message_words), (500, 2, 300)
+        )
 
     def test_compute_marks_times_approximate_with_a_fixed_offset(self) -> None:
         result = ChatStatsCalculator(

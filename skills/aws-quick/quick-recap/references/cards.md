@@ -1,9 +1,9 @@
 ---
-description: "The JSON shapes the Quick Wrapped CLI takes: the stats request for the stats command, and the story (cards and recap cards) for the build and render commands, with an example of each."
-last_updated: 2026-12-09
+description: "The JSON shapes the Quick recap CLI takes: the stats request for the stats command, and the story (cards and recap cards) for the build and render commands, with an example of each."
+last_updated: 2026-12-10
 ---
 
-# Quick Wrapped: CLI input
+# Quick recap: CLI input
 
 Pass each JSON object as one string argument. The CLI rejects unknown keys and prints which field failed, with `exit_code` 2.
 
@@ -16,13 +16,14 @@ Pass each JSON object as one string argument. The CLI rejects unknown keys and p
 | `utc_offset_hours` | number | Only when the time zone isn't known. The result then has `times_approximate: true`. |
 | `sessions` | list | `{"title": ..., "created_at": <unix seconds>}` for each row of the chats query. |
 | `message_times` | list | The unix seconds of each row of the messages query. |
+| `message_words` | list | `{"timestamp": ..., "words": ...}` for each row of the word count query. |
 | `topic_words` | list | Optional. Words for the repeat project, picked from `title_words` of a first run. |
 
 ```json
-{"year": 2026, "time_zone": "America/Los_Angeles", "sessions": [{"title": "Budget plan", "created_at": 1785254400}], "message_times": [1785254460, 1785258000], "topic_words": []}
+{"year": 2026, "time_zone": "America/Los_Angeles", "sessions": [{"title": "Budget plan", "created_at": 1785254400}], "message_times": [1785254460, 1785258000], "message_words": [{"timestamp": 1785254460, "words": 12}], "topic_words": []}
 ```
 
-The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_chat`, `busiest_month`, `busiest_day`, `title_words`, `project`, `prime_time`, `after_midnight`, `after_midnight_nights`, and `times_approximate`. A key is missing or null when there was no data for it.
+The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_chat`, `busiest_month`, `busiest_day`, `title_words`, `project`, `prime_time`, `after_midnight`, `after_midnight_nights`, `words`, `pages`, `longest_message_words`, and `times_approximate`. A key is missing or null when there was no data for it.
 
 ## Story (`build --story-json ... --out <file.html>`, `render --story-json ...`)
 
@@ -31,10 +32,11 @@ The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_c
 | `year` | number | Shown in the page title and share text. |
 | `cards` | list | 1 to 12 story cards, in order. Alternate `theme`. |
 | `recap_cards` | list | Up to 2 recap cards for the end. |
+| `look` | object | `colors` (list of `#RRGGBB`), `glyphs` (name to a list of SVG path strings, 150 by 150 box), `layouts` (bands of `[column, row, width, height, color index, glyph name]` on a 6 by 4 grid) and `end_layouts`. Recreated from `assets/example-output.png`. `layouts` fit 6 columns by 4 rows, `end_layouts` (1 or 2 bands) fit 6 by 3, and blocks may not overlap. |
 
 A story card has `theme` (`dark` or `light`) and `label`, plus any of:
 
-- `big`: the headline number or word. Add `"name": true` when it is long, such as a name.
+- `big`: the headline number or word. Add `"name": true` when it is a name, or `"title": true` when it is a sentence, such as the intro title.
 - `head` and `body`: a short line and a sentence under it.
 - `items`: a numbered list of short strings, such as the top five topics.
 - `stats`: rows of `{"value": ..., "label": ...}`.
@@ -45,7 +47,7 @@ A recap card has `title`, `theme`, and `sections`, plus optional `sections_names
 ```json
 {"year": 2026,
  "cards": [
-  {"theme": "dark", "label": "Here's your 2026 Quick Wrapped", "big": "2026"},
+  {"theme": "dark", "label": "AWS Quick", "big": "Sam, here's your 2026 Quick recap", "title": true},
   {"theme": "light", "label": "Chats since you joined", "big": 189, "body": "Over 62 days with a new chat."},
   {"theme": "dark", "label": "Your hours", "stats": [{"value": "3 PM", "label": "Prime time"}, {"value": 16, "label": "Messages after midnight"}]}
  ],

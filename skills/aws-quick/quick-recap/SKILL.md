@@ -20,7 +20,7 @@ inputs:
     type: path
     required: false
 id: "32cfcbf5-c496-4c51-bf6a-1ce962c15fec"
-checksum: "sha256:24058a9e076ad2486747ade402ee94a2140ff62eaba5570ae12691856f0f3597"
+checksum: "sha256:e78adc1a5502adc767647be7f15cfd7761799d53482044162a80385f40e0687f"
 ---
 
 ## Overview
@@ -52,7 +52,7 @@ The skill's one script, `scripts/quick_recap.py`. It is a single file, so it loa
 </Definition - CLI>
 
 <Definition - Look>
-The block look is recreated at build time from one example image, `assets/example-output.png`, and is passed in the story's `look`. Open the image with file_read_image. Read the block colors with run_python (Pillow) as the most common non-black pixel colors, written as `#RRGGBB`. Draw each glyph shape as SVG path data in a 150 by 150 box and name it. Copy the four block bands as `layouts`: `[column, row, width, height, color index, glyph name]` on a 6 column by 4 row grid, with no overlaps. Add two `end_layouts` bands in the same style that fit 6 columns by 3 rows. Put `colors`, `glyphs` (name to a list of path strings), `layouts` and `end_layouts` in `look`. The `build` command rejects a block that does not fit or overlaps another, and its summary says which one, so fix it and run again. The shapes are your own drawing from the picture, so they will be close to the example, not identical. If the image can't be opened, leave `look` out, and the story uses plain gray blocks.
+The block look is recreated at build time from one example image, `assets/example-output.png`, and is passed in the story's `look`. Open the image with file_read_image. Read the block colors with run_python (Pillow) as the most common non-black pixel colors, written as `#RRGGBB`. Draw each glyph shape as SVG path data in a 150 by 150 box and name it. Copy the four block bands as `layouts`: `[column, row, width, height, color index, glyph name]` on a 6 column by 4 row grid, with no overlaps. Add two `end_layouts` bands that fit 6 columns by 3 rows, built only from the glyph names already drawn from the image. Draw only shapes you can see in the image, and never invent a new shape or name. Put `colors`, `glyphs` (name to a list of path strings), `layouts` and `end_layouts` in `look`. The `build` command rejects a block that does not fit or overlaps another, and its summary says which one, so fix it and run again. The shapes are your own drawing from the picture, so they will be close to the example, not identical. If the image can't be opened, leave `look` out, and the story uses plain gray blocks.
 </Definition - Look>
 
 </Definitions>

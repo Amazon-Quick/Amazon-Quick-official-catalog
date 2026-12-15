@@ -43,11 +43,11 @@
           "priority": 85
         },
         {
-          "path": "skills/aws-quick/quick-wrapped",
+          "path": "skills/aws-quick/quick-recap",
           "type": "skill",
           "priority": 96,
           "id": "32cfcbf5-c496-4c51-bf6a-1ce962c15fec",
-          "checksum": "sha256:da4dd819bc89b02b5aba2785e5b9e16153d5cf4d76860fe12f626969db729765"
+          "checksum": "sha256:24058a9e076ad2486747ade402ee94a2140ff62eaba5570ae12691856f0f3597"
         }
       ]
     },
@@ -1637,7 +1637,7 @@
           "type": "plugin"
         },
         {
-          "path": "skills/aws-quick/quick-wrapped",
+          "path": "skills/aws-quick/quick-recap",
           "type": "skill"
         }
       ]

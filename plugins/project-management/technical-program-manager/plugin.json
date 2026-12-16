@@ -1,8 +1,8 @@
 {
   "name": "technical-program-manager",
   "displayName": "Technical Program Manager",
-  "description": "This plugin is for technical program managers who coordinate work across several teams. With its skills, you can roll up a weekly program status with red, amber, and green ratings from stated criteria, milestone slips, risks, and asks. From a project plan, you can find the critical path and the tasks with slack, and you can build a scored risk register. A RACI matrix, a stakeholder map, and a communications plan come from your program scope. Before a launch, you can run a go/no-go review with evidence for each readiness item and a decision log. You can also record architecture decisions, generate release notes, track program goals, and turn meeting notes into owned action items. The status and launch skills read work items from Jira or Asana and change nothing there until you approve. It works with Jira or Asana and with Slack or Microsoft Teams; connect the ones your team uses. Review the results before you share them, and keep go/no-go decisions with the accountable owners.",
-  "version": "1.1.0",
+  "description": "This plugin is for technical program managers who coordinate work across several teams. With its skills, you can roll up a weekly program status with red, amber, and green ratings from stated criteria, milestone slips, risks, and asks. From a project plan, you can find the critical path and the tasks with slack, and you can build a scored risk register. A RACI matrix, a stakeholder map, and a communications plan come from your program scope. Before a launch, you can run a go/no-go review with evidence for each readiness item and a decision log. You can also record architecture decisions, generate release notes, track program goals, and turn meeting notes into owned action items. The status and launch skills read work items from Jira or Asana and change nothing there until you approve. It works with Jira or Asana, Slack or Microsoft Teams, and GitHub, GitLab, or Bitbucket; connect the ones your team uses. Review the results before you share them, and keep go/no-go decisions with the accountable owners.",
+  "version": "1.2.0",
   "author": {
     "name": "AWS"
   },
@@ -48,6 +48,27 @@
       "label": "Microsoft Teams",
       "description": "Status reports and go/no-go decisions post to a channel only after you approve the text.",
       "type": "MICROSOFT_TEAMS",
+      "required": false
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "GITHUB",
+      "required": false
+    },
+    {
+      "key": "gitlab",
+      "label": "GitLab",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "GITLAB",
+      "required": false
+    },
+    {
+      "key": "bitbucket",
+      "label": "Bitbucket",
+      "description": "Release notes read merged pull requests from the repository you name. Without it, paste a changelog or commit log.",
+      "type": "BITBUCKET",
       "required": false
     }
   ],

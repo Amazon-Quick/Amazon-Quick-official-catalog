@@ -26,10 +26,6 @@ from pydantic import (
 
 MAX_CARDS = 12
 MAX_RECAP_CARDS = 2
-BAND_COLUMNS = 6
-STORY_ROWS = 4
-RECAP_ROWS = 3
-BLOCK_FIELDS = 6
 AFTER_MIDNIGHT_END_HOUR = 5
 MIN_TITLE_WORD_LENGTH = 4
 TOP_TITLE_WORDS = 12
@@ -62,6 +58,11 @@ SCRIPT_SAFE = str.maketrans(
 class Theme(StrEnum):
     DARK = "dark"
     LIGHT = "light"
+
+
+class Art(StrEnum):
+    ROCKET = "rocket"
+    CLOCK = "clock"
 
 
 class StrictModel(BaseModel):
@@ -150,6 +151,7 @@ class StatsResult(BaseModel):
     words: int = 0
     pages: int = 0
     longest_message_words: int = 0
+    chats_by_month: list[int] = Field(default_factory=list)
 
 
 class StoryStat(StrictModel):
@@ -163,7 +165,7 @@ class StoryStat(StrictModel):
 
 
 class StoryCard(StrictModel):
-    theme: Theme
+    theme: Theme = Theme.DARK
     label: str = Field(min_length=1)
     big: str | None = None
     name: bool = Field(default=False, description="True for a name, such as a person.")
@@ -180,11 +182,36 @@ class StoryCard(StrictModel):
     stats_names: list[StoryStat] = Field(
         default_factory=list, description="Shown in place of stats after Include names."
     )
+    accent: bool = Field(
+        default=False,
+        description="True to color the big text with the second look color.",
+    )
+    section: str | None = Field(
+        default=None, description="Short name shown in the top line, such as People."
+    )
+    months: list[int] = Field(
+        default_factory=list,
+        max_length=12,
+        description="Chats in each month, January first.",
+    )
+    art: Art | None = Field(
+        default=None, description="A small animated outline: a rocket or a clock."
+    )
+    art_hour: int | None = Field(
+        default=None, ge=0, le=23, description="The hour the clock shows."
+    )
 
     @field_validator("big", mode="before")
     @classmethod
     def _big_as_text(cls, value):
         return None if value is None else str(value)
+
+    @field_validator("months")
+    @classmethod
+    def _months_not_negative(cls, value):
+        if any(count < 0 for count in value):
+            raise ValueError("months must not be negative")
+        return value
 
 
 class RecapSection(StrictModel):
@@ -216,14 +243,9 @@ class RecapCard(StrictModel):
 
 
 class Look(StrictModel):
-    """The block look, recreated from the example image at build time. The skill ships none of it."""
+    """The colors, read from the example image at build time. The skill ships none of them."""
 
     colors: list[str] = Field(min_length=1, max_length=12)
-    glyphs: dict[str, list[str]] = Field(min_length=1)
-    layouts: list[list[list[int | str]]] = Field(min_length=1, max_length=6)
-    end_layouts: list[list[list[int | str]]] = Field(
-        min_length=1, max_length=MAX_RECAP_CARDS
-    )
 
     @field_validator("colors")
     @classmethod
@@ -232,46 +254,6 @@ class Look(StrictModel):
             if len(color) != 7 or not color.startswith("#"):
                 raise ValueError(f"colors must be #RRGGBB, got {color!r}")
         return value
-
-    @model_validator(mode="after")
-    def _bands_fit(self):
-        self._check_bands(self.layouts, STORY_ROWS, "layouts")
-        self._check_bands(self.end_layouts, RECAP_ROWS, "end_layouts")
-        return self
-
-    def _check_bands(self, bands, rows, name):
-        for index, band in enumerate(bands):
-            taken = set()
-            for block in band:
-                where = f"{name}[{index}] block {block}"
-                if len(block) != BLOCK_FIELDS:
-                    raise ValueError(f"{where} needs {BLOCK_FIELDS} values")
-                col, row, width, height, color, glyph = block
-                if not all(isinstance(n, int) for n in block[:5]) or not isinstance(
-                    glyph, str
-                ):
-                    raise ValueError(f"{where} needs 5 whole numbers and a glyph name")
-                if (
-                    min(col, row) < 0
-                    or min(width, height) < 1
-                    or col + width > BAND_COLUMNS
-                    or row + height > rows
-                ):
-                    raise ValueError(
-                        f"{where} does not fit {BAND_COLUMNS} columns by {rows} rows"
-                    )
-                if not 0 <= color < len(self.colors):
-                    raise ValueError(f"{where} uses a color index with no color")
-                if glyph not in self.glyphs:
-                    raise ValueError(f"{where} uses a glyph that is not defined")
-                cells = {
-                    (c, r)
-                    for c in range(col, col + width)
-                    for r in range(row, row + height)
-                }
-                if cells & taken:
-                    raise ValueError(f"{where} overlaps another block")
-                taken |= cells
 
 
 class Story(StrictModel):
@@ -351,6 +333,7 @@ class ChatStatsCalculator:
         months = Counter(created.month for _, created in chats)
         month, month_chats = min(months.items(), key=lambda kv: (-kv[1], kv[0]))
         result.busiest_month = MonthCount(month=month, chats=month_chats)
+        result.chats_by_month = [months.get(number, 0) for number in range(1, 13)]
         days = Counter(dates)
         day, day_chats = min(days.items(), key=lambda kv: (-kv[1], kv[0]))
         result.busiest_day = DayCount(date=day.isoformat(), chats=day_chats)

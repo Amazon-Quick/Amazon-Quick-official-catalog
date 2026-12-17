@@ -20,7 +20,7 @@ inputs:
     type: path
     required: false
 id: "32cfcbf5-c496-4c51-bf6a-1ce962c15fec"
-checksum: "sha256:e78adc1a5502adc767647be7f15cfd7761799d53482044162a80385f40e0687f"
+checksum: "sha256:caf98de8224aa94979a1f216892b5bff8b3f07ea8d96bc25a08033bbcea020d1"
 ---
 
 ## Overview
@@ -52,7 +52,7 @@ The skill's one script, `scripts/quick_recap.py`. It is a single file, so it loa
 </Definition - CLI>
 
 <Definition - Look>
-The block look is recreated at build time from one example image, `assets/example-output.png`, and is passed in the story's `look`. Open the image with file_read_image. Read the block colors with run_python (Pillow) as the most common non-black pixel colors, written as `#RRGGBB`. Draw each glyph shape as SVG path data in a 150 by 150 box and name it. Copy the four block bands as `layouts`: `[column, row, width, height, color index, glyph name]` on a 6 column by 4 row grid, with no overlaps. Add two `end_layouts` bands that fit 6 columns by 3 rows, built only from the glyph names already drawn from the image. Draw only shapes you can see in the image, and never invent a new shape or name. Put `colors`, `glyphs` (name to a list of path strings), `layouts` and `end_layouts` in `look`. The `build` command rejects a block that does not fit or overlaps another, and its summary says which one, so fix it and run again. The shapes are your own drawing from the picture, so they will be close to the example, not identical. If the image can't be opened, leave `look` out, and the story uses plain gray blocks.
+The story takes its colors from one example image, `assets/example-output.png`, and passes them in the story's `look`. Open the image with file_read_image. Read the colors with run_python (Pillow) as the most common non-black pixel colors, written as `#RRGGBB`. Put orange first and yellow second, then the rest, and leave out pink. Put them in `look.colors`, and nothing else: the page draws no shapes from the image. Cards are black. The first color is the headline color on `light` cards and the Share button, and the second color is for numbers, the clock hour hand and the recap cards. The only pictures are the skill's own rocket and clock outlines, set with `art`. If the image can't be opened, leave `look` out, and the story uses white.
 </Definition - Look>
 
 </Definitions>
@@ -65,7 +65,7 @@ The block look is recreated at build time from one example image, `assets/exampl
 5. Pick the personality only from The Builder, The Connector, The Explorer, The Finisher and The Automator. It is a strengths-based label, never a score. Set `title` to true for sentence-length big text, such as the intro title, and `name` to true for a person's name. The personality card is never bare: add one short line and three `stats` rows from the user's own numbers (chats, chats on one project, days with a new chat).
 6. Do not show a "most-used mode" stat. Most people stay on their default.
 7. Convert timestamps to local time with the user's time zone, so the offset that applied on each date is used, never one fixed offset.
-8. The skill ships no brand colors, shapes or layouts. Build the `look` from `assets/example-output.png` as <Definition - Look> describes. Do not hand-write the story HTML. Always build it with the <Definition - CLI> `build` or `render` command and <Resource key="story-template">.
+8. The skill ships no brand colors or shapes. Take the `look` colors from `assets/example-output.png` as <Definition - Look> describes. Do not hand-write the story HTML. Always build it with the <Definition - CLI> `build` or `render` command and <Resource key="story-template">.
 9. Do not use em dashes in any card text.
 10. Every stat card shows a number. If a number is not available, drop the card. Never write a word such as "Mornings" where a count belongs.
 11. Get every number, including the word count, only from <Resource key="queries"> and the CLI's `stats` command. Never recount or estimate.
@@ -147,7 +147,7 @@ triggers=["Quick recap", "my year in Quick", "year in review", "my recap", "what
    Validate: at least three stats were found, each traces to a query, and `stats` returned exit_code 0.
    If fails: if `stats` returned exit_code 2, fix the field its summary names and run it again. If chat history and the graph both fail, offer a mini version from memory, or ask the user to run it on desktop.
 
-1. [Think] Choose the personality per Rule 5 and write the cards: an opening card that greets the user by first name when it is known from the conversation or memory, "{{first name}}, here's your {{year}} Quick recap" (set `title` to true), and otherwise reads "Here's your {{year}} Quick recap", then chats since joining, most connected person, top five topics, the project the user kept coming back to, hours (prime time plus <Definition - After Midnight> count), go-to ask, agent manners, word count (`words`, `pages` and `longest_message_words` from `stats`) and personality. Build the `look` per <Definition - Look>. Write the two <Definition - Recap Cards> for the end, with names only in `sections_names`, in the shapes <Resource key="cards"> gives.
+1. [Think] Choose the personality per Rule 5 and write the cards: an opening card that greets the user by first name when it is known from the conversation or memory, "{{first name}}, here's your {{year}} Quick recap" (set `title` to true), and otherwise reads "Here's your {{year}} Quick recap", then chats since joining, most connected person, top five topics, the project the user kept coming back to, hours (prime time plus <Definition - After Midnight> count), go-to ask, agent manners, word count (`words`, `pages` and `longest_message_words` from `stats`) and personality. Give each card a `section` (Chats, People, Projects, Topic, Hours, Asks, Manners, Words, You). Put `months` (`chats_by_month` from `stats`) on the chats card, set `art` to `rocket` on the project card, and set `art` to `clock` with `art_hour` (`prime_hour`) on the hours card, which shows prime time and after midnight as `stats` and no `big`. Set `theme` to `light` on every second card for an orange headline, and `accent` on the personality card. Build the `look` per <Definition - Look>. Write the two <Definition - Recap Cards> for the end, with names only in `sections_names`, in the shapes <Resource key="cards"> gives.
    Validate: every number matches the gathered data and no card breaks Rules 2 to 4.
    If fails: drop the card that fails.
 

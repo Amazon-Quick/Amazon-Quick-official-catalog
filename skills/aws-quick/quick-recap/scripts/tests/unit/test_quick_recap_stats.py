@@ -122,5 +122,25 @@ class TestChatStatsCalculator(unittest.TestCase):
             StatsRequest.model_validate({"year": 2026})
 
 
+class TestChatsByMonth(unittest.TestCase):
+    def test_compute_counts_chats_in_each_month(self) -> None:
+        def stamp(month: int) -> float:
+            return dt.datetime(2026, month, 10, 12, tzinfo=dt.UTC).timestamp()
+
+        request = QR["StatsRequest"].model_validate(
+            {
+                "year": 2026,
+                "time_zone": "UTC",
+                "sessions": [
+                    {"title": "a", "created_at": stamp(1)},
+                    {"title": "b", "created_at": stamp(3)},
+                    {"title": "c", "created_at": stamp(3)},
+                ],
+            }
+        )
+        result = QR["ChatStatsCalculator"](request).compute()
+        self.assertEqual(result.chats_by_month, [1, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+
+
 if __name__ == "__main__":
     unittest.main()

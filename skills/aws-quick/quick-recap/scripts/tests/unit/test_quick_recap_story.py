@@ -43,12 +43,7 @@ def story(**overrides: object):
 
 
 def look(**overrides: object) -> dict[str, object]:
-    fields: dict[str, object] = {
-        "colors": ["#112233"],
-        "glyphs": {"dot": ["M0 0h10v10z"]},
-        "layouts": [[[0, 0, 2, 2, 0, "dot"]]],
-        "end_layouts": [[[0, 0, 3, 3, 0, "dot"]]],
-    }
+    fields: dict[str, object] = {"colors": ["#112233"]}
     fields.update(overrides)
     return fields
 
@@ -106,18 +101,106 @@ class TestStoryRenderer(unittest.TestCase):
         with self.assertRaises(ValidationError):
             story(look=look(colors=["red"]))
 
-    def test_story_rejects_a_recap_band_taller_than_three_rows(self) -> None:
-        with self.assertRaises(ValidationError):
-            story(look=look(end_layouts=[[[0, 2, 2, 2, 0, "dot"]]]))
+    def test_story_accepts_a_rocket_and_a_clock(self) -> None:
+        cards = [
+            {"label": "Project", "big": "Launch", "art": "rocket"},
+            {"label": "Hours", "big": "3 PM", "art": "clock", "art_hour": 15},
+        ]
+        page = StoryRenderer(TEMPLATE, story(cards=cards)).render()
+        self.assertEqual(embedded(page)["cards"][1]["art_hour"], 15)
 
-    def test_story_rejects_overlapping_blocks(self) -> None:
-        band = [[0, 0, 2, 2, 0, "dot"], [1, 1, 2, 2, 0, "dot"]]
+    def test_story_rejects_an_unknown_art(self) -> None:
         with self.assertRaises(ValidationError):
-            story(look=look(layouts=[band]))
+            story(cards=[{"label": "Chats", "big": "1", "art": "star"}])
 
-    def test_story_rejects_a_block_with_an_undefined_glyph(self) -> None:
+    def test_story_rejects_a_clock_hour_after_23(self) -> None:
         with self.assertRaises(ValidationError):
-            story(look=look(layouts=[[[0, 0, 2, 2, 0, "star"]]]))
+            story(
+                cards=[{"label": "Hours", "big": "1", "art": "clock", "art_hour": 24}]
+            )
+
+    def test_story_rejects_unknown_look_fields(self) -> None:
+        with self.assertRaises(ValidationError):
+            story(look=look(shapes={"dot": ["M0 0h10v10z"]}))
+
+    def test_story_cards_need_no_theme(self) -> None:
+        story(cards=[{"label": "Chats", "big": "1"}])
+
+    def test_story_accepts_months_and_a_section(self) -> None:
+        card = {"label": "Chats", "big": "9", "section": "Chats", "months": [1] * 12}
+        page = StoryRenderer(TEMPLATE, story(cards=[card])).render()
+        self.assertEqual(len(embedded(page)["cards"][0]["months"]), 12)
+
+    def test_story_rejects_more_than_twelve_months(self) -> None:
+        with self.assertRaises(ValidationError):
+            story(cards=[{"label": "Chats", "big": "9", "months": [1] * 13}])
+
+    def test_story_rejects_a_negative_month(self) -> None:
+        with self.assertRaises(ValidationError):
+            story(cards=[{"label": "Chats", "big": "9", "months": [-1]}])
+
+
+def template_text() -> str:
+    return (SKILL_DIR / "assets" / "story.html").read_text(encoding="utf-8")
+
+
+def template_script() -> str:
+    page = template_text()
+    return page[page.rindex("<script>") + len("<script>") : page.rindex("</script>")]
+
+
+class TestShippedTemplate(unittest.TestCase):
+    def test_every_id_the_script_reads_exists_in_the_page(self) -> None:
+        page = template_text()
+        markup = page[page.index("<body") : page.index("<script")]
+        wanted = set(re.findall(r"getElementById\('([\w-]+)'\)", template_script()))
+        for name in wanted - {"story-data"}:
+            self.assertIn(f'id="{name}"', markup, name)
+
+    def test_script_never_writes_markup_or_runs_text_as_code(self) -> None:
+        script = template_script()
+        # Built from pieces so a repo-wide search for these terms stays clean.
+        banned = [
+            "inner" + "HTML",
+            "outer" + "HTML",
+            "insertAdjacent" + "HTML",
+            "document." + "write",
+        ]
+        for term in banned:
+            self.assertNotIn(term, script)
+        self.assertIsNone(
+            re.search(r"\b" + "ev" + r"al\(|new " + "Func" + "tion", script)
+        )
+
+    def test_page_makes_no_network_calls(self) -> None:
+        page = template_text().replace("http://www.w3.org/2000/svg", "")
+        self.assertIsNone(re.search(r"https?://", page))
+        self.assertIsNone(re.search(r"\b(fetch|XMLHttpRequest|WebSocket)\b", page))
+
+    def test_words_are_never_split_mid_word(self) -> None:
+        page = template_text()
+        for term in ("break-word", "anywhere", "break-all"):
+            self.assertNotIn(term, page)
+
+    def test_page_has_no_gradients_or_hard_coded_colors(self) -> None:
+        page = template_text()
+        self.assertNotIn("gradient(", page)
+        self.assertIsNone(re.search(r"#[0-9A-Fa-f]{6}\b", page))
+
+    def test_page_script_brackets_balance(self) -> None:
+        script = re.sub(r"'(?:\\.|[^'\\])*'", "''", template_script())
+        for opening, closing in ("{}", "()", "[]"):
+            self.assertEqual(script.count(opening), script.count(closing), opening)
+
+    def test_page_respects_reduced_motion(self) -> None:
+        page = template_text()
+        self.assertIn("prefers-reduced-motion:no-preference", page)
+        self.assertIn("prefers-reduced-motion", template_script())
+
+    def test_page_names_ember_first_with_no_font_file(self) -> None:
+        page = template_text()
+        self.assertIn("'Ember Modern Display'", page)
+        self.assertNotIn("url(", page)
 
 
 if __name__ == "__main__":

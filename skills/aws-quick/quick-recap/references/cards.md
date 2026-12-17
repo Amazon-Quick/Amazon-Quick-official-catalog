@@ -23,23 +23,27 @@ Pass each JSON object as one string argument. The CLI rejects unknown keys and p
 {"year": 2026, "time_zone": "America/Los_Angeles", "sessions": [{"title": "Budget plan", "created_at": 1785254400}], "message_times": [1785254460, 1785258000], "message_words": [{"timestamp": 1785254460, "words": 12}], "topic_words": []}
 ```
 
-The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_chat`, `busiest_month`, `busiest_day`, `title_words`, `project`, `prime_time`, `after_midnight`, `after_midnight_nights`, `words`, `pages`, `longest_message_words`, and `times_approximate`. A key is missing or null when there was no data for it.
+The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_chat`, `busiest_month`, `chats_by_month`, `busiest_day`, `title_words`, `project`, `prime_time`, `after_midnight`, `after_midnight_nights`, `words`, `pages`, `longest_message_words`, and `times_approximate`. A key is missing or null when there was no data for it.
 
 ## Story (`build --story-json ... --out <file.html>`, `render --story-json ...`)
 
 | Key | Type | Notes |
 |---|---|---|
 | `year` | number | Shown in the page title and share text. |
-| `cards` | list | 1 to 12 story cards, in order. Alternate `theme`. |
+| `cards` | list | 1 to 12 story cards, in order. |
 | `recap_cards` | list | Up to 2 recap cards for the end. |
-| `look` | object | `colors` (list of `#RRGGBB`), `glyphs` (name to a list of SVG path strings, 150 by 150 box), `layouts` (bands of `[column, row, width, height, color index, glyph name]` on a 6 by 4 grid) and `end_layouts`. Recreated from `assets/example-output.png`. `layouts` fit 6 columns by 4 rows, `end_layouts` (1 or 2 bands) fit 6 by 3, and blocks may not overlap. |
+| `look` | object | `colors`, a list of `#RRGGBB` read from `assets/example-output.png`: orange first, yellow second. |
 
-A story card has `theme` (`dark` or `light`) and `label`, plus any of:
+A story card has a `label` and any of these. Every card is black. `theme` is `dark` (white headline, the default) or `light` (orange headline).
 
 - `big`: the headline number or word. Add `"name": true` when it is a name, or `"title": true` when it is a sentence, such as the intro title.
 - `head` and `body`: a short line and a sentence under it.
 - `items`: a numbered list of short strings, such as the top five topics.
 - `stats`: rows of `{"value": ..., "label": ...}`.
+- `section`: a short name for the top line, such as People. The card shows it as `02 / People`.
+- `accent`: true to color the headline with the second look color.
+- `months`: 12 chat counts, January first, drawn as a bar chart. Use `chats_by_month` from `stats`.
+- `art`: `rocket` (lifts off) or `clock` (hands move). A clock also takes `art_hour`, 0 to 23.
 - `stats_names`: rows of the same shape that replace `stats` only after the user turns on Include names.
 
 A recap card has `title`, `theme`, and `sections`, plus optional `sections_names`, which replace `sections` after Include names. Each section has a `label` and either `big` or `lines`, with optional `small` (a smaller `big`) and `wide` (spans both columns). `lines` is a numbered list of names, such as top people, and the card numbers each line itself. Put a count in `big`, never in `lines`.

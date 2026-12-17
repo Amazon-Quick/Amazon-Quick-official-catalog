@@ -1,6 +1,6 @@
 ---
 description: "Human-facing overview, prerequisites and data notes for the Quick recap skill."
-last_updated: 2026-12-10
+last_updated: 2026-12-16
 ---
 
 # Quick recap
@@ -30,6 +30,6 @@ Each recap card shares as a picture. Shares show habits and counts by default. N
 
 ## License and trademarks
 
-The MIT-0 license covers this skill's code and text only. It grants no rights to `assets/example-output.png`, or to AWS or Amazon trademarks, logos or brand assets, which remain reserved. The story uses no AWS logo and bundles no font files. Its footer says "Made with AWS Quick" in plain text. The skill carries no brand colors, shapes or layouts: it recreates the look from the example image `assets/example-output.png` each time it runs.
+The MIT-0 license covers this skill's code and text only. It grants no rights to `assets/example-output.png`, or to AWS or Amazon trademarks, logos or brand assets, which remain reserved. The story uses no AWS logo. Its footer says "Made with AWS Quick" in plain text. The skill carries no brand colors: it reads them from the example image `assets/example-output.png` each time it runs, and draws only its own simple rocket and clock outlines. It bundles no font files. The page names Ember Modern first in its font stack, so it shows Ember only where Ember is installed.
 
 The skill icon, `assets/party-popper.svg`, is from Lucide under the ISC license.

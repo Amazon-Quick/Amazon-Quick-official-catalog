@@ -1,6 +1,7 @@
 ---
 name: aws-partner-deal-progression-sales-play
 display_name: AWS Partner Deal Progression and Sales Play
+author: AWS
 icon: assets/handshake.svg
 description: "Prepare and progress one AWS Partner Central co-sell opportunity: validate its stage gate, name the blocker, benchmark it, and package context for a tailored sales play. Use when the user says 'help me prepare for my AWS opportunity with [customer]', 'help me prep for my AWS co-sell opportunity', 'prep me for this AWS deal', 'help me prep for this AWS co-sell deal', 'prep this AWS Partner Central opportunity', 'get me ready for my meeting with [customer]', 'what is blocking this AWS opportunity', 'why is my AWS co-sell deal stuck', 'progress my AWS co-sell deal', 'what's the next stage for this AWS Partner Central opportunity', 'move my AWS opportunity to the next stage', 'move this AWS deal to the next stage', 'update this AWS opportunity stage in Partner Central', 'advance this AWS deal', 'advance this AWS co-sell opportunity', 'generate an AWS sales play', 'build an AWS sales play for this account', or 'generate an AWS co-sell sales play'."
 license: MIT-0
@@ -10,7 +11,7 @@ readme: "Read assets/README.md before running. Its ## Pre-requisites lists the r
 tools: [run_python, file_write, file_read]
 depends-on: [aws-partner-central, slack, outlook]
 id: "0e8343cb-09b2-4d63-bd23-007e20afbca0"
-checksum: "sha256:f95015fbbcdeb29b5a35050d46b6f53726360abda64d1de766a93a09a34fe8dd"
+checksum: "sha256:11467394cd5e040594adac8939dbbc4b6f6aff1ed356d1b04cf3b434c3b9027b"
 ---
 
 ## Overview

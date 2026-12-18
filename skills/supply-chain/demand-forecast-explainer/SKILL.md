@@ -1,6 +1,7 @@
 ---
 name: demand-forecast-explainer
 display_name: Demand Forecast Explainer
+author: AWS
 icon: assets/trending-up.svg
 description: "Translates statistical demand forecasts into plain-English explanations with confidence intervals, key drivers, and inventory action recommendations for VP/SVP of supply chain and their teams. Use when the user asks why a forecast changed, what drove variance, what confidence bands mean, or needs help interpreting ML forecast outputs. Trigger phrases: 'why did the forecast change', 'explain this forecast', 'what drove the variance', 'forecast for [SKU/category]', 'confidence interval', 'demand drivers'."
 created_date: "2026-06-12"
@@ -32,7 +33,7 @@ inputs:
   options: ["Weekly", "Monthly", "Quarterly", "Annual"]
   default: "Monthly"
   required: false
-checksum: "sha256:2627a57fbfaca041aa0c308fa5f12d409d2ca4038e944cca9c13c0f2c8a249dc"
+checksum: "sha256:b87fe09dba59a5064ae653e7e1aa3559f6504f0aa67f90317f68bce584893522"
 id: "3115d205-7738-411d-9b44-e61dbb3aa04d"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: contract-clause-extractor
 display_name: Contract Clause Extractor
+author: AWS
 icon: assets/file-pen.svg
 description: "Extracts, classifies, and risk-scores key clauses from contracts and legal agreements. Identifies standard vs non-standard terms, flags high-risk provisions (unlimited liability, broad indemnification, auto-renewal), and produces structured clause inventories with plain-language summaries. Use when asked to 'review this contract', 'extract key clauses', 'flag risky terms', 'contract risk assessment', 'what are the key provisions', or 'summarize this agreement'."
 created_date: "2026-06-22"
@@ -25,7 +26,7 @@ inputs:
   options: [liability, termination, ip, payment, confidentiality, indemnification, all]
   required: false
   default: "all"
-checksum: "sha256:dd3ad6de8c97dce8f5d3b23f076ce6b39956837d20399cff374a3d45a29c6a3a"
+checksum: "sha256:a8ae76b1ec0a4a2c41df38b4108ea5b5bc3b44a521fbee85e4239544ebbc96ee"
 id: "277876fa-56a2-4166-a7b3-149d17b36c5a"
 ---
 

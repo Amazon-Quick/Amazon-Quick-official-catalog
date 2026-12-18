@@ -1,6 +1,7 @@
 ---
 name: aws-partner-high-quality-cosell-opportunity-submission
 display_name: AWS Partner High-Quality Co-sell Opportunity Submission
+author: AWS
 icon: assets/handshake.svg
 description: "Use when the user says 'create an AWS co-sell opportunity', 'create an AWS co-sell opportunity from this transcript', 'turn this sales call into an AWS opportunity', 'log this as an AWS co-sell', 'create an ACE opportunity', 'help me fill out my AWS opportunity', 'draft an AWS Partner Central opportunity', 'draft an AWS co-sell opportunity', 'submit an opportunity to AWS Partner Central', 'submit a high-quality AWS co-sell opportunity', 'build an AWS opportunity from these meeting notes', 'review my AWS co-sell opportunity before submitting', 'review an AWS opportunity before submitting', 'improve my AWS opportunity', 'improve my AWS Opportunity Quality Score', 'why did my AWS opportunity score low', 'write the customer business problem', 'fix my ACE opportunity before resubmitting', or 'make my AWS opportunity co-sell ready'."
 created_date: "2026-11-16"
@@ -10,7 +11,7 @@ license: MIT-0
 tools: [get_current_time, file_read]
 depends-on: [aws-partner-central]
 id: "7743083f-88c2-4f4b-b6db-8d8f96713974"
-checksum: "sha256:bc0039ad2bb66d6972e00b1fb6371f5b510501c917154d72731f44d2a4f7a5b8"
+checksum: "sha256:5382572a30f66a951e5cf4280e339e3e232ee5f58a9a64dc7e0639fbf1a6cb24"
 ---
 
 ## Overview

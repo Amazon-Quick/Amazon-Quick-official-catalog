@@ -1,6 +1,7 @@
 ---
 name: exit-zone-geosteering
 display_name: Exit Zone Geosteering
+author: AWS
 icon: assets/compass.svg
 description: "Verify geosteering observations, calculate deterministic price impact, project zone exits, produce a provenance-checked handover, render a Highcharts dashboard, run a full decision review, replay SYN1 one tick at a time, and offer an opt-in exit-zone watch once. Use when asked to 'verify well SYN1', 'price impact for SYN1', 'check zone exit', 'run the geosteering decision review for SYN1', 'what should the geosteerer look at right now', 'full exit-zone check', 'replay SYN1', 'show geosteering dashboard', or any exit-zone risk review."
 license: MIT-0
@@ -11,7 +12,7 @@ preferred_thinking: medium
 tools: [run_python, run_python_with_write, file_read, open_in_session_tab, get_current_time, start_task, create_task_group, get_task_group_result, inspect_task, agent_management, memory_management]
 readme: "Read assets/README.md ## Pre-requisites before running. Verify every required built-in tool is available, note optional capability fallbacks, and stop the affected workflow if a required tool is missing."
 scripts: [create_synthetic_well.py, run_verification.py, run_price_impact.py, run_zone_exit.py, create_handover.py, create_dashboard.py]
-checksum: "sha256:88a88bd2b250059b115cbfe9eaa3dff9e9422c0c76264fb53032675c117d2985"
+checksum: "sha256:ec0685c0690fdbbdc0f4a8a91f2c68ce035d708042e99321caf5e8c7835f3dbc"
 id: "47254838-74d7-48df-82c6-4110dbefdaa8"
 ---
 

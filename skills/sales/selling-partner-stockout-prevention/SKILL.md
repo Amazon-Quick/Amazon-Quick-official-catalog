@@ -1,13 +1,14 @@
 ---
 name: selling-partner-stockout-prevention
 display_name: SP-API Stockout Prevention
+author: AWS
 icon: assets/package-check.svg
 description: "Monitors Selling Partner API (SP-API) Fulfillment by Amazon (FBA) inventory health, finds stockout risk from sales velocity, and orchestrates prevention actions: days-of-cover per SKU, inbound-shipment gap analysis, and restocking. It can also draft a seller-requested, previewed-and-approved temporary price change to slow demand if the seller asks. Reads inventory and sales read-only and previews every price change before it goes live. Use when asked to check inventory health, stockout risk, FBA stock levels, days of cover, days of supply, replenishment timing, or 'am I going to run out'. Do NOT use for creating or fixing listings (use the selling-partner-listing skills), inbound shipment creation and placement (use selling-partner-fba-inbound-management), advertising, or order fulfillment."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Amazon Selling Partner connector; verify it is available and stop if it is missing."
-checksum: "sha256:77003f3784fb7ac3dd5338567aee967b035b5f568698be5a41121bfd7005e6c7"
+checksum: "sha256:f2c2751ff13834c7c7f08bb8ae7f7f206cb3de489f96e74cb6e809b151a91597"
 id: "7698af49-3c51-4483-b5cb-87fd175058cc"
 ---
 

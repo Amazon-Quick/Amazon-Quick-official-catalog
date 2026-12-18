@@ -1,6 +1,7 @@
 ---
 name: microgrid-design
 display_name: Microgrid Design
+author: AWS
 icon: assets/plug-zap.svg
 license: MIT-0
 description: "Optimize sizing, dispatch, resilience, and financials for grid-connected or islanded microgrids. Use when asked to 'design a microgrid', 'size solar plus storage', 'optimize a hybrid energy system', 'run a microgrid feasibility study', 'model dispatch for a distributed energy resource', 'calculate levelized cost of energy for a microgrid', 'analyze backup resilience and hours of autonomy', or any distributed-energy techno-economic sizing request"
@@ -25,7 +26,7 @@ inputs:
     description: "Directory where deliverables (report, charts, equipment schedule) are written."
     type: path
     required: false
-checksum: "sha256:7141f027d22c9ac12885c88870fd8c4b11d6e25e95f2902e1bdc4bf5204ccf7a"
+checksum: "sha256:2d6d86c9e4f33b748940bdfcd2084bff8d83c4249e98987c1b819684fa62c72d"
 id: "9830fbe9-45c7-4243-9cfb-8d81245cdb1f"
 ---
 

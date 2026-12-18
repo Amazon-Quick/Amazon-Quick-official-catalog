@@ -1,6 +1,7 @@
 ---
 name: eliminate-ai-writing-tropes
 display_name: Eliminate AI Writing Tropes
+author: AWS
 icon: assets/pencil-line.svg
 description: "Mandatory writing ruleset that eliminates detectable AI-generated patterns from all prose output, enforcing concrete specificity, AI-tell vocabulary replacement, punctuation discipline, and a 13-point self-check on every draft. Use for any 'writing', 'editing', or 'drafting' task, or when asked to 'compose', 'write an email', 'draft a document', 'rewrite this', 'make this sound less like AI', or any request that produces prose for a human reader."
 created_date: "2026-06-11"
@@ -8,7 +9,7 @@ last_updated: "2026-09-13"
 license: "MIT-0"
 tools: []
 
-checksum: "sha256:960da270f07fadf8282c5ba8c26591b4ba945b4513a081a736494df8aa47b72a"
+checksum: "sha256:434d81cc69fa4b4231c95d8e574d544bb5bafd4a5414686f63fe59d2d7350e41"
 id: "01ede818-3f1b-4c36-bd78-1f82d4d0331b"
 ---
 

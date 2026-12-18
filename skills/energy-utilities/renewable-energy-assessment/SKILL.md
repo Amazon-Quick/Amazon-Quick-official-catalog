@@ -1,6 +1,7 @@
 ---
 name: renewable-energy-assessment
 display_name: Renewable Energy Assessment
+author: AWS
 icon: assets/sun.svg
 description: "Assess solar and wind project potential with resource characterization, energy yield estimation, and financial analysis including levelized cost of energy (LCOE). Use when asked to 'assess a solar project', 'estimate wind energy yield', 'calculate LCOE', 'run a renewable feasibility study', 'model PV production', 'size a wind farm', or to evaluate any solar or wind project economics"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -18,7 +19,7 @@ inputs:
     description: "Directory where the report and dashboard files should be written"
     type: path
     required: false
-checksum: "sha256:5a4828a8017843fce65e527cb7713d1bc6fb91e61cc999ad94bff23ae552b9a6"
+checksum: "sha256:34bc83cb4d56ae3886b49311c58589f8db4d9e81bcc7d81d67659c82b0584955"
 id: "770c28ad-e4a8-41bf-8d8d-bb8b07652e5d"
 ---
 

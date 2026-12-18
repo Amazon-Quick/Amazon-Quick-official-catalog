@@ -1,6 +1,7 @@
 ---
 name: ooo-setup
 display_name: OOO Setup
+author: AWS
 icon: assets/plane.svg
 description: "Automates full out-of-office setup: meeting conflict resolution, calendar invites with smart recipient discovery, messaging status, email auto-reply drafts, and signature updates. Use when asked to 'set up out of office', 'going on PTO', 'set OOO', 'taking time off', 'going on leave', 'block my calendar for vacation', 'notify team about time off', or any request to prepare for upcoming leave."
 created_date: "2026-06-02"
@@ -31,7 +32,7 @@ inputs:
   description: "Name(s) of the person(s) covering while you're out. Supports multiple contacts, e.g., 'Alex for urgent, Sam for project X'"
   type: string
   required: false
-checksum: "sha256:77f1426bc56b1eb362a887189d68395ba1f4744dd9c23621b2e5ca5ba3bc8197"
+checksum: "sha256:ea39463fcfb45ad92b3d8a0b370eb105e5b3fbc4f9d331e0c2446a456b8a3ba7"
 id: "9d9e4454-7e17-4704-9c70-41777cb206b4"
 ---
 

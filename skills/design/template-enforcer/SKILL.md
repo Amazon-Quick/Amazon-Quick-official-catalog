@@ -1,6 +1,7 @@
 ---
 name: template-enforcer
 display_name: Template Enforcer
+author: AWS
 icon: assets/stamp.svg
 description: "Apply a brand guide or style template to any document, presentation, or generated output, enforcing colors, fonts, tone of voice, logo placement, and formatting rules. Use when the user says 'apply brand guide', 'enforce template', 'match this style', 'make it consistent with our brand', 'apply our formatting', 'style this document', or any request to align a document with a visual/brand standard."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -29,7 +30,7 @@ inputs:
     options: [strict, moderate, advisory]
     required: false
     default: "moderate"
-checksum: "sha256:7957e8a03f02cb3ce6b26ccfbc07f3b90dcdd9a68fb8df45c6ee375ec45b85e0"
+checksum: "sha256:6370f112a907e1383a201cb2b7c8dc1b03d6f65f0c3671b05aecb2202684f19f"
 id: "35c8a493-7136-47f2-a55d-61b9b3e3a6bd"
 ---
 

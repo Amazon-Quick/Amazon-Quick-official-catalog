@@ -1,6 +1,7 @@
 ---
 name: carbon-footprint-calculator
 display_name: Carbon Footprint Calculator
+author: AWS
 icon: assets/leaf.svg
 license: MIT-0
 description: "Calculate an organization's greenhouse gas emissions across Scopes 1, 2, and 3 following the GHG Protocol Corporate Standard, then produce an interactive dashboard and an audit-ready workbook. Use when asked to 'calculate our carbon footprint', 'build a GHG inventory', 'measure Scope 1 2 3 emissions', 'create an emissions report', 'run corporate carbon accounting', or model 'emissions reduction scenarios', or any organizational greenhouse gas accounting request"
@@ -8,7 +9,7 @@ readme: "Read assets/README.md before running. Its ## Pre-requisites lists the r
 created_date: "2026-07-15"
 last_updated: "2026-11-05"
 tools: [get_current_time, web_search, url_fetch, file_read, file_write, run_python, open_in_session_tab]
-checksum: "sha256:b46acd7efb82b59505f528dc9a17ecda17274b29f1b77aaa69ffd313da7f2353"
+checksum: "sha256:3222b64fc0d710eb98a79ec76e123f6f84b371b8b75e3d8351f41e8ae7057a6d"
 id: "d2bc387e-1c1a-4546-a8a5-c02ca76cfc6d"
 ---
 

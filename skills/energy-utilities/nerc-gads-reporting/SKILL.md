@@ -1,6 +1,7 @@
 ---
 name: nerc-gads-reporting
 display_name: NERC GADS Reporting
+author: AWS
 icon: assets/file-chart-column.svg
 description: "Convert raw generator operational data into validated North American Electric Reliability Corporation (NERC) Generating Availability Data System (GADS) event reports and IEEE 762 performance indexes. Use when asked to 'prepare a GADS report', 'calculate EFOR/EAF', 'classify generating unit events', 'validate GADS data for eGADS submission', 'check GADS submission readiness', 'run generator availability metrics', 'analyze outage cause codes', or benchmark fleet reliability against NERC averages."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -8,7 +9,7 @@ created_date: "2026-07-15"
 last_updated: "2026-11-05"
 license: MIT-0
 tools: [get_current_time, file_read, file_read_pdf, run_python, web_search, url_fetch, open_in_session_tab]
-checksum: "sha256:697bb62a417c96f44325029ff73a16e7aa492caaa69085a6d674edf6914dc0b5"
+checksum: "sha256:13a3b75c361bdd23b3136d7b921057529e081c426e38b7c48a1911a5633ac00b"
 id: "0bf72162-d55e-40f9-86c3-d8099a64a862"
 ---
 

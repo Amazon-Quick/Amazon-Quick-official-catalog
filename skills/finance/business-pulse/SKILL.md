@@ -1,6 +1,7 @@
 ---
 name: business-pulse
 display_name: Business Pulse
+author: AWS
 icon: assets/activity.svg
 description: "Delivers a plain-language business health briefing for owner-operators by synthesizing cash position, receivables, payables, schedule, and anomalies from QuickBooks. Use when asked 'how's my business doing', 'business pulse', 'what's my cash position', 'who owes me money', 'what do I owe this week', 'give me my morning briefing', 'daily summary', 'where do we stand financially', or any request for a quick financial health snapshot."
 created_date: "2026-06-04"
@@ -30,7 +31,7 @@ inputs:
     type: number
     required: false
     default: 0.4
-checksum: "sha256:59ed9a4d9c159de7bb9011fc76d7dde657807f1c560f93a32e82801db80c463a"
+checksum: "sha256:2257af8b9331de773e9b0f62cc33e3c5fa8d8ebd2198577e75f4738bb9d483e0"
 id: "9244e71b-068e-4ad2-9da9-28f73f98c0e5"
 ---
 

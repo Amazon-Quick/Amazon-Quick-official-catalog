@@ -1,6 +1,7 @@
 ---
 name: reinvent-event-catalog
 display_name: re:Invent Event Catalog
+author: AWS
 description: "re:Invent 2026, AWS Events Central: find sessions by topic, service, speaker, day, time, or venue, their repeats, and the next keynote. Use for 're:Invent Bedrock sessions on Tuesday', 'when is the re:Invent keynote'. Not for the attendee's own agenda."
 icon: "assets/calendar-days.svg"
 created_date: "2026-10-20"
@@ -19,7 +20,7 @@ inputs:
     type: string
     required: false
 tools: [file_read, get_current_time, convert_timezone, load_skill, open_in_session_tab]
-checksum: "sha256:d284d53691b0ee7a3e78fac5eed746cc997b62b842d616ddf6fc286ce55dfa88"
+checksum: "sha256:5919b250ac18a889c5666f253ca9a77ab1dd73af5263768d9e78a88f00bb5de2"
 id: "79fd9c60-48ec-43f5-ba8e-5056656a6c67"
 ---
 

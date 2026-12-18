@@ -1,6 +1,7 @@
 ---
 name: compliance-automation
 display_name: Compliance Automation
+author: AWS
 icon: assets/shield-check.svg
 description: "Generates draft compliance policies for SOC 2 Type I/II, ISO 27001, and HIPAA frameworks. Produces evidence collection checklists, control mapping matrices, and gap analysis reports from existing documentation. Use when asked to 'prepare for SOC 2 audit', 'generate compliance policies', 'map controls to framework', 'audit prep', 'compliance gap analysis', or 'ISO 27001 readiness'."
 created_date: "2026-06-22"
@@ -23,7 +24,7 @@ inputs:
   description: "Description of the systems, services, or organizational boundaries in scope for the compliance effort (e.g., 'SaaS platform hosted on AWS serving enterprise customers')."
   type: string
   required: true
-checksum: "sha256:c907686730966057ca3271c0ab868424345fe64dc55f7a60325a45d90cf5c426"
+checksum: "sha256:1cf1bab5f49abd9ee357f7f5f98a9b047b16ee44dee3bccc705c26e3a860261f"
 id: "ac426576-fd8d-4bf1-996c-08c87dbe86d3"
 ---
 

@@ -1,13 +1,14 @@
 ---
 name: selling-partner-invite-secondary-users
 display_name: Selling Partner Invite Secondary Users
+author: AWS
 icon: assets/user-plus.svg
 description: "Helps the primary user (account owner or administrator) of a Selling Partner API (SP-API) Seller Central account invite their secondary users onto the Selling Partner plugin. Confirms the person is the primary/administrator, asks whom they want to invite, and walks them through granting each user AI-agent access on the Manage Agents page in Seller Central; when running in AWS Quick, it adds a second step to invite that user as a collaborator on the Quick account. Advisory and read-only: it guides the human through UI grants and performs no write action. Use when asked to invite users, add a secondary user, manage agents, grant agent access, let my team use the plugin, onboard my team, or give access to another user. Do NOT use for setting up your own account or marketplace, taking selling actions, or user permissions unrelated to AI agents."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Amazon Selling Partner connector; verify it is available and stop if it is missing."
-checksum: "sha256:464fe8683774a047ce6c60fec6f3c3876dfe5c3373d3b65cd8fef44893c76d20"
+checksum: "sha256:3e1660f64b9dc2cc20f79f92af41401857337407278118e8f2316967460a8cea"
 id: "e9ae9eb0-fdb5-488a-bee3-f22e62bc5e22"
 ---
 

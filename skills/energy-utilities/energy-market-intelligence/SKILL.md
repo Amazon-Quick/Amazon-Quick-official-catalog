@@ -1,6 +1,7 @@
 ---
 name: energy-market-intelligence
 display_name: Energy Market Intelligence
+author: AWS
 icon: assets/zap.svg
 description: "Conduct multi-source energy market research and produce cited intelligence briefings on commodities, policy, regulation, technology, and competitive dynamics. Use when asked to 'research energy markets', 'produce an energy market briefing', 'analyze oil, gas, power, or carbon markets', 'assess energy policy or regulation', 'forecast commodity prices', or any request for sourced energy market intelligence"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -25,7 +26,7 @@ inputs:
     options: [executive, technical, regulatory, investor]
     required: false
     default: executive
-checksum: "sha256:12155ef95e770773370d32380f2ad0d8177a14f00a33ad998abd9d71b1c4a264"
+checksum: "sha256:835fdb0d65fa6c8f559e7d35fb537cd690a7130bae40aea624a7ec2bbbb3ae25"
 id: "8aacee27-693f-440a-acb2-17c2da5ed931"
 ---
 

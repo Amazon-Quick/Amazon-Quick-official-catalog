@@ -1,13 +1,14 @@
 ---
 name: selling-partner-listing-searchability
 display_name: SP-API Listing Searchability Troubleshooter
+author: AWS
 icon: assets/search.svg
 description: "Diagnoses why a Selling Partner API (SP-API) listing isn't found in search and helps make it more discoverable. Checks whether the listing is discoverable at all, then optimizes the content shoppers search on: title, description, bullet points, and generic keywords, with the seller's approval. Use when asked why a listing isn't showing up in search, can't be found, isn't discoverable, how to improve ranking or search visibility, optimize a listing for search, or search engine optimization (SEO). Do NOT use for a listing that isn't buyable (use selling-partner-listing-buyability) or fixing reported listing issues (use selling-partner-listing-issues)."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in Amazon Selling Partner connector; verify it is connected and stop if it is missing."
-checksum: "sha256:c2d347b8a382d370ea5249fbed4c70abb228d9637106fd9d40c98fc3fb6004c2"
+checksum: "sha256:71f7faf297d5d4e36b7741d79e98d90a7f949701c00062255a8e314de273ad2a"
 id: "737ee717-8562-4aae-9efc-fa2f0bb3470c"
 ---
 

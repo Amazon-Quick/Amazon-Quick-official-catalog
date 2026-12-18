@@ -1,6 +1,7 @@
 ---
 name: document-comparison
 display_name: Document Comparison
+author: AWS
 icon: assets/git-compare.svg
 description: "Compare two documents side-by-side, highlighting differences and generating a structured change summary. Use when the user says 'compare these docs', 'what changed between versions', 'diff these files', 'document comparison', or 'show differences between [file A] and [file B]'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -23,7 +24,7 @@ inputs:
     options: [html, markdown, both]
     required: false
     default: "both"
-checksum: "sha256:1e4341b326385885732fbf1b3c5e9aba68aa2e1f77beb752f82d72115fa32a0b"
+checksum: "sha256:ea8f66ff682426f2eb0f5004deed720278fb3e2d8b4a7876fd9f0180f6e78d3a"
 id: "24855477-a404-453d-bbf0-7803f9f652af"
 ---
 

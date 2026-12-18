@@ -1,6 +1,7 @@
 ---
 name: desktop-cleanup
 display_name: Desktop Cleanup
+author: AWS
 description: "Activate when the user says 'clean up my desktop', 'organise my desktop', 'tidy desktop', 'declutter desktop', 'sort my desktop', or asks to reorganise/clean files on their Desktop. Scans the Desktop folder, categorises loose files, proposes a folder architecture for approval, and moves files with user sign-off."
 icon: assets/trash.svg
 created_date: "2025-12-01"
@@ -8,7 +9,7 @@ last_updated: "2026-07-24"
 tools: [folder_list, folder_create, file_move, file_delete, run_python, create_scheduled_agent]
 preferred_model: fast
 preferred_thinking: "off"
-checksum: "sha256:d39b8bba7778d1bd3c5045f1f541474058d942c8cd322c6f8fdda48710d7b3ef"
+checksum: "sha256:a9b68fcfdbdbde43921d560058026a0bb93db14183e13baf4b1438642785e8b8"
 id: "2a6b1555-7b2a-45a2-9bd8-5dc5c8cdfae4"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: automated-log-analysis
 display_name: Automated Log Analysis
+author: AWS
 icon: assets/file-search.svg
 description: "Parse LAS 2.0 well logs with vendor curve-alias resolution, run a deterministic petrophysical evaluation (Vshale, density porosity, Archie Sw, effective porosity, net pay, pay zones, OOIP), render a five-track composite log, write a Word and Markdown report, and draft results by email. Use when asked to 'process daily drilling logs', 'check for new MWD data', 'run petrophysics on incoming email', 'analyze vendor log delivery', 'evaluate this well log', 'analyze this LAS file', or 'run the log analysis pipeline'."
 license: MIT-0
@@ -24,7 +25,7 @@ inputs:
     description: "Email addresses to CC on the results draft (comma-separated)"
     type: string
     required: false
-checksum: "sha256:8d92f0ad9d2212e89581beb2f7aad88184f19dfdadfb5efb6931cfecee18b282"
+checksum: "sha256:44fce760a3e2e9a2c4a804c8726b37e7f3228d6d149cae360f74f3ee584f4d81"
 id: "319198e0-d0ac-4393-b3b1-5af4df14e853"
 ---
 

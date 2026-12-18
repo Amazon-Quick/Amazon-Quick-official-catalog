@@ -2,6 +2,7 @@
 
 name: deal-pipeline-manager
 display_name: Deal Pipeline Manager
+author: AWS
 icon: assets/funnel.svg
 description: "Manages and optimizes the sales pipeline for small businesses. Provides pipeline reviews, deal coaching, forecasting, stale deal identification, and next-best-action recommendations. Use when asked to 'review my pipeline', 'what deals need attention', 'forecast my revenue', 'which deals are stuck', 'help me prioritize my deals', 'pipeline review', 'deal coaching', 'what should I work on today', or 'sales priorities'."
 created_date: "2026-05-15"
@@ -24,7 +25,7 @@ inputs:
   type: string
   required: false
   default: "full"
-checksum: "sha256:b9aae96aed6ab312e28651d39833ba41750ac739219c21f24e49447cf97d5b1f"
+checksum: "sha256:f6c96d2ef30b6b2d5bb31fdc837a65f10d2d8857d01678483b0c21f4370e3135"
 id: "c545ee85-73ac-486f-b40f-217f11493db8"
 ---
 

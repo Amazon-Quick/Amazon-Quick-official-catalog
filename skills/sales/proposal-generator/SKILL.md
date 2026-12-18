@@ -2,6 +2,7 @@
 
 name: proposal-generator
 display_name: Proposal Generator
+author: AWS
 icon: assets/file-text.svg
 description: "Creates professional, customized sales proposals and quotes for small business deals. Auto-brands with the sender's identity from session context or memory. Use when user says 'write a proposal', 'create a quote', 'draft a bid', 'put together a proposal for [client]', 'help me price this deal', 'generate an SOW', 'send a proposal', 'write a quote', 'respond to this RFP', 'draft a statement of work', or 'proposal for [project type]'."
 created_date: "2026-05-15"
@@ -31,7 +32,7 @@ inputs:
   description: "Your company or agency name. Auto-resolved from user identity if not provided."
   type: string
   required: false
-checksum: "sha256:6eb567d326942a05770ba5c16716d3a4dac994ef977ce572eadedcb0a6f7a069"
+checksum: "sha256:c4f2f12f95339bb8aa5925bda2b08bba5274abc95f0c0fbdbfbff7bcb7b27c9a"
 id: "3ed9d198-b4ba-4de9-a18e-de8c96cc8dac"
 ---
 

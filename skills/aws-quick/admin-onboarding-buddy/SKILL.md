@@ -1,6 +1,7 @@
 ---
 name: admin-onboarding-buddy
 display_name: Quick Admin Onboarding Buddy
+author: AWS
 icon: assets/user-cog.svg
 description: >-
   Guide an AWS Quick administrator end to end through setting up action
@@ -15,7 +16,7 @@ last_updated: "2026-11-12"
 tools: [file_read, file_write, run_python, url_fetch]
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required connector, backend, and (for deploy) AWS and Docker dependencies. Verify each one. A missing Admin Onboarding Buddy Endpoint connector or backend is not a stop: this skill's own workflows set them up."
 id: "1245341d-d7af-4840-bc59-a93bd223370f"
-checksum: "sha256:659db07901a6b50d4dc1dba1c254fccc138ebdcca6f387a6ea0360d73c70f0c5"
+checksum: "sha256:f3a5af30ce26c00ca3baffbda823e89b517e8509dd651a263564f009d3c039f9"
 ---
 
 # Quick Admin Onboarding Buddy

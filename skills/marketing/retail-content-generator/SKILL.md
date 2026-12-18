@@ -1,6 +1,7 @@
 ---
 name: retail-content-generator
 display_name: Product Content Generator
+author: AWS
 icon: assets/type.svg
 description: "Generates SEO, GEO, and AEO-optimized product titles, descriptions, and attributes from product data at scale while maintaining brand voice consistency. Optimizes for traditional search engines, generative AI engines (AI-powered search engines), and answer engines (voice assistants, featured snippets). Use when asked to 'generate product descriptions', 'write product content', 'create listings for new SKUs', 'product copywriting', 'bulk content generation', 'optimize for AI search', or 'write in our brand voice'."
 created_date: "2026-06-10"
@@ -47,7 +48,7 @@ inputs:
     type: number
     required: false
     default: 10
-checksum: "sha256:e52d967c11e8d200893061e52cb3e955d2c13d89835c745b36870c98a42c1b63"
+checksum: "sha256:a6ba9db4c314a7b2776d34b1eae789e3976b23dab7812d104d15564aa4d8658a"
 id: "561ae9cd-a553-4bfd-9549-6603cc7390f3"
 ---
 

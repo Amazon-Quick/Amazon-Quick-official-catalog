@@ -1,6 +1,7 @@
 ---
 name: goal-tracker-reporter
 display_name: Goal Tracker and Reporter
+author: AWS
 icon: assets/target.svg
 description: "Creates, tracks, and reports on team and organizational goals across multiple frameworks: Objectives and Key Results (OKRs), Key Performance Indicators (KPIs), V2MOMs, balanced scorecards, or custom goal structures. Generates goal drafts from strategy documents, scores progress check-ins, produces executive scorecards, and identifies at-risk goals. Use when asked to 'create goals', 'set up OKRs', 'track KPIs', 'goal check-in', 'quarterly goal report', 'how are we doing on goals', 'score our objectives', or 'V2MOM update'."
 created_date: "2026-06-22"
@@ -33,7 +34,7 @@ inputs:
   description: "Team or org name the goals belong to (e.g., 'Platform Engineering', 'Customer Success'). Defaults to the user's team if detectable."
   type: string
   required: false
-checksum: "sha256:a5863a13451c3401ee1f03e48b538e3c2b7f35020e58275330071a90f4e950e1"
+checksum: "sha256:c5b5e628b2b822b54566cd5e3e1e4f1b92650050a497e6d5c3a4c0958974cf66"
 id: "152e6b97-7161-44ad-abf9-bde8ddd19c77"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: business-case-builder
 display_name: Business Case Builder
+author: AWS
 icon: assets/briefcase.svg
 description: "Build a decision-ready business case document for any initiative. Combines stakeholder inputs with market research to produce executive-ready deliverables including problem statement, solution options, cost/benefit analysis, risk assessment, and recommendation. Use when asked to 'build a business case', 'justify this project', 'ROI analysis for', 'make the case for', or 'get approval for'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -37,7 +38,7 @@ inputs:
     options: [docx, html, md, both]
     required: false
     default: "both"
-checksum: "sha256:714fcc7d62fae4f8b8eb07e861aa5e11f38b204ef52ac4a42f284c340c85507c"
+checksum: "sha256:f9adc21f995c439c5f9f8b38c45053f750cc78db574acf674b6288d759cd7a4f"
 id: "baccb3c4-18a2-41f2-94af-960b7d864606"
 ---
 

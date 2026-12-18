@@ -1,6 +1,7 @@
 ---
 name: customer-health-scorer
 display_name: Customer Health Scorer
+author: AWS
 icon: assets/heart-pulse.svg
 description: "Computes multi-dimensional customer health scores across usage, engagement, support, and relationship dimensions. Classifies accounts as Healthy/At-Risk/Critical with segment-aware benchmarking and produces actionable intervention recommendations. Use when asked to 'score customer health', 'account health check', 'which customers are at risk', 'customer health report', 'renewal risk assessment', or 'portfolio health overview'."
 created_date: "2026-06-22"
@@ -26,7 +27,7 @@ inputs:
   options: [usage, engagement, support, relationship, commercial]
   required: false
   default: [usage, engagement, support, relationship, commercial]
-checksum: "sha256:5020410f13674e3b0b7515f762744ca8cf4476b8b04c2c2ec630bc2fd10b9888"
+checksum: "sha256:c6ec2ca21d4e0a3835a5d8d309582f31318e62e362c7aa31aba33090051aa181"
 id: "14707aa7-4be0-4917-b070-38cac807bda6"
 ---
 

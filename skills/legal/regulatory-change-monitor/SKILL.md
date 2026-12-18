@@ -1,6 +1,7 @@
 ---
 name: regulatory-change-monitor
 display_name: Regulatory Change Monitor
+author: AWS
 icon: assets/bell.svg
 description: "Monitors regulatory feeds (SEC, GDPR enforcement, EU AI Act, NIST, FDA, FTC) for changes relevant to the user's industry and compliance scope. Deduplicates findings, classifies by impact level and urgency, and produces plain-language alerts with compliance action recommendations. Use when asked to 'check for regulatory changes', 'what's new in GDPR', 'regulatory update', 'compliance news', 'any new SEC rules', or 'monitor regulations for us'."
 created_date: "2026-06-22"
@@ -28,7 +29,7 @@ inputs:
   type: string
   required: false
   default: "7 days"
-checksum: "sha256:4ffc7da880bef64e49331bb0a14cac5c0b382433836fcac4681b0aaa0eca407d"
+checksum: "sha256:bd7caff17480b0acf3654dc005afdf347c15527dda5266343b3eaae786542192"
 id: "8c6c4d0c-bab0-4d8d-b58d-09c245ab5e4e"
 ---
 

@@ -1,13 +1,14 @@
 ---
 name: prior-authorization-clinical-policy
 display_name: Prior Authorization Clinical Policy Reasoning
+author: AWS
 icon: assets/shield-check.svg
 description: "Evaluate prior authorization (PA) clinical policies, coverage determinations, step therapy protocols, and appeal strategy. Use when asked to 'evaluate a prior authorization request', 'assess medical necessity', 'check step therapy requirements', 'determine Medicare LCD or NCD coverage', 'plan a PA appeal', 'prepare for a peer-to-peer review', or any request involving payer authorization criteria, denial reason codes, formulary exceptions, or Da Vinci PAS submissions"
 created_date: "2026-07-14"
 last_updated: "2026-07-14"
 license: MIT-0
 tools: [file_read, web_search, url_fetch, get_current_time]
-checksum: "sha256:ae12eb9d21d4a050b854628348e70eb5d0ed240430ed46b14d4b102fd2b63874"
+checksum: "sha256:1d5922eadfa065f8bb49c8309bd927cc13600e04000b7432d8f14a72231352e6"
 id: "08eb7d61-0c5b-4aab-afc2-06f2cbb039e6"
 ---
 

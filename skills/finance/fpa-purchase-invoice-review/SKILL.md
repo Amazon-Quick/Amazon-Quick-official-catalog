@@ -1,6 +1,7 @@
 ---
 name: fpa-purchase-invoice-review
 display_name: Purchase and Invoice Review (Preview)
+author: AWS
 icon: assets/receipt.svg
 description: "Review purchase requisitions, purchase orders (POs), and supplier invoices before approval or payment: coding, budget fit, contract terms, price, approval tier, split POs, and 3-way match with duplicate checks. Returns one verdict per item with rule, number, source, and amount at stake; it recommends and does not approve. Use when asked to 'review this req', 'should I approve this PO', 'check this invoice', 'is this a split PO', 'run a 3-way match', or 'fpa-pir help'."
 created_date: "2026-11-11"
@@ -19,7 +20,7 @@ inputs:
     description: "Path to the user's finance profile JSON (tiers, tolerances, thresholds). Optional; the skill asks once where to keep one."
     type: path
     required: false
-checksum: "sha256:5a12e8c8f42729fc474feb3a61a8c7c600a2b8fcbabef0544c06d254bc086acc"
+checksum: "sha256:4309239d278e011a7fd26ea46bb1e87771c9b8fb9ec70586b63471a7cf38e703"
 id: "5683977d-c355-4271-94b7-3fda78bc49f2"
 ---
 

@@ -2,6 +2,7 @@
 
 name: competitor-intel
 display_name: Competitor Intel
+author: AWS
 icon: assets/radar.svg
 description: "Researches and analyzes competitors for small businesses. Builds competitive intelligence reports with pricing, positioning, marketing strategies, strengths/weaknesses, and actionable differentiation recommendations. Use when asked to 'research my competitors', 'competitive analysis', 'what are my competitors doing', 'how do I differentiate', 'competitor pricing', 'who am I competing with', 'market landscape', 'SWOT analysis', 'spy on [competitor]', or 'compare us to [company]'."
 created_date: "2026-05-15"
@@ -28,7 +29,7 @@ inputs:
   type: string
   required: false
   default: "full"
-checksum: "sha256:bb637376e2de59e2290d41e3c66e0f61caf4c06be2c53e62db5995dccde242aa"
+checksum: "sha256:ca83a44fe79ed2023082a4c87b887e970635c0d05ebf35b5f6918242cea3b098"
 id: "54e63ad2-355f-48da-b1ce-3b22df9af2a4"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: architecture-decision-record
 display_name: Architecture Decision Record Generator
+author: AWS
 icon: assets/drafting-compass.svg
 description: "Generates structured Architecture Decision Records (ADRs) from design conversations, meeting notes, or direct prompts. Captures context, decision drivers, options considered, outcome, and consequences in a versioned markdown format following the MADR or Nygard template. Use when asked to 'create an ADR', 'create architecture decision record', 'document this architecture decision', 'record why we chose X', 'write a decision record', or 'ADR for this design choice'."
 created_date: "2026-06-22"
@@ -24,7 +25,7 @@ inputs:
   required: false
   default: "madr"
   choices: ["madr", "nygard", "custom"]
-checksum: "sha256:08a8830d39e037eba2d99b4f94f927f8a62fe0fdf448ea545699fea3033bc13d"
+checksum: "sha256:1d02e6f022b1c1813dbd9a571c4ebda00494dfc5d430dedff4f584168e07b800"
 id: "cefdbd42-b5b2-4929-89c3-b9c8f3021cb3"
 ---
 

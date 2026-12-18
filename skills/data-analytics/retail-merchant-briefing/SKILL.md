@@ -1,6 +1,7 @@
 ---
 name: retail-merchant-briefing
 display_name: Merchant Monday Briefing
+author: AWS
 icon: assets/clipboard-list.svg
 description: "Automated weekly performance intelligence that replaces dashboard reviews with synthesized insights and recommended actions for retail merchandising leaders. Use when asked to 'give me my Monday briefing', 'weekly performance summary', 'what needs attention this week', 'category performance review', 'merchandising dashboard', or 'what happened last week in [category]'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -40,7 +41,7 @@ inputs:
     type: number
     required: false
     default: 5
-checksum: "sha256:a58711039673ab4bc578c6b6eaa99555035b458ac38b5667fbb8073ef9780c16"
+checksum: "sha256:d1745e8ac01404a8151bebb258b5c4a2cfe36d23b166a89d6554641c05e5849c"
 id: "c5f435e2-f108-41c8-8e6c-8886876d50d3"
 ---
 

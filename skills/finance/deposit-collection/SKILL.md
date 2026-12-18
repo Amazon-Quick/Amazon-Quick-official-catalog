@@ -1,6 +1,7 @@
 ---
 name: deposit-collection
 display_name: Deposit Collection
+author: AWS
 icon: assets/banknote.svg
 description: "Collect a deposit before work starts, so the cash arrives before the labor and materials go out. Use when asked 'collect a deposit', 'request a deposit', 'get a deposit before I start', 'invoice a deposit', 'bill upfront', or when a new job is booked and the owner wants money down first. Creates a deposit request in QuickBooks for a configurable percentage, sends it with a payment link after approval, confirms when it clears, records it as a customer prepayment (a liability), and on job completion nets it against the final invoice."
 created_date: "2026-06-07"
@@ -32,7 +33,7 @@ inputs:
     options: [request, confirm, final]
     required: false
     default: request
-checksum: "sha256:ac6359fd67047740b0231c3cd4ed097dc27c5e00e77cd6dc6751d8ad43d4a808"
+checksum: "sha256:1f0b356ca9fad4b55383e7e8ed61c7ea76138ed765f586a5bdf37dc5030656ab"
 id: "87dd9087-24d2-400e-af8b-952d28be9c4e"
 ---
 

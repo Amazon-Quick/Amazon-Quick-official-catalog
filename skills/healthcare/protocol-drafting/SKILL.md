@@ -1,6 +1,7 @@
 ---
 name: protocol-drafting
 display_name: "Clinical Trial Protocol Drafting"
+author: AWS
 icon: assets/notebook-pen.svg
 description: "Draft clinical trial protocol sections grounded in ICH guidelines and FDA regulations, starting from a grant document or study synopsis. Generates Objectives, Background & Rationale, Study Design, and assembles them into a cohesive protocol document. Use when asked to 'draft a clinical trial protocol', 'write protocol objectives from this grant', 'generate a study design section', 'create a protocol from my synopsis', 'draft IND protocol sections', or any request to produce ICH/FDA-compliant protocol text from research source documents."
 created_date: "2026-07-27"
@@ -23,7 +24,7 @@ inputs:
     description: "Disease area or therapeutic focus (e.g., oncology, cardiology). Inferred from source if not provided."
     type: string
     required: false
-checksum: "sha256:11c1b8b8adaff36a47950aa432156e5e8668ccdc6c2cb15ce50d0e0cd018e608"
+checksum: "sha256:603c1d16d20ebcaafa2c5372be8f320488f241c19e33e9965ee096fdf1d75980"
 id: "6bf9d2ad-3d1d-4f23-b3e0-9c5a70b6a9d2"
 ---
 

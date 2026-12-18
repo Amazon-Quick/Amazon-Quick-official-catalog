@@ -1,6 +1,7 @@
 ---
 name: content-recycler
 display_name: Content Recycler
+author: AWS
 icon: assets/recycle.svg
 description: "Repurposes a single piece of long-form content (blog post, whitepaper, talk transcript) into multiple platform-specific formats in one pass: LinkedIn posts, X/Twitter threads, newsletter blurbs, email summaries, slide talking points, and short-form video scripts. Adapts tone, length, and structure per platform. Use when asked to 'repurpose this content', 'turn this blog into social posts', 'create a content package', 'adapt this for LinkedIn', 'multi-platform from this article', or 'content atomization'."
 created_date: "2026-06-22"
@@ -29,7 +30,7 @@ inputs:
   description: "Free-text guidance on brand voice, terminology preferences, or style constraints to apply across all variants."
   type: string
   required: false
-checksum: "sha256:e8a2a7e95d1a845ebb77ebd1452481cde0594cb228c9e0249e0b47e00cc62e9a"
+checksum: "sha256:dea3a8a1a4848c82c69b96457d5c0e92ca6fafeb1eeb2936e8a08c5d006e0d28"
 id: "b5ab715c-5069-408f-b809-496974724404"
 ---
 

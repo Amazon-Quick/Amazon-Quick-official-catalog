@@ -1,13 +1,14 @@
 ---
 name: hedis-measure-calculation
 display_name: HEDIS Measure Calculation
+author: AWS
 icon: assets/calculator.svg
 description: "Provide deterministic Python and SQL for calculating Healthcare Effectiveness Data and Information Set (HEDIS) quality measures from claims and clinical data. Use when asked to 'calculate a HEDIS measure', 'check continuous enrollment', 'detect care gaps', 'compute utilization rates', 'identify high-cost claimants', 'score a risk index', or any healthcare quality measure calculation task."
 created_date: "2026-07-14"
 last_updated: "2026-11-05"
 license: MIT-0
 tools: [file_read, get_current_time]
-checksum: "sha256:89e8c4dd15640060e749085c58fb7ce53f4a4c3bbed9b43e2c66d2aaebdbf969"
+checksum: "sha256:a47593c7080b9d85d57bba687b1d6008ded58f7d7a2daaa28df6b4172ccb554e"
 id: "545bea25-adf0-4d25-92a8-baecbf6ede2c"
 ---
 

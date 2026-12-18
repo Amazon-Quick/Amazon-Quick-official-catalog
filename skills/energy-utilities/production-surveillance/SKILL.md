@@ -1,6 +1,7 @@
 ---
 name: production-surveillance
 display_name: Production Surveillance
+author: AWS
 icon: assets/eye.svg
 description: "Analyze synthetic production surveillance data with deterministic field, well-log, flow-assurance, reservoir, safety, petrophysics, and economics checks. Use when asked to 'generate a morning field report', 'run production surveillance', 'read this LAS file', 'ingest well logs', 'what curves are in SK-14', 'investigate the RED alarm', 'run a full investigation on a well', 'check flow assurance', 'calculate hydrate margin', 'assess reservoir constraints', 'run a safety compliance check', or 'create a production surveillance watch'."
 license: MIT-0
@@ -11,7 +12,7 @@ preferred_thinking: medium
 tools: [run_python, run_python_with_write, file_read, open_in_session_tab, get_current_time, start_task, create_task_group, get_task_group_result, inspect_task, agent_management, memory_management, list_scheduled_agents, create_scheduled_agent, recall_memories, save_to_memory]
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Python system tool and optional dashboard, scheduling, memory, and local LAS/DLIS conversion capabilities; verify availability, stop if the required tool is missing, and note reduced capability when an optional prerequisite is missing."
 scripts: [run_tiger_fixture.py, run_petrophysics.py, run_economics.py, run_las_reader.py]
-checksum: "sha256:86e75694f13949158044d59aff490ac894594e4b29f5dd543dfcc110d80e5d79"
+checksum: "sha256:8c42038f3c29014593eea4adc7dde563b6300e1c4be22395afbbc48b6674f0f2"
 id: "76fd71db-dda4-440e-b7c5-31e0a8afea8c"
 ---
 

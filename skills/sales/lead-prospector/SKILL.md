@@ -2,6 +2,7 @@
 
 name: lead-prospector
 display_name: Lead Prospector
+author: AWS
 icon: assets/user-search.svg
 description: "Researches and identifies ideal prospects for small business sales. Builds targeted lead lists with company intel, decision-maker contacts, and personalized talking points. Use when user says 'find me leads', 'build a prospect list', 'who should I sell to', 'research companies in [industry]', 'find decision makers', 'identify potential customers', or 'prospect list for [product/service]'."
 created_date: "2026-05-15"
@@ -24,7 +25,7 @@ inputs:
   type: number
   required: false
   default: 15
-checksum: "sha256:448d0a88f897a9c00d00b55b83a9fa7db58cd1eecc585a1c932f1dbd12f42feb"
+checksum: "sha256:edd6383752d9d93e024f6ca0b600beff3b3cbd56e244f23d3449d1248347e6fb"
 id: "8bbc862b-f351-4265-a890-a673fe31b2b3"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: research-biomedical-databases
 display_name: Research Biomedical Databases
+author: AWS
 icon: assets/dna.svg
 description: "Query biomedical databases via the Biomni AgentCore Gateway MCP server for protein lookup, variant interpretation, pathway analysis, drug-target associations, and genomic annotations. Use when asked to 'find protein info', 'check variant pathogenicity', 'look up a gene in ClinVar', 'find drug targets for a disease', 'search clinical trials', 'get population frequency', 'find protein structure', 'query UniProt', 'look up pathways in Reactome', or any biomedical database research question."
 created_date: "2026-07-20"
@@ -18,7 +19,7 @@ inputs:
   options: [variant-interpretation, drug-target-analysis, gene-expression, protein-analysis, discovery]
   required: false
   default: discovery
-checksum: "sha256:a7368ce812d02e9019069b471710986d89428ccb6797189a26f3d09bedc604ff"
+checksum: "sha256:001f2f9ac2ceb2009c2f73ab3d59968290d09b4269b9f9dea5687bd0d68e57d8"
 id: "aecafc70-2bfe-4bc2-8adf-f9a752847b50"
 ---
 

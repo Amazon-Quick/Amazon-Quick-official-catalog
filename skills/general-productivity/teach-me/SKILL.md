@@ -1,6 +1,7 @@
 ---
 name: teach-me
 display_name: Teach Me
+author: AWS
 icon: assets/graduation-cap.svg
 description: "Generate interactive click-through quizzes from documents, web pages, or web research. Extracts key concepts, creates calibrated questions (true/false and multiple choice) with source citations, and renders a self-contained HTML quiz with progress tracking. Use when asked to 'teach me', 'quiz me', 'test my knowledge', 'create a quiz', 'make a practice test', 'knowledge check', 'study guide quiz', or any request to learn or be tested on a topic."
 created_date: "2026-06-08"
@@ -43,7 +44,7 @@ inputs:
   type: choice
   options: [soft-pastel, ocean-breeze, warm-earth, minimal-clean, aws-quick]
   required: false
-checksum: "sha256:30db9c9aba4b158660b4cdbb66e3cbd4eb7bbac9c223b670d2a40ab88de909e9"
+checksum: "sha256:a9e17bd89dec8bae49512352997b0e02d582263352228c5cc13bfb06c946d6f2"
 id: "a9616271-f8e8-4003-a301-5ffecbb7b425"
 ---
 

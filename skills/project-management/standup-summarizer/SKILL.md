@@ -1,13 +1,14 @@
 ---
 name: standup-summarizer
 display_name: Standup Summarizer
+author: AWS
 icon: assets/clipboard-check.svg
 description: "Summarize daily standup notes into blockers, progress, and plans. Use when asked to 'summarize standup', 'process standup notes', or 'daily summary'."
 created_date: "2026-07-02"
 last_updated: "2026-07-02"
 license: "MIT-0"
 tools: [file_read, file_write]
-checksum: "sha256:2da7b74d8501c098605971bc1532246e3a6274ddf0c86f624b8f80bdce7ab21a"
+checksum: "sha256:c4526b1519142584f9e499a1a0dacc0b868cc7c27db5c11255fb1c51457e07b9"
 id: "35f38660-9ebc-4493-9a13-20a95ab748af"
 ---
 

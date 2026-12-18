@@ -1,6 +1,7 @@
 ---
 name: incident-postmortem-writer
 display_name: Incident Postmortem Writer
+author: AWS
 icon: assets/flame.svg
 description: "Drafts blameless incident postmortems from communication channel timelines, alert data, status page updates, and verbal debriefs. Structures the narrative into timeline, impact assessment, root cause analysis (RCA), contributing factors, and action items with owners. Use when asked to 'write a postmortem', 'draft incident report', 'document this outage', 'create a post-incident review', 'root cause analysis for the incident', or 'RCA for the incident'."
 created_date: "2026-06-22"
@@ -27,7 +28,7 @@ inputs:
   description: "Date the incident occurred (e.g., '2026-06-20' or 'last Friday')"
   type: string
   required: true
-checksum: "sha256:6737984d9c09742a3aab323ec34b9ffe879bf6380611e4c485386ca6d74e8bc9"
+checksum: "sha256:ed8ce64e487613cfcc160385acbf572f885eeb25b4da36353abd66652a9ffeb0"
 id: "393473d2-4e94-4e68-9e4e-e2cdfc501e10"
 ---
 

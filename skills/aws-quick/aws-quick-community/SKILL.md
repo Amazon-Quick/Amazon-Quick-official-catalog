@@ -1,6 +1,7 @@
 ---
 name: aws-quick-community
 display_name: AWS Quick Community
+author: AWS
 icon: assets/users.svg
 description: "Navigate and search the AWS Quick Community, the public forum where Quick users ask questions, access learning content, attend live events, join local user groups, and share dashboards. Routes users to the right community section, searches for existing answers to questions, and provides awareness summaries of what the community offers. Use when asked about 'quick community', 'community resources', 'find an answer', 'learning resources', 'user groups', 'community events', or 'developer corner'."
 created_date: "2026-06-11"
@@ -12,7 +13,7 @@ inputs:
     description: "What the user is looking for: a question to search, a topic to learn about, or a type of resource to discover"
     type: string
     required: false
-checksum: "sha256:64b4395133645ce95869d525efc469bb35bb150fac1d9a21e7ce014af1fdb25d"
+checksum: "sha256:06b224bacb4ba22d8c2ca629a44ee171e907d9ac4e43dc37079e5049bc501b2d"
 id: "a1cd9d3c-c7f0-4a2b-8011-5af7fe7670b2"
 ---
 

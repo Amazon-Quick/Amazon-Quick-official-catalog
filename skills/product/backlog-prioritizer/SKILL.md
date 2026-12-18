@@ -1,6 +1,7 @@
 ---
 name: backlog-prioritizer
 display_name: Backlog Prioritizer
+author: AWS
 description: "Score and rank a product backlog from Jira, Asana, a CSV export, or a pasted list using RICE, WSJF, or MoSCoW, with a sensitivity check on uncertain inputs and a Now/Next/Later roadmap view, writing rank or priority back to the tracker only after approval. Use when asked to 'prioritize the backlog', 'RICE score these items', 'run WSJF', 'MoSCoW this list', 'build a now next later roadmap', or 'bp help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the connectors; a tracker connector is required unless the user provides a backlog file or pasted list, and chat is optional."
 icon: assets/list-ordered.svg
@@ -29,7 +30,7 @@ inputs:
     type: path
     required: false
 tools: [file_read, run_python, file_write, open_in_session_tab]
-checksum: "sha256:8639e0de3b876ebe42e860e4756e0af2dd6a0a5413579113b083f8100aa342ba"
+checksum: "sha256:dbe59391e7db041c1997cd5ccffb61e07a4c42723b63a6f5b40282e4716b4403"
 id: "fedc2908-7f73-4213-9721-14e5be7e2c70"
 ---
 

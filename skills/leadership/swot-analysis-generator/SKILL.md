@@ -1,6 +1,7 @@
 ---
 name: swot-analysis-generator
 display_name: SWOT Analysis Generator
+author: AWS
 icon: assets/layout-grid.svg
 description: "Generates structured SWOT (Strengths, Weaknesses, Opportunities, Threats) analyses with strategic combination strategies (SO, WO, ST, WT) and prioritized action recommendations. Supports company-level, product-level, and competitive SWOT variants. Use when asked to 'do a SWOT analysis', 'SWOT for this project', 'strategic assessment', 'strengths and weaknesses of', or 'competitive positioning analysis'."
 created_date: "2026-06-22"
@@ -28,7 +29,7 @@ inputs:
   type: boolean
   required: false
   default: true
-checksum: "sha256:548015e6301a4a2a06647f8c3c55c0dead0097c9b266585f7f69e320581f66cc"
+checksum: "sha256:fd1e9514b2ce981e76687f58e0f373037db43f6419d5c1086ab9930139c49fe0"
 id: "37648980-e6d7-4100-a111-bf5d29282734"
 ---
 

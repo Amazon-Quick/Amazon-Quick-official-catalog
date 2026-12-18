@@ -2,6 +2,7 @@
 
 name: seo-content-writer
 display_name: SEO Content Writer
+author: AWS
 icon: assets/search.svg
 description: "Creates SEO-optimized blog posts, landing pages, and website content that ranks on Google while converting readers into customers. Conducts keyword research, competitive analysis, and writes in-depth content. Use when user says 'write a blog post', 'SEO content', 'help me rank for [keyword]', 'website copy', 'landing page', 'optimize my content', 'keyword research', 'write for Google', 'blog article about [topic]', 'content that ranks', or 'article for [audience]'."
 created_date: "2026-05-15"
@@ -23,7 +24,7 @@ inputs:
   description: "Geographic focus for local SEO (city, state, region)"
   type: string
   required: false
-checksum: "sha256:449fe1489f01e7350fbaab10b6033703129b504b6695b8f917485ffecd34a78b"
+checksum: "sha256:96c9d91030fbf844500665bd8a3bbd490cf9ca61ebddff09179ed70c0aa8a211"
 id: "e249c165-f5b5-4b1d-979f-394ae814e0c0"
 ---
 

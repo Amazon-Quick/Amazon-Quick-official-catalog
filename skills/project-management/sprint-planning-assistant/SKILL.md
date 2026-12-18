@@ -1,6 +1,7 @@
 ---
 name: sprint-planning-assistant
 display_name: Sprint Planning Assistant
+author: AWS
 description: "Plan the next sprint from a Jira or Asana backlog by computing team capacity, forecasting a commitment from recent velocity, proposing a sprint goal and scope, and flagging items that are not ready, writing to the tracker only after approval. Use when asked to 'plan the sprint', 'how much can we commit to', 'what fits in the next sprint', 'draft a sprint goal', 'prep for sprint planning', or 'spa help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required and optional connectors; verify each is available and stop if a required one is missing."
 icon: assets/calendar-range.svg
@@ -33,7 +34,7 @@ inputs:
     type: path
     required: false
 tools: [file_read, run_python, file_write, open_in_session_tab]
-checksum: "sha256:c4b5948f0005e94872b80c04ff5a801e4fc7a9ded3d5a179a1145cb935590588"
+checksum: "sha256:13290de298f556db095417e1414be6ab9b8820703820f56c6200fd8538015982"
 id: "4693ac23-94f2-4ec4-84b5-e254c8982ed8"
 ---
 

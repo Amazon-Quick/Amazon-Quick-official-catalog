@@ -1,6 +1,7 @@
 ---
 name: reinvent-personalized-pathway
 display_name: re:Invent Personalized Pathway
+author: AWS
 description: "re:Invent 2026, AWS Events Central: AWS Training and Certification courses, labs, and certification prep on AWS Skill Builder, matched to the attendee's re:Invent sessions or any topic they name. Use for 'what to learn after re:Invent', 'AWS training on Amazon Bedrock', 'prep for the Solutions Architect exam'. Not for event sessions."
 icon: "assets/compass.svg"
 created_date: "2026-10-20"
@@ -15,7 +16,7 @@ inputs:
     type: string
     required: true
 tools: [file_read, load_skill, open_in_session_tab]
-checksum: "sha256:f3d07b5a4f9918fc06510ab194e25457a81274949ca672890d0c705e515cf299"
+checksum: "sha256:bb04bdc6b2f3aaf5ede8b5fee7b165a3c73d3a19fe826ceb6415be6e43ff534c"
 id: "32553f24-aecf-4aa2-bf5a-97a9538c9669"
 ---
 

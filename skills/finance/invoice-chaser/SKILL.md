@@ -1,6 +1,7 @@
 ---
 name: invoice-chaser
 display_name: Invoice Chaser
+author: AWS
 icon: assets/receipt.svg
 description: "Pulls overdue invoices from QuickBooks, segments them into Friendly / Firm / Final Notice tiers by days overdue, drafts tone-appropriate follow-up emails and SMS, and sends only after owner approval. Supports scheduled automation and customer segmentation. Use for overdue invoice follow-up, AR aging review, or collections - when asked 'who hasn't paid me?', 'what's overdue?', 'chase unpaid invoices', 'send payment reminders', 'run collections follow-up', or 'set up automatic reminders'."
 created_date: "2026-06-04"
@@ -152,7 +153,7 @@ inputs:
     type: number
     required: false
     default: 3
-checksum: "sha256:4a76f694f341957a8f8165e97c145245414295e7e5e5e0acc40150a62c57efb3"
+checksum: "sha256:58ff9e79ddeffd1517e9485982d853f3cee61e44634dbef214ecd9ced6ad0a55"
 id: "6cc80c13-721c-450f-932f-cdc6c999eb2b"
 ---
 

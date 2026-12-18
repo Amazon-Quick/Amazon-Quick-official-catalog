@@ -1,6 +1,7 @@
 ---
 name: reinvent-all-about-riv
 display_name: All About re:Invent
+author: AWS
 description: "re:Invent 2026, AWS Events Central: how the event works, from the official FAQ: badge pickup, Wi-Fi, meals, reserved seating, accessibility, and re:Play. Use for 'where do I pick up my re:Invent badge', 'when is re:Play'. Not for work meetings."
 icon: "assets/ticket.svg"
 created_date: "2026-10-18"
@@ -15,7 +16,7 @@ inputs:
     type: string
     required: true
 tools: [file_read, get_current_time]
-checksum: "sha256:e566bb495ab32b6183c646c9e8d92d0d34fe3dac56312e5b263f66d9ec6061ba"
+checksum: "sha256:d58f8262c3ca39a8844851664870e80a22017224810067e9620fde610445f057"
 id: "c0fb703c-1e25-47a5-ae0d-b3eab3907fea"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: fsi-architecture-assessment
 display_name: Financial Services Industry Architecture Assessment
+author: AWS
 icon: assets/building.svg
 description: "Assess a financial services architecture diagram against the AWS Well-Architected Financial Services Industry (FSI) Lens, rate maturity across the six pillars, and produce prioritized recommendations. Use when asked to 'assess my architecture against the FSI Lens', 'run a Well-Architected FSI review', 'check this diagram for FSI compliance gaps', 'review my financial services architecture', or any request to evaluate an FSI workload diagram against Well-Architected best practices."
 created_date: "2026-07-13"
@@ -25,7 +26,7 @@ inputs:
     description: "Directory where the assessment report file should be written."
     type: path
     required: false
-checksum: "sha256:127d59b1cfae9fee395b3aaf31b78480c82e05091b3915f430d01bd2ac871a68"
+checksum: "sha256:dace6c4df887d0ba2f3b1d3865b3fb3ada312563eec799a1f4cedcffe9aef040"
 id: "23626101-ec16-491e-aef2-8039941215dd"
 ---
 

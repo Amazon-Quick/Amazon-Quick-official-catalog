@@ -1,6 +1,7 @@
 ---
 name: bill-pay-optimizer
 display_name: Bill Pay Optimizer
+author: AWS
 icon: assets/credit-card.svg
 description: "Shows all upcoming bills from QuickBooks, optimizes payment timing against cash position, flags early-pay discounts, and prepares a prioritized, ready-to-pay plan for the owner to action. Read-only: it never moves money or changes anything in QuickBooks. Use when asked 'what bills do I need to pay', 'what's due this week', 'which bills can wait', 'can I afford my bills', 'optimize my payments', 'what's my cash position after bills', 'bill pay', 'vendor payments', or any request to plan accounts payable."
 created_date: "2026-06-04"
@@ -25,7 +26,7 @@ inputs:
     type: string
     required: false
     default: "08:00"
-checksum: "sha256:afd31051a32d1c4692b28f75a5a2df12352eaa81f9e28983decb362f9f57ebc6"
+checksum: "sha256:0ccc6e73ef9bf9ad6f99828b7c709275ebe48cfc7046ef036fc6d29950979190"
 id: "147f1d1e-60d9-4dd4-a86f-cedfc0d24506"
 ---
 

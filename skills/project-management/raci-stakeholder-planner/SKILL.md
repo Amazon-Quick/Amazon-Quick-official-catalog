@@ -1,6 +1,7 @@
 ---
 name: raci-stakeholder-planner
 display_name: RACI and Stakeholder Planner
+author: AWS
 description: "Turn a program charter or interview into a validated RACI matrix, an influence and interest stakeholder map, and a communications plan, output as XLSX and HTML with optional owner prefill from Jira or Asana. Use when asked to 'build a RACI', 'who is accountable for what', 'stakeholder map', 'communications plan for the program', 'power interest grid', or 'rsp help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the optional connectors; verify each is available and note reduced capability for any that are missing."
 icon: assets/users.svg
@@ -33,7 +34,7 @@ inputs:
     required: false
     default: 5
 tools: [file_read, file_read_docx, file_read_pdf, run_python, file_write, open_in_session_tab]
-checksum: "sha256:a77ec55c08b7d9e92eb6ee9b04b823e9801131145cf6981922ad6f3645d09602"
+checksum: "sha256:0f111b0e80aed5d47d82f4eb9a21acfd59b0be4c9bb81c2a952478f9e38cf9b4"
 id: "a8ce08cd-2da1-49f3-a014-414ccdeffe2f"
 ---
 

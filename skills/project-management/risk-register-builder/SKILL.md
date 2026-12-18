@@ -1,6 +1,7 @@
 ---
 name: risk-register-builder
 display_name: Risk Register Builder
+author: AWS
 description: "Create a structured risk register for any project or initiative with identified risks, probability/impact scoring, risk owners, mitigation plans, and contingency actions. Use when the user says 'build a risk register', 'identify project risks', 'risk assessment', 'what could go wrong', 'risk matrix', or 'project risk analysis'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
 icon: assets/triangle-alert.svg
@@ -31,7 +32,7 @@ inputs:
     required: false
     default: "both"
 tools: [file_read, file_read_pdf, file_read_docx, run_python, file_write, open_in_session_tab]
-checksum: "sha256:4502c547289c35f05b85b9990396990cd5de006373fff748ec525b877bf7ef0e"
+checksum: "sha256:e5e4064fa99ca4d713a920062f42d1f0529df6587eaf078ce34c84dc359a3bd4"
 id: "37062942-9edd-4d5b-a524-0af6e8019281"
 ---
 

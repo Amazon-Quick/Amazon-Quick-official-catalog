@@ -1,6 +1,7 @@
 ---
 name: customer-feedback-synthesizer
 display_name: Customer Feedback Synthesizer
+author: AWS
 description: "Combine customer feedback from survey and support exports, interview notes, labeled Jira or Asana tickets, and an optional Slack or Teams channel into de-duplicated themes scored by frequency, severity, and segment, with PII-redacted verbatim quotes and backlog links, delivered as an HTML insight report and an XLSX theme table. Use when asked to 'synthesize customer feedback', 'find themes in this survey', 'analyze support tickets', 'voice of the customer report', 'map feedback to the backlog', or 'cfs help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the optional connectors and the rule that at least one feedback source is required; verify which are available and stop if no source is usable."
 icon: assets/message-square-quote.svg
@@ -30,7 +31,7 @@ inputs:
     type: string
     required: false
 tools: [file_read, file_read_docx, file_read_pdf, run_python, file_write, open_in_session_tab, get_current_time]
-checksum: "sha256:7a479da74c508cabc939231f1ce1b83cea5e09cfa4cba8ee014965d330596cd8"
+checksum: "sha256:0cd4fd1a0d375e54d76ddc505f47706b40f5a3978c9d3dfcc3acc244c10d3119"
 id: "2e523271-91f3-47a6-9362-395d4e5306ba"
 ---
 

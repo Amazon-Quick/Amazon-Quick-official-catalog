@@ -1,6 +1,7 @@
 ---
 name: power-plant-performance
 display_name: Power Plant Performance
+author: AWS
 icon: assets/gauge.svg
 description: "Analyze thermal power plant performance: heat rate, NERC GADS availability metrics, thermodynamic cycle modeling, ambient corrections, degradation trending, and fleet benchmarking. Use when asked to 'calculate heat rate', 'compute EFOR or availability', 'model a Rankine or Brayton cycle', 'apply ambient corrections', 'trend plant degradation', 'benchmark against the NERC fleet', or analyze thermal generation efficiency"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -8,7 +9,7 @@ created_date: "2026-07-14"
 last_updated: "2026-11-05"
 license: MIT-0
 tools: [get_current_time, file_read, file_write, run_python, web_search, url_fetch, open_in_session_tab]
-checksum: "sha256:8ba31f8edffed08cd0b00389ec73f5cdb7bbb75bb47b89017d25be04dcdcf880"
+checksum: "sha256:0d2d7cbbc953052c6299d3359315b796f4dd9530d58649688eba488c37ee37bb"
 id: "4c33d28d-3362-43f1-a870-a7fc988fdd55"
 ---
 

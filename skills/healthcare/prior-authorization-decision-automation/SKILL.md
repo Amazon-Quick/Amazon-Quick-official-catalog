@@ -1,13 +1,14 @@
 ---
 name: prior-authorization-decision-automation
 display_name: Prior Authorization Decision Automation
+author: AWS
 icon: assets/shield-plus.svg
 description: "Generate deterministic code and pipeline recipes for automating prior authorization (PA) workflows: parsing X12 278 and FHIR PAS requests, extracting clinical features, rules-based adjudication, training machine learning classifiers, and analyzing denial patterns. Use when asked to 'parse a prior authorization request', 'build a PA adjudication engine', 'train a PA decision model', 'explain a PA denial', 'analyze denial patterns', or any prior authorization automation task"
 license: MIT-0
 created_date: "2026-07-14"
 last_updated: "2026-11-05"
 tools: [file_read, file_write, run_python]
-checksum: "sha256:b96593dc0cecf9d52eb7c0728bfedc76d461e56114cfb86cb92f64018d06845c"
+checksum: "sha256:a68a2a9004869b1066fb48f3e5b3ad5c7b1e7d0bc0a5d8977990fb5c7997c4d6"
 id: "9d45709f-6d2e-43bb-9e24-849c5b09c927"
 ---
 

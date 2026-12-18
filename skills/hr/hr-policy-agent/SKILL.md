@@ -1,6 +1,7 @@
 ---
 name: hr-policy-agent
 display_name: HR Policy Agent
+author: AWS
 icon: assets/book.svg
 description: "Answers employee questions about company policies by searching indexed HR handbooks, benefits guides, and policy documents. Provides accurate, sourced responses with page references and escalates ambiguous or sensitive questions to HR. Use when asked about 'PTO policy', 'benefits question', 'company policy on X', 'HR handbook', 'what's our policy for', or any employee policy inquiry."
 created_date: "2026-06-22"
@@ -18,7 +19,7 @@ inputs:
   description: "Source for HR policy documents. Accepts: a local folder path containing indexed HR handbooks and policy documents, an AWS Quick space name (documents in the space will be searched semantically), or leave empty to use the default indexed documents."
   type: string
   required: false
-checksum: "sha256:a3aad1a78ed01c01c6beb2f3436e4a73de3dea017f0a67e3fb1af0a97569e09f"
+checksum: "sha256:e07d51a7a14cf77758ff1f34124b9c2bd5937981908fc0304dca809aa52ae4db"
 id: "e2182d44-08b5-4d61-adce-c1b3f5165333"
 ---
 

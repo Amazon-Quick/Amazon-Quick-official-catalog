@@ -1,6 +1,7 @@
 ---
 name: file-organizer
 display_name: File Organizer
+author: AWS
 icon: assets/folder.svg
 description: "Scan a folder, analyze file contents and naming patterns, then propose renaming, categorization, and folder structure improvements. All changes require explicit user confirmation before execution. Use when asked to 'organize this folder', 'clean up my files', 'sort these documents', 'rename my files', 'folder structure suggestions', 'tidy up this directory', or any request to restructure a messy directory."
 created_date: "2026-06-05"
@@ -25,7 +26,7 @@ inputs:
     options: [kebab-case, snake_case, PascalCase, camelCase, date-prefix, original, other]
     required: false
     default: "kebab-case"
-checksum: "sha256:f521a2af755838c2915bc3afea1aab405ed30a78cc3c09884165d0c527cbf504"
+checksum: "sha256:c047b8093ddab388d5f72aa9d77fbfa8f3ce47374ade3a0d6682f59445b146ad"
 id: "72ef72fb-1e1d-42cd-a06f-42baf5114a63"
 ---
 

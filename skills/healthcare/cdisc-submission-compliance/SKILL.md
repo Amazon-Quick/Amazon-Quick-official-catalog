@@ -1,13 +1,14 @@
 ---
 name: cdisc-submission-compliance
 display_name: "Clinical Data Interchange Standards Consortium (CDISC) Submission Compliance"
+author: AWS
 icon: assets/flask-conical.svg
 description: "Apply Clinical Data Interchange Standards Consortium (CDISC) decision frameworks for regulatory submission compliance across the Study Data Tabulation Model (SDTM), the Analysis Data Model (ADaM), define.xml, and controlled terminology. Use when asked to 'check SDTM compliance', 'map data to an SDTM domain', 'decide what goes in SUPPQUAL', 'plan define.xml value-level metadata', 'triage Pinnacle 21 findings', 'prioritize data queries', 'compare FDA and PMDA submission requirements', or any CDISC submission data standards question"
 created_date: "2026-07-14"
 last_updated: "2026-07-14"
 license: MIT-0
 tools: [file_read]
-checksum: "sha256:131c265eecdd898fbd60b79f25c135d387308a72d674515afe9671f65bb448c9"
+checksum: "sha256:bc0802bb7da1728263ab268f873acac23927e8c24bb32f5345089a517ad0c62b"
 id: "ce379825-0c9c-4aef-aa2b-fdacea56b55e"
 ---
 

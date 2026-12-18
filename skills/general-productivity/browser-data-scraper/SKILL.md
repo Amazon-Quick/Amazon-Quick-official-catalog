@@ -1,6 +1,7 @@
 ---
 name: browser-data-scraper
 display_name: Browser Data Scraper
+author: AWS
 icon: assets/globe.svg
 description: "Scrapes structured data from static web pages into JSONL and exports to CSV, XLSX, or JSONL. Use when asked to 'scrape a website', 'extract data from these URLs', 'collect listings into a spreadsheet', 'paginate through search results', 'crawl a sitemap', or 'pull records from a page'. Handles URL-parameter pagination, next-link following, and URL lists; not JavaScript-rendered pages"
 created_date: "2026-07-13"
@@ -37,7 +38,7 @@ inputs:
     description: "Directory for all output files. If omitted, a timestamped folder is created under the workspace directory."
     type: path
     required: false
-checksum: "sha256:5c09a3c334fc2085b88cc218366281569491f730aa9eec8c542c9fb052709909"
+checksum: "sha256:610fe0afd08ecea7c7a2b5946bf2717593fb7bcf1fb75127fa2a3be11fefff47"
 id: "079eb7f3-cf91-4df0-b5b7-a19b0fb5022c"
 ---
 

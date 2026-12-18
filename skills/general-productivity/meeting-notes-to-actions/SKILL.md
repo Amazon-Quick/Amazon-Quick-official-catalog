@@ -1,6 +1,7 @@
 ---
 name: meeting-notes-to-actions
 display_name: Meeting Notes to Actions
+author: AWS
 icon: assets/list-checks.svg
 description: "Transforms meeting transcripts, raw notes, or audio transcriptions into structured outputs: key decisions made, owned action items with deadlines, open questions, and a concise executive recap. Supports multiple output formats. Use when asked to 'summarize this meeting', 'extract action items', 'what were the decisions', 'meeting recap', 'process these meeting notes', or 'turn transcript into actions'."
 created_date: "2026-06-22"
@@ -28,7 +29,7 @@ inputs:
   options: [markdown, email_summary, chat_post]
   required: false
   default: "markdown"
-checksum: "sha256:bed78b1b2be6bc2826143dbfab25cd2eb6772034aa97ddfc5a1505466dbda733"
+checksum: "sha256:27c0a0f1ac91ad5f252485fda45d78de8a3b3e1f09a4d19de047b9b41bec6744"
 id: "f1ce64b3-75c0-463f-af98-1760ff49f073"
 ---
 

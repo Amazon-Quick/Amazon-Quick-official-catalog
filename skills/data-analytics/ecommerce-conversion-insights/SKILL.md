@@ -1,6 +1,7 @@
 ---
 name: ecommerce-conversion-insights
 display_name: E-commerce Conversion Insights
+author: AWS
 icon: assets/trending-up.svg
 description: "Analyzes funnel data from uploaded CSV/Excel files (exported from any analytics platform) to identify conversion blockers, quantify revenue impact, and deliver actionable recommendations. Use when asked 'why is conversion down', 'funnel analysis', 'conversion drop', 'checkout abandonment', 'where are we losing customers', 'conversion blockers', or 'site experience issues'."
 created_date: "2026-06-12"
@@ -25,7 +26,7 @@ inputs:
 scripts:
   - funnel_analyzer.py
   - revenue_impact_calculator.py
-checksum: "sha256:a6a183a69c12f1ad43d5e8329657dd339287bc55788551129f78016f78af39c1"
+checksum: "sha256:e9632b64c0377e58dce646a296cc10d2b6ee9217c2ef9a93332df3f24b442ce5"
 id: "2aecc6d9-6698-4c7e-a483-004c77565ebd"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: performance-review-drafter
 display_name: Performance Review Drafter
+author: AWS
 icon: assets/star.svg
 description: "Generates structured performance review drafts using Situation-Task-Action-Result (STAR) format evidence from contributions, project outcomes, peer feedback, and 1:1 notes. Produces balanced assessments covering achievements, growth areas, and development recommendations. Use when asked to 'write a performance review', 'draft my self-assessment', 'prepare review for direct report', 'perf review', or 'annual review draft'."
 created_date: "2026-06-22"
@@ -31,7 +32,7 @@ inputs:
   type: choice
   options: [self_assessment, manager_review, peer_feedback]
   required: true
-checksum: "sha256:1ad8bd0c8df74989f229bdd3e9beb8147ca92df96ccdaf3f5ed3b1717d16fd63"
+checksum: "sha256:b150d29102244881b98162f8c7c969548dc0a7bd439bfad4844b5ecd8bde91e1"
 id: "9b4be866-00cc-4218-9fde-3964599619d8"
 ---
 

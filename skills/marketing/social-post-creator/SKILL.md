@@ -2,6 +2,7 @@
 
 name: social-post-creator
 display_name: Social Post Creator
+author: AWS
 icon: assets/share-2.svg
 description: "Creates social media posts for small businesses across LinkedIn, Instagram, Twitter/X, Facebook, and TikTok. Generates platform-native copy, hashtag strategies, image prompts, and carousel designs. Use when user says 'write a social post', 'create a LinkedIn post', 'Instagram caption', 'social media content', 'write a tweet', 'carousel ideas', 'post about [topic]', 'social copy for [product/event]', or 'thread about [topic]'."
 created_date: "2026-05-15"
@@ -24,7 +25,7 @@ inputs:
   type: string
   required: false
   default: "engagement"
-checksum: "sha256:8c1cad566b158ec81b87ad925bc6860f8a8f93ade1be822c750ee7a4c763b4cb"
+checksum: "sha256:9fb0ab95035350a9657fc80fef400142c535f0db843856faefbeff05934484b4"
 id: "a77f305b-c6c9-4dab-93bb-9f4d0a99ab96"
 ---
 

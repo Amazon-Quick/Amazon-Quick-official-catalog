@@ -1,6 +1,7 @@
 ---
 name: conversation-manager
 display_name: Conversation Manager
+author: AWS
 icon: assets/message-square.svg
 description: "Conversation organizer that manages folders, archives old chats, exports conversations with full tool call history, and uses knowledge graph context to suggest personalized categories. Presents a help menu on activation. Use when asked to 'organize', 'organize my conversations', 'cm help', 'cm --help', 'cm', 'cm rename', 'export this conversation', 'export conversation', 'archive old chats', 'conversation cleanup', or any request to tidy, categorize, back up, or export chat history."
 created_date: "2026-08-13"
@@ -17,7 +18,7 @@ inputs:
     description: Local filesystem path where conversation exports and backups are saved. User must supply this on first use.
     type: path
     required: true
-checksum: "sha256:87e63e225b09509449015365d8537957debe84ca27e2c38c086895037b466587"
+checksum: "sha256:d478d70960927043a89f34ceb4fc80852382acb1918ecbb6f4935355870061d6"
 id: "89694d38-23ce-4ef8-91ed-a0dceeade108"
 ---
 

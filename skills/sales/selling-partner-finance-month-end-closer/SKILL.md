@@ -1,6 +1,7 @@
 ---
 name: selling-partner-finance-month-end-closer
 display_name: Selling Partner Finance Month-End Closer
+author: AWS
 icon: assets/receipt.svg
 description: "Closes and reconciles a seller's completed Amazon month through the Selling Partner API (SP-API) finances operations: retrieves the month's activity, the settlements that overlap it, the balances carried across month boundaries, and payout statuses, then walks the seller through the Amazon-activity reconciliation, a payout receipt check against bank deposits the seller pastes in, and an accountant-ready summary. Read-and-explain only: it posts no entries, changes no records, and never files, submits, pays, or moves money. Use when asked to close the books for last month, help me close January, month-end close, reconcile last month, do my Amazon numbers reconcile, have I received all my payouts, or give me my month-end summary for my accountant. Do NOT use for filing taxes or any regulated report, paying or moving money, changing prices or listings, accessing a bank account, or the current in-progress month."
 created_date: "2026-11-12"
@@ -8,7 +9,7 @@ last_updated: "2026-11-24"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Amazon Selling Partner connector; verify it is available and stop if it is missing."
 id: "9c09b54c-d20c-49ee-90f9-c51c77b92c51"
-checksum: "sha256:cff4736a95b704cda7a2dda3fbad7badea257ae57607878b4bf0215ca2cf8975"
+checksum: "sha256:8d55d6b437b2ecf5b9192f6758238b76cf741e61279702a6b8fa879e259597f3"
 ---
 
 ## Overview

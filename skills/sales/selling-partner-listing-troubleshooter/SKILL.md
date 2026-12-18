@@ -1,13 +1,14 @@
 ---
 name: selling-partner-listing-troubleshooter
 display_name: SP-API Listing Troubleshooter
+author: AWS
 icon: assets/circle-question-mark.svg
 description: "Top-level entry point for any 'something's wrong with my listing' question in the Selling Partner API (SP-API). Does a quick read of the listing's status and issues, identifies the symptom, and routes the seller to the right specialist skill. Use when the complaint is non-specific: 'something's wrong with my listing', 'troubleshoot my listing', 'my product has a problem', 'listing not working', or 'where do I start'. Routes to selling-partner-listing-issues, selling-partner-listing-buyability, selling-partner-listing-searchability, or selling-partner-listing-compliance. Do NOT use when the seller already names the symptom; go straight to that specialist skill."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in Amazon Selling Partner connector; verify it is connected and stop if it is missing."
-checksum: "sha256:16d3081896fa3b811571ad166486761366c34624b4ebab9360b1c39f58f60596"
+checksum: "sha256:495d519facdd04baedbb29dd5f90c284f9b7a41389049d6c98fd84946974c349"
 id: "22a8f167-2014-4632-ae87-a1fb04bac78b"
 ---
 

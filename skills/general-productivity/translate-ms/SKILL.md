@@ -1,6 +1,7 @@
 ---
 name: translate-ms
 display_name: Microsoft Document Translator
+author: AWS
 icon: assets/languages.svg
 description: "Translate Word docs and PowerPoint presentations to any supported language. Preserves all formatting, styles, layouts, tables, and hyperlinks with context-aware translation for natural, accurate results. Handles large documents quickly using logic over LLM reasoning for deterministic outcomes. Includes a custom translation glossary for your specific terminology. Use when the user says 'translate this document', 'translate this presentation', 'convert to French', 'translate word doc', 'translate slides', 'make a German version', 'translate this DOCX', 'translate this pptx', or any request to produce a translated version of a Word or PowerPoint file."
 created_date: "2026-06-17"
@@ -17,7 +18,7 @@ inputs:
     description: "Target language for translation (e.g. French, Japanese, German, Spanish)"
     type: string
     required: true
-checksum: "sha256:4cb62396f5ca06fe4c1fe0c3d6d2dc1cc07bc2b21917576ec59eec7f7bea7ca1"
+checksum: "sha256:d7e6f128f0f8b0d17531b078b578e1764751ed5c51b0fe32315c0ca6d6083312"
 id: "52eb6ac3-6c63-4af5-ad7e-ef01711fabc7"
 ---
 

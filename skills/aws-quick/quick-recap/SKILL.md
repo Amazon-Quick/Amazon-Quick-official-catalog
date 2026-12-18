@@ -1,6 +1,7 @@
 ---
 name: quick-recap
 display_name: Quick recap
+author: AWS
 icon: assets/party-popper.svg
 description: "Build a fun, tap-through recap of how you worked in AWS Quick: your chats, the project you kept coming back to, your busiest hours and your Quick personality. Use when asked for 'Quick recap', 'my year in Quick', 'year in review', 'my recap', 'what did I do in Quick this year', or 'qr help'."
 created_date: "2026-12-09"
@@ -20,7 +21,7 @@ inputs:
     type: path
     required: false
 id: "32cfcbf5-c496-4c51-bf6a-1ce962c15fec"
-checksum: "sha256:bfbedb294f3ac7933f7e4af77163a862dcd62f02281734f8d7847695ce84b2c7"
+checksum: "sha256:2c41ccac63563a75916d92ac10db692a2f0b4241e86cda74657fc1c66c1a621a"
 ---
 
 ## Overview

@@ -1,6 +1,7 @@
 ---
 name: support-ticket-triager
 display_name: Support Ticket Triager
+author: AWS
 icon: assets/ticket.svg
 description: "Classifies incoming support tickets by category, urgency, and complexity. Applies routing rules to assign teams, generates initial response drafts, and flags escalation candidates based on customer tier, issue severity, and Service Level Agreement (SLA) proximity. Use when asked to 'triage these tickets', 'classify support requests', 'route this ticket', 'prioritize the queue', 'which tickets need escalation', or 'auto-categorize support inbox'."
 created_date: "2026-06-22"
@@ -21,7 +22,7 @@ inputs:
   description: "File path to SLA definitions (JSON or YAML). Maps priority levels to response and resolution time targets. If not provided, the agent uses standard defaults from the Priority Levels definition."
   type: string
   required: false
-checksum: "sha256:bc17a3f7c2f762be70b6524705e4d0467fcf45531d4fb006aebee2f8c1f1bc2c"
+checksum: "sha256:7c01c1a693bf7c57fe8c288d6376513a2b8ec1f5690ae70e1fe548988e3567cc"
 id: "1797190a-af8c-4e68-a19d-c2315a9c8391"
 ---
 

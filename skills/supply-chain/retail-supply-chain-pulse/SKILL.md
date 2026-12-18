@@ -1,6 +1,7 @@
 ---
 name: retail-supply-chain-pulse
 display_name: Supply Chain Morning Pulse
+author: AWS
 icon: assets/truck.svg
 description: "Daily supply chain exception digest with severity scoring, root cause analysis, and recommended resolutions. Surfaces inbound delays, stockout risks, demand spikes, and carrier issues before they impact customers. Use when asked to 'what is on fire today', 'supply chain pulse', 'morning exceptions', 'logistics issues', 'inventory alerts', 'carrier problems', 'stockout risk', or 'supply chain briefing'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -40,7 +41,7 @@ inputs:
     type: number
     required: false
     default: 10000
-checksum: "sha256:c71267c75ce796478e3e256c01916eb089f749101722d6d18b363b4b5988b6d0"
+checksum: "sha256:3cb40992ce8c65e947e224100b3469bda1977b348625f823e45cee2d57a611d3"
 id: "43ca2ee0-c5c9-4bcb-9936-407cec429e8b"
 ---
 

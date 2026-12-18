@@ -1,13 +1,14 @@
 ---
 name: healthcare-claims-analytics
 display_name: Healthcare Claims Analytics
+author: AWS
 icon: assets/file-heart.svg
 description: "Provide deterministic, copy-paste-ready Python and SQL for healthcare claims processing and billing-integrity screening. Use when asked to 'parse X12 837/835 claims', 'profile provider E&M billing', 'detect upcoding', 'validate NCCI edits', 'find duplicate claims', 'run Benford's Law on charges', 'flag impossible billing days', or any claims analytics or outlier-detection task"
 created_date: "2026-07-14"
 last_updated: "2026-11-05"
 license: MIT-0
 tools: [file_read, run_python]
-checksum: "sha256:a913220fade225c95a5ec63a0acfc4d42247f45421530254e7dffb8b73f5f9db"
+checksum: "sha256:28cb7a1ff27cbc4c462118252725141830f9dab275edd2fcd43d023afff035a2"
 id: "8a2c79ed-6a74-4654-b239-14a7c9ab3ca3"
 ---
 

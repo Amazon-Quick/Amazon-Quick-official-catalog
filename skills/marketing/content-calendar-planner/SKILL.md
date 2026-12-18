@@ -2,6 +2,7 @@
 
 name: content-calendar-planner
 display_name: "Content Calendar Planner"
+author: AWS
 icon: assets/calendar.svg
 description: "Plans and manages content calendars for small business marketing. Creates strategic content plans across blog, social media, email, and video channels aligned to business goals. Use when user says 'plan my content', 'create a content calendar', 'what should I post this month', 'content strategy', 'editorial calendar', 'plan my blog posts', 'social media schedule', 'content ideas for [topic/month]', or 'quarterly content plan'."
 created_date: "2026-06-04"
@@ -22,7 +23,7 @@ inputs:
   description: "Hours available per week for content creation"
   type: string
   required: false
-checksum: "sha256:7f96457713bf70a1370976a7b3a75928e788a20528d05d70505b3d69cd99979b"
+checksum: "sha256:6b74f6cb35772a35056bc80f58ecdec8c002a413fa5c6e9c3a6d5752eef0eebd"
 id: "59b28b9e-9d54-4bee-a4f7-4c362ebc882e"
 ---
 

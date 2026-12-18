@@ -1,6 +1,7 @@
 ---
 name: fsi-product-management
 display_name: FSI Product Management
+author: AWS
 icon: assets/landmark.svg
 description: "Product management companion tuned for financial services (banking, payments, insurance, capital markets). Activate for FS product work: writing a vision/PRFAQ, creating requirements/BRD/PRD, prioritizing backlogs, mapping roadmap to strategy, scaffolding a prototype spec, or planning sprints. Trigger on: 'FSI PM skill', 'write a PRD for a payments product', 'prioritize my banking backlog', 'write a vision doc', 'map roadmap to strategy', 'plan my sprint'."
 created_date: "2026-06-25"
@@ -16,7 +17,7 @@ inputs:
     description: "Brief description of the financial-services product, initiative, or problem the PM is working on (e.g., payments, lending, deposits, wealth, insurance, capital markets). Used to tailor guidance and outputs."
     type: string
     required: false
-checksum: "sha256:83b11f8552bb374ec4819b481527d439fac5c852b11cfc0ba8c8f25ca6efa968"
+checksum: "sha256:5b64717c944412c637b67c541dc3fcc6db2c06e39f49cf1e463abd0c5b58d59e"
 id: "98178c8d-2f10-4a4c-8cd2-d384f72870df"
 ---
 

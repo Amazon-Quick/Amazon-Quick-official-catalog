@@ -1,6 +1,7 @@
 ---
 name: slide-deck-from-doc
 display_name: Slide Deck from Document
+author: AWS
 icon: assets/layout-dashboard.svg
 description: "Convert any document (DOCX, PDF, or Markdown) into a professional PowerPoint presentation with smart layout selection and visual hierarchy. Use when asked to 'turn this into slides', 'make a deck from this doc', 'convert to presentation', 'document to powerpoint', 'create slides from this file', 'slide deck from this', 'present this as a deck', or any request to transform a written document into a slide presentation."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -23,7 +24,7 @@ inputs:
     type: number
     required: false
     default: 15
-checksum: "sha256:abcfd3e37c62824605496f09f1a0addf51924c733a60030fc5cee4645869814a"
+checksum: "sha256:07fa7e207cfd32cd99f8c921d78f93170fe4f489462e752cc4016c9146dc97d7"
 id: "2ed15334-00cf-4e32-bb89-d1c6fc2d0f71"
 ---
 

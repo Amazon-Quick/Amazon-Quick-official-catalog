@@ -1,6 +1,7 @@
 ---
 name: aws-partner-pipeline-health-check
 display_name: AWS Partner Pipeline Health Check
+author: AWS
 icon: assets/activity.svg
 description: "Deliver a prioritized AWS Partner Central co-sell pipeline health briefing for a partner sales leader, flagging at-risk and stalled deals and the actions that move them. Use when the user says 'run my AWS pipeline health check', 'run my ACE pipeline health check', 'check my ACE pipeline', 'show my ACE pipeline', 'show my ACE co-sell pipeline', 'summarize my ACE pipeline', 'show my AWS co-sell pipeline', 'show my AWS Partner Central pipeline', 'how healthy is my ACE pipeline', 'which ACE opportunities are at risk', 'which AWS co-sell deals need my attention', 'which AWS deals need my attention', 'what AWS co-sell actions need my attention this week', 'review at-risk AWS co-sell deals', 'find stalled AWS opportunities', 'find stalled AWS Partner Central opportunities', 'which AWS Partner Central deals are at risk or going cold', 'triage my AWS pipeline', 'weekly AWS co-sell pipeline briefing', or 'reconcile recently closed deals against AWS Partner Central'."
 created_date: "2026-11-16"
@@ -9,7 +10,7 @@ readme: "Read assets/README.md before running. Its ## Pre-requisites lists the r
 tools: [get_current_time, file_read, file_write, run_python]
 depends-on: [aws-partner-central, gmail, outlook, slack, microsoft-teams, salesforce]
 id: "54f49e2b-03c8-45a3-b1e2-37994542f8c5"
-checksum: "sha256:1f8a4bc0944a0646ea069182c306c3ff191d726e42056409141f7dc5a4bef6bf"
+checksum: "sha256:01d85909a474e9891af37c5eb045648e88caba68f77ae686d50b899a67ac90bd"
 ---
 
 ## Overview

@@ -1,6 +1,7 @@
 ---
 name: aws-partner-funding-eligibility-check
 display_name: AWS Partner Funding Eligibility Check
+author: AWS
 icon: assets/badge-dollar-sign.svg
 description: "Determine which AWS Partner funding programs a co-sell opportunity qualifies for by delegating to the Partner Central funding-recommendation capability, and optionally draft (never submit) a fund request for an eligible program Use when the user says 'check my AWS funding eligibility', 'what AWS funding applies to this deal', 'what AWS Partner funding does this co-sell opportunity qualify for', 'which AWS programs can fund this co-sell opportunity', 'am I eligible for AWS Migration Acceleration Program (MAP)', 'am I eligible for AWS MAP, MPOPP, or POC', 'check AWS Marketplace Private Offer Promotion Program (MPOPP) eligibility', 'check AWS Strategic Partner Incentive (SPI) eligibility', 'what do I need to qualify for AWS Proof of Concept (POC) funding', 'how does [program] funding work', 'what AWS funding program updates should I know about', 'start an AWS fund request', or 'start an AWS Partner Central fund request'."
 created_date: "2026-11-16"
@@ -15,7 +16,7 @@ inputs:
     type: string
     required: true
 id: "c479f1a8-ab3b-4cfb-a10e-30530b77b945"
-checksum: "sha256:9a3186bb583a1ccd850da8c4187d4931fc4d9ff4411d977279e6b00fa1977e13"
+checksum: "sha256:f56c832d1fb102e0fecff1dc11fb99b25f2f565827caabf451337427854bd234"
 ---
 
 ## Overview

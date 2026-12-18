@@ -1,6 +1,7 @@
 ---
 name: agent-to-quick-skill
 display_name: Agent To Quick Skill
+author: AWS
 description: "Convert a declarative chat agent from another assistant platform into an AWS Quick desktop skill. Interviews one question at a time, maps each field to its Quick equivalent, remaps knowledge sources and capabilities, and writes a spec-correct SKILL.md folder. Use when: 'convert my agent', 'port my chat agent', 'rebuild my agent in Quick', 'migrate an assistant agent', 'turn my agent config into a skill', or 'convert an agent definition file'. On-demand only, not scheduled."
 icon: assets/repeat-2.svg
 trigger: convert
@@ -8,7 +9,7 @@ readme: "Read assets/README.md for an overview and getting started. This skill u
 created_date: "2026-06-04"
 last_updated: "2026-11-05"
 tools: [file_read, file_write, file_edit, folder_create, folder_list, run_python, open_in_session_tab, get_current_time]
-checksum: "sha256:08f18ff90edbe62f1de1ca3ec6a80bf7cefe96b3626de3237e4196d3749b1f80"
+checksum: "sha256:64daa10c35261656d691f4023e290a176956e17f2c8e5584bd7021f2f75e17c6"
 id: "b3f7fa38-0f68-428c-82ec-9c4ef426350f"
 ---
 

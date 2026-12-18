@@ -2,6 +2,7 @@
 
 name: follow-up-cadence
 display_name: Follow-Up Cadence
+author: AWS
 icon: assets/send.svg
 description: "Creates and manages follow-up sequences for small business sales. Handles post-meeting recaps, post-proposal check-ins, conference lead follow-ups, re-engagement of cold leads, and batch follow-up reviews. Use when user says 'follow up with', 'write a follow-up email', 'what follow-ups do I owe', 'post-meeting email', 'check in with [client]', 'they haven't responded', 'send a recap', 'follow-up sequence', or 'meeting recap for [person]'."
 created_date: "2026-05-15"
@@ -23,7 +24,7 @@ inputs:
   description: "Type: post-meeting, post-proposal, post-event, re-engagement, post-purchase, referral-request"
   type: string
   required: false
-checksum: "sha256:cfbc4b0994487cee57fb66e42be8e6d2114574f5673b6a497097edccc98c6f6f"
+checksum: "sha256:f7f9a98327a0d7bcd09656edfb7b33abfea08c1f28bacec6656fa77f55b3b187"
 id: "0326c698-d1f0-482e-b8bb-070edd5fdbb0"
 ---
 

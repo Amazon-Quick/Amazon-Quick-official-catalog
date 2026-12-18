@@ -1,6 +1,7 @@
 ---
 name: retail-analytics-concierge
 display_name: Self-Service Analytics Concierge
+author: AWS
 icon: assets/chart-bar.svg
 description: "Translates natural language questions into SQL queries, executes against the connected data warehouse, and presents results with visualizations. Enables non-technical retail users to self-serve analytics without writing SQL. Use when asked to 'how many units did we sell', 'show me returns by category', 'what is our revenue trend', 'top selling products', 'compare regions', 'query the data', or any analytical question about retail metrics."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -34,7 +35,7 @@ inputs:
     description: "Comma-separated list of schema/table names the user is allowed to query. If set, queries against other tables are blocked."
     type: string
     required: false
-checksum: "sha256:1f8abca1935f84d7d07e6b99eff17c2f7478f1419320586118f46bb7e461857c"
+checksum: "sha256:9f7685c582e88463d27cd53d8d2fe115fa27bcd1e1c7891095bd3db87be092ae"
 id: "d7cafce1-4baf-4640-86f8-ac9ab15a4465"
 ---
 

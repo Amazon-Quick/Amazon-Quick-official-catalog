@@ -1,6 +1,7 @@
 ---
 name: sprint-health-report
 display_name: Sprint Health Report
+author: AWS
 description: "Report on the health of an active or just-closed Jira or Asana sprint with a burndown or burnup chart, committed vs done, carryover, scope change, blocker aging, stuck items, and a goal-at-risk call, team-level only and posting to chat only after approval. Use when asked to 'check sprint health', 'how is the sprint going', 'are we on track this sprint', 'is the sprint goal at risk', 'what is stuck in the sprint', or 'shr help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required and optional connectors; verify each is available and stop if a required one is missing."
 icon: assets/activity.svg
@@ -33,7 +34,7 @@ inputs:
     type: path
     required: false
 tools: [file_read, run_python, file_write, open_in_session_tab, get_current_time]
-checksum: "sha256:6e36805c43d22df771fe10ac1a7daae28632e1a13cf293c214b26af705105be6"
+checksum: "sha256:f5e52af61f4f52918e15fb43f4b184b41437d976b0b227aa3d408679797e342d"
 id: "01d232c6-69e1-4449-a7fc-e1880063c763"
 ---
 

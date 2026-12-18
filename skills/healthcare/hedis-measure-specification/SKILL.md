@@ -1,13 +1,14 @@
 ---
 name: hedis-measure-specification
 display_name: HEDIS Measure Specification Reasoning
+author: AWS
 icon: assets/clipboard.svg
 license: MIT-0
 description: "Interpret Healthcare Effectiveness Data and Information Set (HEDIS) quality measure logic: denominator, numerator, exclusions, continuous enrollment, audit readiness, and Star Rating care gap prioritization. Use when asked to 'interpret a HEDIS measure', 'evaluate continuous enrollment', 'apply HEDIS exclusions', 'check NCQA audit readiness', 'calculate a measure rate', 'prioritize care gaps', or any HEDIS specification reasoning"
 created_date: "2026-07-14"
 last_updated: "2026-07-14"
 tools: [get_current_time, file_read]
-checksum: "sha256:8d5ec39994c359a212a33f189777cf8ac5cede2bd64d236105f7a7b27041f5ee"
+checksum: "sha256:f5d3e4d21799f6be5f2a9eca85ccc284fe10697ff961f91828dbda5a6fb6915a"
 id: "5d375adc-30b2-4d83-b0f9-08e5eaf7ef00"
 ---
 

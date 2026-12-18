@@ -1,6 +1,7 @@
 ---
 name: payroll-forecast
 display_name: "Payday Cash Projection"
+author: AWS
 icon: assets/wallet.svg
 description: "Project whether you can cover payroll on an upcoming payday using only the cash you actually control. Use when the user says 'payday cash check', 'project cash for payday', 'cash flow projection', 'will I make payroll', 'can I make payroll this week', or asks about cash runway before a payroll date. Computes a conservative cash floor (cleared bank cash minus a buffer minus every must-pay obligation due before payday) and shows expected invoice collections only as separately labeled upside, never as part of the verdict."
 created_date: "2026-06-02"
@@ -23,7 +24,7 @@ inputs:
     type: number
     required: false
     default: 5
-checksum: "sha256:eec048ae62a53863a8f700bfddccf0b19d24b6a5c1106e3d8545a6d7e49bf13b"
+checksum: "sha256:490f71170bce985ce54a1cd71fd9c2bea328a5ee7cbdee2a08f3c267327235e3"
 id: "44d9b27b-81a7-4825-a2f5-7bbf4ab26134"
 ---
 

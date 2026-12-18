@@ -1,6 +1,7 @@
 ---
 name: markdown-to-docx
 display_name: Markdown to DOCX
+author: AWS
 icon: assets/file-text.svg
 description: "Convert markdown documents to professionally formatted Word (.docx) files. Handles headings, hyperlinks, bold, italic, code, numbered lists, bulleted lists, tables, images, blockquotes, and horizontal rules. Use when asked to 'convert to Word', 'export as docx', 'make a Word doc from this markdown', 'turn this .md into a document', 'convert markdown to Word', 'export this as a Word file', or any request to produce a .docx from markdown source."
 created_date: "2026-08-26"
@@ -22,7 +23,7 @@ inputs:
     description: Optional document title (overrides the first H1 heading)
     type: string
     required: false
-checksum: "sha256:f56d174227fd063947681d6e5bd5212500d3dcbc1360ccb86a67e35aa4b60b67"
+checksum: "sha256:78aa2f9586282ac4b59508c0e5b0c876210223304fe29ba7db8d1b2512da54b7"
 id: "01d32ff7-342c-4acc-8c74-0074d88bf68a"
 ---
 

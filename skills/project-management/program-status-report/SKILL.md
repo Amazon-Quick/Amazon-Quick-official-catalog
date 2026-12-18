@@ -1,6 +1,7 @@
 ---
 name: program-status-report
 display_name: Program Status Report
+author: AWS
 description: "Build a weekly program status roll-up across Jira or Asana workstreams with criteria-based RAG, milestone slip against baseline, highlights, lowlights, risks, asks, next week's plan, and changes since last week, posting to chat only after approval. Use when asked to 'write the weekly status report', 'TPM roll-up', 'RAG status across workstreams', 'milestone slip report', 'what changed since last week's status', or 'psr help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required and optional connectors; verify each is available and stop if a required one is missing."
 icon: assets/file-chart-column.svg
@@ -30,7 +31,7 @@ inputs:
     type: path
     required: false
 tools: [file_read, file_read_docx, file_read_pdf, run_python, file_write, open_in_session_tab, get_current_time]
-checksum: "sha256:d29f30fee6d7145fe384094c5a0c309bcde2083342736ffff15c9b93cea1f52a"
+checksum: "sha256:31384bd543fa7a1f1d85471275b3b38d91c94afefd76409de9a082ef994bc95a"
 id: "52f4657f-2a77-43e6-a692-bb060ec75234"
 ---
 

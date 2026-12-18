@@ -1,6 +1,7 @@
 ---
 name: click-through-demo
 display_name: Click-Through Demo
+author: AWS
 icon: assets/pointer.svg
 description: "Turn a website into a self-contained click-through HTML demo captured from the user's own logged-in browser. It reads the site, proposes tours, and builds one file with a spotlight on each click, captions, chapters, zoom, blur, and embedded videos or images. Use when asked to 'make a click-through demo of this site', 'build an interactive product tour', 'record a guided walkthrough of this page', 'create an interactive demo from my browser', 'turn this site into a clickable demo', 'rebuild my demo after I edited demo.json', 'show me an example click-through demo', or 'ctd help'."
 created_date: "2026-10-26"
@@ -28,7 +29,7 @@ inputs:
     type: number
     required: false
     default: 8
-checksum: "sha256:e5b2b8a017ed662e07c26c74f712a289b7aafbbb12a5659b6e653fc467bd63bb"
+checksum: "sha256:15a31dbf0c62d56552a49e51e125fd2b2dc70db4a4303ef9c1851da625f8c133"
 id: "ae0d8dc5-ca61-4079-bb3c-7aab5a14cb48"
 ---
 

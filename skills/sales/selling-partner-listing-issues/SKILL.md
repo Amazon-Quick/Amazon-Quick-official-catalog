@@ -1,13 +1,14 @@
 ---
 name: selling-partner-listing-issues
 display_name: SP-API Listing Issue Fixer
+author: AWS
 icon: assets/wrench.svg
 description: "Fixes Selling Partner API (SP-API) listing problems that surface as reported issues on a listing: missing or invalid attributes, and suppressions tied to an issue. Reads the listing's issues (severity and enforcement), prioritizes by impact, and previews every fix before it goes live. Use when asked to fix listing issues, listing errors, attribute errors, a listing suppressed because of an issue, or 'what's wrong with this listing'. Do NOT use for why a listing isn't buyable when there is no issue (use selling-partner-listing-buyability), search visibility or optimization (use selling-partner-listing-searchability), creating new listings, inventory or stockout, advertising, or orders."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Selling Partner API connector; verify it is available and stop if it is missing."
-checksum: "sha256:f18b927c75874de1edfaa1e8bd4a1b5fddb8927613942b29656122a77a76c75d"
+checksum: "sha256:7e8ce056e98c561f23f1ec321cd1d12f76ecf6dedb9e65c062b8ea09bd6122fb"
 id: "63008b92-ef17-48ff-ac7f-79608e23303a"
 ---
 

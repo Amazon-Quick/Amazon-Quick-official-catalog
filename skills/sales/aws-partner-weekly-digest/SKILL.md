@@ -1,6 +1,7 @@
 ---
 name: aws-partner-weekly-digest
 display_name: AWS Partner Weekly Digest
+author: AWS
 icon: assets/chart-column-increasing.svg
 description: "Use when the user says 'set up my AWS Partner digest', 'set up my AWS weekly digest', 'compile my AWS partner digest', 'create my weekly digest of what needs my attention this week', 'run my AWS Partner digest', 'run my AWS Partner weekly digest', 'what changed in my AWS partnership since last week', 'what changed since last week from AWS', 'what needs my attention this week from AWS', 'what needs my attention in AWS Partner Central this week', 'snooze a section of my AWS Partner digest', 'add a recipient to my AWS Partner digest', or 'notify the owner to follow up on an item'."
 created_date: "2026-11-16"
@@ -10,7 +11,7 @@ license: MIT-0
 tools: [get_current_time, file_read, file_write, file_edit, folder_create, folder_list]
 depends-on: [partner-central-mcp, aws-marketplace-mcp, slack, email]
 id: "755a8625-febe-4919-980b-77c8392e6639"
-checksum: "sha256:8602d41992b82186e11c42adeb672b2b2c362a7bca6852aeddee6837b95e433f"
+checksum: "sha256:e0d370f3ba31c173bf21245600e0d5d06649318f146ba2546e4e521f8cce7e40"
 ---
 
 ## Overview

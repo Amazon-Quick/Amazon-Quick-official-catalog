@@ -2,6 +2,7 @@
 
 name: outreach-sequence-builder
 display_name: Outreach Sequence Builder
+author: AWS
 icon: assets/mail-open.svg
 description: "Creates multi-touch sales outreach sequences (email, LinkedIn, phone scripts) personalized to each prospect. Generates complete cadences with timing, subject lines, body copy, and follow-up logic. Use when user says 'write outreach emails', 'create a sales sequence', 'help me follow up with prospects', 'draft cold emails', 'build a cadence', 'write LinkedIn messages', 'create touchpoints', or 'cold outreach for [product/audience]'."
 created_date: "2026-05-15"
@@ -24,7 +25,7 @@ inputs:
   type: number
   required: false
   default: 7
-checksum: "sha256:84c898f581b3062bd0bc10c2b1923fb01a32239ad448ecd55a74a4470aacd9f5"
+checksum: "sha256:cfbf39a1fabdcce31b585dbac58e392caaa5aba138abff7042fc93cb45dd8852"
 id: "607b87f8-f1d5-4be1-974d-d7326a369f78"
 ---
 

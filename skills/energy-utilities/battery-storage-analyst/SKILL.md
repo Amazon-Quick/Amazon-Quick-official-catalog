@@ -1,6 +1,7 @@
 ---
 name: battery-storage-analyst
 display_name: Battery Storage Analyst
+author: AWS
 icon: assets/battery-charging.svg
 description: "Size battery energy storage systems, model lithium-ion degradation, co-optimize revenue streams, and build degradation-adjusted financial pro-formas. Use when asked to 'size a battery', 'model BESS degradation', 'optimize battery dispatch', 'run a storage pro-forma', 'evaluate peak shaving', 'analyze energy arbitrage', 'model solar plus storage', or any battery energy storage sizing, dispatch, or investment analysis."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -28,7 +29,7 @@ inputs:
     description: "Directory where deliverables (pro-forma, charts, summary) are written."
     type: path
     required: false
-checksum: "sha256:366ead02eecec53bf696060299b13057714f5d82f18e965e81d2deb33eb8ae97"
+checksum: "sha256:3f5a2ab389893ae12214b7108d009b4b167dbb4e22183d86d00ee9597e30d9d8"
 id: "a47663ce-8b12-4bd0-8940-76bc9d910470"
 ---
 

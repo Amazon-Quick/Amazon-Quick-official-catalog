@@ -1,13 +1,14 @@
 ---
 name: selling-partner-knowledge
 display_name: Selling Partner Knowledge
+author: AWS
 icon: assets/library.svg
 description: "Answers Selling Partner API (SP-API) developer questions and guides developers from idea to working code, grounded strictly in the SP-API documentation knowledge base, never from general knowledge. Searches the docs first, fetches full content, routes by question shape, and pairs every answer with a visual such as a mermaid diagram, table, or design-proposal artifact. Read-only: it explains and designs, it never changes a seller account. Use for SP-API developer questions: how do I, which SP-API to use, does SP-API support X, rate limits, error codes, auth, getting started, build an integration, design or brainstorm, show me a schema or workflow, across Orders, Feeds, Listings, FBA, Reports, Notifications, Catalog, Pricing, and Vendor. Do NOT use for account actions (price, listing, inventory, shipment changes), live account analytics (use selling-partner-seller-analytics), or non-SP-API topics."
 created_date: "2026-09-15"
 last_updated: "2026-11-05"
 license: "Apache-2.0"
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required Amazon Selling Partner connector; verify it is available and stop if it is missing."
-checksum: "sha256:3ccc18a37f75325cbb75a5bd05499844c5e49832d2b708154910a78d269adea2"
+checksum: "sha256:8d4d76f2e6f73741276320eda4e39ab70aa154424cc43a49b05c556c40d4f4c6"
 id: "56179e3b-a0f5-4aa4-ab53-fb17527cde4b"
 ---
 

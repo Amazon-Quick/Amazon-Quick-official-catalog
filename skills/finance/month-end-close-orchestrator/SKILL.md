@@ -1,6 +1,7 @@
 ---
 name: month-end-close-orchestrator
 display_name: Month-End Close Orchestrator
+author: AWS
 icon: assets/calendar-check.svg
 description: "Guides finance teams through the month-end close process with structured checklists, reconciliation task tracking, journal entry templates, variance analysis with commentary, and close status dashboards. Adapts to the organization's chart of accounts and close calendar. Use when asked to 'start month-end close', 'close checklist', 'reconciliation status', 'variance analysis', 'journal entry template', or 'where are we on the close'."
 created_date: "2026-06-22"
@@ -26,7 +27,7 @@ inputs:
   description: "Prior month actuals for variance comparison. Accepts: a file path (CSV or Excel export from your ERP/accounting system), pasted summary data, or a Quick dataset containing period financials. Required for variance analysis workflow."
   type: string
   required: false
-checksum: "sha256:cc4e323c73392ca3e1e66208ec4b4968be4c9d78e9b32220c88c8360fa4fea87"
+checksum: "sha256:55572aed72bc4358f479e853597f0d607c0e65f59cc2301c2d0159eba085b1de"
 id: "d30ce423-28b8-4fc4-b2a2-664c348e983d"
 ---
 

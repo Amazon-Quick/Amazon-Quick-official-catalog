@@ -1,6 +1,7 @@
 ---
 name: prd-writer
 display_name: PRD Writer
+author: AWS
 description: "Interview a product manager and draft a product requirements document with user stories, Given/When/Then acceptance criteria, MoSCoW-prioritized requirements, and success metrics, plus an optional working-backwards PRFAQ and, after approval, a draft epic and stories in Jira or Asana, marking missing data as TK instead of inventing it. Use when asked to 'write a PRD', 'turn these notes into a PRD', 'write a PRFAQ', 'write user stories with acceptance criteria', 'push these user stories to Jira', or 'pw help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the optional connectors; verify which are available and note reduced capability for any that are missing."
 icon: assets/file-text.svg
@@ -34,7 +35,7 @@ inputs:
     type: string
     required: false
 tools: [file_read, file_read_docx, file_read_pdf, file_write, run_python, open_in_session_tab, get_current_time]
-checksum: "sha256:070feeac9a5f83ee14c417ebdce030862787b6f80829930b2ab0093900dcba80"
+checksum: "sha256:140653000f41d1c109289cc730bdeb166a9f5e12a47d38bb8536cd59a1b579c0"
 id: "36bf2281-d543-4402-be9c-391c9368e6f0"
 ---
 

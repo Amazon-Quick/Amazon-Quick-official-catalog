@@ -2,6 +2,7 @@
 
 name: email-campaign-builder
 display_name: "Email Campaign Builder"
+author: AWS
 icon: assets/mail.svg
 description: "Designs and writes email marketing campaigns for small businesses: welcome sequences, newsletters, promotions, re-engagement, and drip campaigns. Use when user says 'write an email campaign', 'create a newsletter', 'welcome sequence', 'email marketing', 'drip campaign', 'promotional email', 're-engage my list', 'write an email blast', 'nurture sequence', 'email automation', or 'email series for [purpose]'."
 created_date: "2026-06-04"
@@ -22,7 +23,7 @@ inputs:
   description: "Desired action: buy, book, reply, click, register"
   type: string
   required: false
-checksum: "sha256:5484e639f741cc4dedb675390e4bec76fff6bcf9cc99d945f767dc85f2890c96"
+checksum: "sha256:12b0fcc6af0a61428caf6c79d1b1797212eda61e20102f72c2cc69b2dd731d47"
 id: "5a1757b8-a14f-499a-b948-7708cd4e9000"
 ---
 

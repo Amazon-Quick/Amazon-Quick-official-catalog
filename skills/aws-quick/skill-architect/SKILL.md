@@ -1,6 +1,7 @@
 ---
 name: skill-architect
 display_name: Skill Architect
+author: AWS
 icon: assets/wrench.svg
 description: "Build, test, and audit agent skills for AWS Quick to the Skill Architect standard, including a security review that warns about each finding and asks the user to fix or accept it before the skill is installed or published. Use when asked to 'build a skill', 'test a skill', 'audit a skill', 'is this skill safe to install', 'fix what a skill got wrong', or 'sa help', or to save, modify, or convert a prompt, workflow, or finished task into a reusable skill."
 created_date: "2026-05-21"
@@ -10,7 +11,7 @@ preferred_model: smart
 preferred_thinking: high
 tools: [get_current_time, file_read, file_write, file_delete, folder_create, save_skill, publish_capability, extract_session_data, file_rag_search, web_search, url_fetch, run_python, start_task]
 readme: "Read assets/README.md, and stop if a required dependency is missing."
-checksum: "sha256:d1bfa311a16149cf880a2db194052ac0f11e7b40d94daec37f0513a015354c89"
+checksum: "sha256:c346cb9c98e9c99c28c5881af757fcec92931cface4394e0c9eae88746fcebeb"
 id: "72af9a52-7772-49d0-a2fa-7bce118a8c9b"
 ---
 

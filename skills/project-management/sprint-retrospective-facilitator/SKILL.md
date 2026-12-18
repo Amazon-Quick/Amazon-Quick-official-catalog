@@ -1,6 +1,7 @@
 ---
 name: sprint-retrospective-facilitator
 display_name: Sprint Retrospective Facilitator
+author: AWS
 description: "Facilitate a blameless sprint retrospective by recommending a format, writing a timed facilitation plan, clustering raw notes or a Slack or Teams thread into anonymized themes, checking last retro's action items, and agreeing on 1 to 3 owned SMART actions, creating tracker items only after approval. Use when asked to 'run a retro', 'plan our retrospective', 'pick a retro format', 'summarize retro notes', 'follow up on retro action items', or 'srf help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the optional connectors; verify which are available and note reduced capability for any that are missing."
 icon: assets/refresh-ccw.svg
@@ -33,7 +34,7 @@ inputs:
     required: false
     default: 60
 tools: [file_read, file_read_docx, file_read_pdf, run_python, file_write, open_in_session_tab]
-checksum: "sha256:952a7c5be991058a319524134b26712378fe65cbf93f8c6295210fb48b856d6a"
+checksum: "sha256:d46763301fa3bba7ab80aad08985cc8face32f2f86b7e1fe704adf030f4739d7"
 id: "8bea20e9-021f-448c-9a65-0e99e85ca19e"
 ---
 

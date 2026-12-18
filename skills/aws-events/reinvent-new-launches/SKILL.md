@@ -1,6 +1,7 @@
 ---
 name: reinvent-new-launches
 display_name: re:Invent New Launches
+author: AWS
 description: "re:Invent 2026, AWS Events Central: AWS launches announced around the event, by day, service, or topic, or matched to the attendee's sessions. Use for 'what AWS announced at re:Invent today', 'What are the top AWS launches from re:Invent this year?'. Not for work news."
 icon: "assets/rocket.svg"
 created_date: "2026-10-20"
@@ -15,7 +16,7 @@ inputs:
     type: string
     required: true
 tools: [file_read, get_current_time, load_skill, open_in_session_tab]
-checksum: "sha256:0371d37e27a8095ead5fec8f0bf6faf300a0b3306fde5d7309c92ea49efa2794"
+checksum: "sha256:877411481e21954a02fe87aed85a894cef6ea657e04e170215bd959918659569"
 id: "da2b30e7-5e7a-4bda-998e-b596103e305b"
 ---
 

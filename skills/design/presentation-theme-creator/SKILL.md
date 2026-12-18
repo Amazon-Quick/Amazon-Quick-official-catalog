@@ -1,6 +1,7 @@
 ---
 name: presentation-theme-creator
 display_name: Presentation Theme Creator
+author: AWS
 icon: assets/palette.svg
 description: "Create a custom PowerPoint theme with consistent colors, fonts, and slide layouts from style preferences. Use when the user says 'create a presentation theme', 'design my slide template', 'build a deck theme', 'custom PowerPoint template', 'presentation style', 'branded slide deck', or any request to generate a reusable slide template with custom visual identity."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required built-in AWS Quick capabilities; verify each is enabled and stop if a required one is missing."
@@ -27,7 +28,7 @@ inputs:
     type: integer
     required: false
     default: 15
-checksum: "sha256:b205729882412bf9b378212eecb5932c493a03e0def19f1066be2e49bf443bb6"
+checksum: "sha256:166ea681abd50f2be783d7e64f16276124e0a9cd0921515ec66697ee146ceb2c"
 id: "26eff922-55ec-4cc8-b255-6425b9c08e81"
 ---
 

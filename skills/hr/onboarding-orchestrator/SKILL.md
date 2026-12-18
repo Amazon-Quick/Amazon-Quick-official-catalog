@@ -1,6 +1,7 @@
 ---
 name: onboarding-orchestrator
 display_name: Onboarding Orchestrator
+author: AWS
 icon: assets/user-plus.svg
 description: "Designs and manages end-to-end employee onboarding programs with structured 30/60/90 day plans, buddy assignments, meeting schedules, tool access checklists, and milestone tracking. Adapts plans by role type and seniority. Use when asked to 'set up onboarding', 'create onboarding plan', 'new hire checklist', '30-60-90 plan', 'onboard new team member', or 'prepare for new joiner'."
 created_date: "2026-06-22"
@@ -34,7 +35,7 @@ inputs:
   description: "Name of the assigned onboarding buddy. If not provided, the skill will suggest one based on team composition."
   type: string
   required: false
-checksum: "sha256:eb64715fd0378e5dd5ccfb695e1f6fe9b0ad58e33a01266ef74a1edfb193447d"
+checksum: "sha256:b3e96387ac787d1b2a8f9e5989892350027629d6340e02ee61cf4f7cfe9abdf3"
 id: "3e6ebb45-c6e2-4360-87c4-61ffc0177422"
 ---
 

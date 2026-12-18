@@ -1,6 +1,7 @@
 ---
 name: html-deck-builder
 display_name: HTML Deck Builder
+author: AWS
 icon: assets/presentation.svg
 description: "Build professional HTML slide presentations as single self-contained files with keyboard navigation, speaker notes, and progress tracking. Use when asked to 'build a presentation', 'create a slide deck', 'make slides', 'build a deck', 'presentation about X', 'create a slideshow', 'HTML slides for', 'make a deck for my talk', 'slide deck about', or any request to produce a browser-based HTML slideshow."
 created_date: "2026-07-17"
@@ -22,7 +23,7 @@ inputs:
     description: Primary brand color hex code to override the default palette
     type: string
     required: false
-checksum: "sha256:4af5ae328bdfcc3c40dd2d366639a5a211bf5c14c2a2adb592e7e578f4c14570"
+checksum: "sha256:a3bf7367572e68c028736af7e65db018505846e0e07a884f66055372b0cb87cf"
 id: "1eb18750-2279-44ca-a941-02de9c5f822d"
 ---
 

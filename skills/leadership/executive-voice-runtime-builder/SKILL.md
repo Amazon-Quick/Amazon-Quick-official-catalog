@@ -1,6 +1,7 @@
 ---
 name: executive-voice-runtime-builder
 display_name: Executive Voice Runtime Builder
+author: AWS
 icon: assets/mic.svg
 description: "Analyzes how a person writes and encodes it into a portable, machine-readable voice profile (engram) for drafting in their voice, with calibration gates and a governance log. Use when asked to 'build a voice profile', 'capture my writing voice', 'create a voice engram', 'clone my writing style', 'refresh my voice model', 'validate a draft against my voice', or 'does this sound like me'"
 created_date: "2026-07-17"
@@ -8,7 +9,7 @@ last_updated: "2026-11-05"
 license: MIT-0
 tools: [get_current_time, file_read, file_write, folder_list, folder_create, kg_search, search_all, file_rag_search, open_in_session_tab]
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required connectors; verify each is available and stop if a required one is missing."
-checksum: "sha256:9996721306b1052ec364b457adb8eb24d80422513dd18c3acdc7cae120fa8156"
+checksum: "sha256:618e90d63eeebfec28ece7edced76e1a898870b0dc36b3a97684c6c60c8125f5"
 id: "7f3e67d1-60b7-4517-aa07-b760b60bcfa6"
 ---
 

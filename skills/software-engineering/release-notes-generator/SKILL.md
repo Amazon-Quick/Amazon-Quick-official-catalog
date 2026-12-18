@@ -1,6 +1,7 @@
 ---
 name: release-notes-generator
 display_name: Release Notes Generator
+author: AWS
 icon: assets/tag.svg
 description: "Generates human-readable release notes from merged pull requests, commits, or changelogs between version references or date ranges. Groups changes by type (features, fixes, breaking changes), formats for multiple targets (repository releases, chat posts, wiki pages, plain Markdown), and highlights breaking changes prominently. Works with any version control platform or accepts data via file or paste. Use when asked to 'generate release notes', 'write changelog', 'summarize what shipped', 'create release summary', or 'what merged since last release'."
 created_date: "2026-06-22"
@@ -29,7 +30,7 @@ inputs:
   required: false
   default: "markdown"
   enum: ["platform_release", "chat_post", "wiki", "markdown"]
-checksum: "sha256:1d1239d98248e805acb92ee75b469118a354e2c52aba80d685ee600172c11fdf"
+checksum: "sha256:240363495d98e78a805aab38f6be90b71000447107bef7c936060d4849b09b39"
 id: "6975ae91-35f5-4ebd-962a-7d12e0bdcf2d"
 ---
 

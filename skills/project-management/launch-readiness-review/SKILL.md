@@ -1,6 +1,7 @@
 ---
 name: launch-readiness-review
 display_name: Launch Readiness Review
+author: AWS
 description: "Run an evidence-based go/no-go launch readiness review that rates each readiness category Green, Yellow, or Red, pulls open launch-blocking items from Jira or Asana, recommends Go, Go with conditions, or No-go from explicit criteria, and records the decision log. Use when asked to 'run a launch readiness review', 'go/no-go', 'are we ready to launch', 'release readiness checklist', 'record the launch decision', or 'lrr help'."
 readme: "Read assets/README.md before running. Its ## Pre-requisites lists the required and optional connectors; verify each is available and stop if a required one is missing."
 icon: assets/rocket.svg
@@ -30,7 +31,7 @@ inputs:
     type: path
     required: false
 tools: [file_read, file_read_docx, file_read_pdf, run_python, file_write, open_in_session_tab, get_current_time]
-checksum: "sha256:e648aebad7b9f048878d071a77207582a34bf528cea951dd63b148f458691996"
+checksum: "sha256:3c38a69685c317d9cee088f7ba0a6070deb5521832c2475fac2917350810b516"
 id: "dc8e8650-1f15-4685-9ba9-08d13aa07561"
 ---
 

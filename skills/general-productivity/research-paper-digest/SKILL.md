@@ -1,6 +1,7 @@
 ---
 name: research-paper-digest
 display_name: Research Paper Digest
+author: AWS
 icon: assets/book-open.svg
 description: "Read and condense academic research papers into layered, audience-adaptive summaries. Handles local PDFs, preprint repository URLs, and DOIs. Produces structured output calibrated to reader expertise (expert, adjacent, executive) at configurable depth (tldr, executive, full). Use when asked to 'read this paper', 'summarize this paper', 'condense this paper', 'digest this paper', 'what does this paper say', 'break down this paper', 'explain this paper', 'paper summary', 'TLDR this paper', 'analyze this paper', 'review this paper', or 'parse this paper'."
 created_date: "2026-06-11"
@@ -22,7 +23,7 @@ inputs:
     type: choice
     options: [tldr, executive, full]
     default: full
-checksum: "sha256:8c0224e0834e9351438ee28308ba18a9d15e8153e6672994e09e0f89193a56c7"
+checksum: "sha256:e7f28c6e8b85d8fda5fd0ad1c350b9ee47853b32b4832afcbe56592c475b4676"
 id: "481db3e9-ef53-4795-ba85-b418ff659e59"
 ---
 

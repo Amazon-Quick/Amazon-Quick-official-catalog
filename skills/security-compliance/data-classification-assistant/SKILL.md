@@ -1,6 +1,7 @@
 ---
 name: data-classification-assistant
 display_name: Data Classification Assistant
+author: AWS
 icon: assets/tags.svg
 description: "Classifies data assets by sensitivity level (Public, Internal, Confidential, Restricted) and generates handling guidelines, retention policies, and access control recommendations. Validates classification against organizational policy and flags misclassifications. Use when asked to 'classify this data', 'what sensitivity level', 'data handling requirements', 'classification review', or 'label this dataset'."
 created_date: "2026-06-22"
@@ -22,7 +23,7 @@ inputs:
   description: "The existing classification label on the data asset, if any. Used for reclassification reviews."
   type: string
   required: false
-checksum: "sha256:ade022fd2ac4245310df366a72f42fa158ce3db1614e20bd50154b5817fda4de"
+checksum: "sha256:6c355f38e87f8c7e784984f3da33bfd60d66744489aa025240ddcf57f85ebcb7"
 id: "7deafccf-a1f7-451d-ae50-b6ed37cb5977"
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: reinvent-trip-report
 display_name: re:Invent Trip Report
+author: AWS
 description: "re:Invent 2026, AWS Events Central: the attendee's trip report from the sessions they attended and booths they visited, ready to save or share. Use for 'Write my re:Invent trip report', 'which re:Invent booths did I visit'. Not for meeting summaries."
 icon: "assets/notebook-pen.svg"
 created_date: "2026-10-20"
@@ -15,7 +16,7 @@ inputs:
     type: string
     required: true
 tools: [file_read, get_current_time, load_skill, open_in_session_tab]
-checksum: "sha256:28b0e57a231b68438bc8e4c712a8310043f73a2d5638ae878af5f4c3be1f2e90"
+checksum: "sha256:8b7079d5d292402f1017cee2294242f10f0c3271887f9adc41ec4a01d1a3b549"
 id: "e8c69012-f338-4d34-973e-7b0a2d28fa8d"
 ---
 

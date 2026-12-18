@@ -29,7 +29,7 @@ The response's `stats` holds `chats`, `messages`, `first_chat`, `days_with_new_c
 
 | Key | Type | Notes |
 |---|---|---|
-| `year` | number | Shown in the page title and share text. |
+| `year` | number | Shown in the page title. |
 | `cards` | list | 1 to 12 story cards, in order. |
 | `recap_cards` | list | Up to 2 recap cards for the end. |
 | `look` | object | `colors`, a list of `#RRGGBB` read from `assets/example-output.png`: orange first, yellow second. |
@@ -52,7 +52,7 @@ A recap card has `title`, `theme`, and `sections`, plus optional `sections_names
 {"year": 2026,
  "cards": [
   {"theme": "dark", "label": "AWS Quick", "big": "Sam, here's your 2026 Quick recap", "title": true},
-  {"theme": "light", "label": "Chats since you joined", "big": 189, "body": "Over 62 days with a new chat."},
+  {"theme": "light", "label": "Chats this year", "big": 189, "body": "Over 62 days with a new chat."},
   {"theme": "dark", "label": "Your hours", "stats": [{"value": "3 PM", "label": "Prime time"}, {"value": 16, "label": "Messages after midnight"}]}
  ],
  "recap_cards": [

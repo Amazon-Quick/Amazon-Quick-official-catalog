@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>My Quick recap</title>
 <style>
-:root{--font:'Ember Modern Display','Ember Modern','Amazon Ember','Helvetica Neue',Helvetica,Arial,sans-serif}
+:root{--font:'Ember Modern Display','Ember Modern Text','Ember Modern','Amazon Ember Display','Amazon Ember','Ember','Helvetica Neue',Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{background:#000;color:#fff;font-family:var(--font);display:flex;align-items:center;justify-content:center;min-height:100vh;padding:16px;overflow:hidden;-webkit-tap-highlight-color:transparent}
@@ -71,9 +71,9 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .end{position:absolute;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;visibility:hidden;opacity:0;transition:opacity .35s;background:#000;color:#fff}
 .end.on{visibility:visible;opacity:1}
 .end-in{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-height:100%;padding:24px 0;overflow:auto;text-align:center}
-.car{--cw:min(66vw,300px,calc((100dvh - 250px)*.5625));flex:none;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:0 calc((100% - var(--cw))/2);scrollbar-width:none}
+.car{--cw:min(66vw,300px,calc((min(693px,100dvh - 32px) - 290px)*.5625));flex:none;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:0 calc((100% - var(--cw))/2);scrollbar-width:none}
 .car::-webkit-scrollbar{display:none}
-.ec{--line:rgba(255,255,255,.18);position:relative;flex:0 0 var(--cw);scroll-snap-align:center;aspect-ratio:9/16;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;container-type:inline-size;text-align:left;background:#000;border:1px solid rgba(255,255,255,.2)}
+@media (max-width:460px){.car{--cw:min(66vw,300px,calc((100dvh - 290px)*.5625))}}.ec{--line:rgba(255,255,255,.18);position:relative;flex:0 0 var(--cw);scroll-snap-align:center;aspect-ratio:9/16;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;container-type:inline-size;text-align:left;background:#000;border:1px solid rgba(255,255,255,.2)}
 .ec .ek{font-size:3.2cqw;letter-spacing:.05em;opacity:.7;padding:9cqw 7cqw 0}
 .ec .et{font-weight:700;font-size:9cqw;line-height:1.05;padding:3cqw 7cqw 0}
 .ec .eh{margin:11cqw 7cqw 0}
@@ -90,18 +90,22 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ec ol{list-style:none;color:var(--y);font-weight:700;font-size:5cqw;line-height:1.5}
 .ec li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ec .ef{margin-top:auto;padding:0 7cqw 6cqw;font-size:3.2cqw;opacity:.6}
-.dots{display:flex;gap:8px}
-.dots i{width:8px;height:8px;border-radius:50%;background:#666}
-.dots i.on{background:var(--y)}
+.nav{display:flex;gap:14px;align-items:center}
+.dots{display:flex;gap:8px;align-items:center}
+.dots button{width:10px;height:10px;border-radius:50%;background:#666;border:0;padding:0;cursor:pointer}
+.dots button.on{background:var(--y)}
+.arw{background:none;border:1px solid #fff;color:#fff;width:32px;height:32px;border-radius:50%;font:600 18px var(--font);line-height:1;cursor:pointer}
+.arw:disabled{opacity:.3;cursor:default}
+.arw:focus-visible,.dots button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .shname{display:flex;align-items:center;gap:8px;font-size:14px}
-.actions{display:flex;gap:10px;align-items:center}
+.actions{display:flex;gap:10px;align-items:center;justify-content:center}.linkb{display:inline-flex;align-items:center;gap:8px}.hint{margin:0;padding:0 24px;font-size:13px;line-height:1.4;text-align:center;opacity:.75}
 .btn{background:var(--o);color:#fff;border:0;border-radius:20px;padding:12px 44px;font:700 14px var(--font);cursor:pointer}
 .linkb{background:none;border:1px solid #fff;color:#fff;border-radius:20px;padding:11px 32px;font:700 14px var(--font);cursor:pointer}
 .btn:focus-visible,.linkb:focus-visible,.car:focus-visible,.shname input:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.note{min-height:16px;font-size:13px;padding:0 16px}
-.prev img{width:min(56vw,230px);display:block;border:1px solid #fff;margin:0 auto}
-.prev button,.prev a{display:inline-block;margin:6px 8px 0}
-.prev a,.prev button{color:var(--y);background:none;border:1px solid var(--y);border-radius:99px;padding:6px 14px;font:600 13px var(--font);cursor:pointer;text-decoration:none}
+
+
+
+
 @media (prefers-reduced-motion:reduce){.end{transition:none}}
 </style>
 </head>
@@ -110,10 +114,10 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 <div class="bars" id="bars"></div>
 <div class="end" id="end" aria-hidden="true"><canvas class="fx" id="endfx"></canvas><div class="end-in">
 <div class="car" id="car" tabindex="0" aria-label="Your recap cards. Swipe for more."></div>
-<div class="dots" id="dots" aria-hidden="true"></div>
+<div class="nav" id="nav"><button class="arw" id="eprev" type="button" aria-label="Previous card">&lsaquo;</button><div class="dots" id="dots"></div><button class="arw" id="enext" type="button" aria-label="Next card">&rsaquo;</button></div>
 <label class="shname" id="namesrow"><input type="checkbox" id="names"> Include names</label>
-<div class="actions"><button class="btn" id="share" type="button">Share</button><button class="linkb" id="replay" type="button">Replay</button></div>
-<p class="note" id="note" aria-live="polite"></p><div class="prev" id="preview"></div>
+<div class="actions"><button class="linkb" id="replay" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg><span>Replay</span></button></div>
+<p class="hint">Save the HTML or take a screenshot, then share your recap with the team!</p>
 </div></div>
 <div class="tap" id="prev"></div><div class="tap" id="next"></div>
 </div>
@@ -204,10 +208,14 @@ document.addEventListener('keydown',function(e){if(end.classList.contains('on'))
 document.getElementById('replay').addEventListener('click',function(){show(0)});
 
 /* Recap cards: each one shares on its own as a picture. Names stay out unless the user turns them on. */
-var RECAP=DATA.recap_cards,car=document.getElementById('car'),dots=document.getElementById('dots'),names=document.getElementById('names'),note=document.getElementById('note'),preview=document.getElementById('preview'),ei=0;
+var RECAP=DATA.recap_cards,car=document.getElementById('car'),dots=document.getElementById('dots'),names=document.getElementById('names'),ei=0;
 if(!RECAP.some(function(c){return c.sections_names.length}))document.getElementById('namesrow').style.display='none';
-if(!RECAP.length){car.style.display='none';document.getElementById('share').style.display='none'}
+if(!RECAP.length){car.style.display='none';document.getElementById('nav').style.display='none'}
 function sections(c){return names.checked&&c.sections_names.length?c.sections_names:c.sections}
+var eprev=document.getElementById('eprev'),enext=document.getElementById('enext');
+function arrows(){var many=RECAP.length>1;eprev.style.display=enext.style.display=many?'':'none';eprev.disabled=ei<=0;enext.disabled=ei>=RECAP.length-1}
+function goRecap(i){i=Math.max(0,Math.min(RECAP.length-1,i));var f=car.firstElementChild;if(!f)return;var left=i*(f.getBoundingClientRect().width+14);if(car.scrollTo)car.scrollTo({left:left,behavior:'smooth'});else car.scrollLeft=left}
+eprev.addEventListener('click',function(){goRecap(ei-1)});enext.addEventListener('click',function(){goRecap(ei+1)});
 function isNum(v){return /^(0|[1-9][\d,]*)$/.test(v)}
 function buildRecap(){var left=car.scrollLeft;car.textContent='';dots.textContent='';
  RECAP.forEach(function(c,i){var card=el('section','ec');card.setAttribute('aria-label',c.title);
@@ -219,50 +227,11 @@ function buildRecap(){var left=car.scrollLeft;car.textContent='';dots.textConten
    if(s.lines.length){var r=el('div','er w2');r.appendChild(el('div','el',s.label));var ol=el('ol');s.lines.forEach(function(t,m){ol.appendChild(el('li',null,(m+1)+' '+t))});r.appendChild(ol);x.appendChild(r)}
    else{var q=el('div','er');q.appendChild(el('div','el',s.label));q.appendChild(el('div','ev',s.big));x.appendChild(q)}});card.appendChild(x)}
   card.appendChild(footer('ef'));car.appendChild(card);
-  dots.appendChild(el('i',i===ei?'on':''))});
+  var d=el('button',i===ei?'on':'');d.type='button';d.setAttribute('aria-label','Card '+(i+1));d.addEventListener('click',function(){goRecap(i)});dots.appendChild(d)});
  car.scrollLeft=left;fitEnd()}
-buildRecap();
-function clearShare(){note.textContent='';preview.textContent=''}
-car.addEventListener('scroll',function(){var f=car.firstElementChild;if(!f)return;var i=Math.max(0,Math.min(RECAP.length-1,Math.round(car.scrollLeft/(f.getBoundingClientRect().width+14))));if(i!==ei){ei=i;[].slice.call(dots.children).forEach(function(d,k){d.className=k===ei?'on':''});clearShare();prepare()}});
-names.addEventListener('change',function(){stage.classList.toggle('names',names.checked);buildRecap();clearShare();prepare()});
-function fit(x,text,size,min,maxW,F){x.font='700 '+size+'px '+F;while(x.measureText(text).width>maxW&&size>min){size-=4;x.font='700 '+size+'px '+F}return size}
-function clip(x,t,maxW){t=String(t);if(x.measureText(t).width<=maxW)return t;while(t.length>2&&x.measureText(t+'...').width>maxW)t=t.slice(0,-1);return t+'...'}
-function wrapTitle(x,text,F){var size=100,words=String(text).split(/\s+/).filter(Boolean),lines=[];
- function lay(){x.font='700 '+size+'px '+F;lines=[];var cur='';words.forEach(function(w){var t=cur?cur+' '+w:w;if(cur&&x.measureText(t).width>930){lines.push(cur);cur=w}else cur=t});if(cur)lines.push(cur)}
- lay();while((lines.length>2||lines.some(function(l){return x.measureText(l).width>930}))&&size>48){size-=4;lay()}
- return {size:size,lines:lines}}
-function draw(i){var c=RECAP[i],F=getComputedStyle(document.body).fontFamily,cv=document.createElement('canvas');cv.width=1080;cv.height=1920;var x=cv.getContext('2d');
- x.fillStyle='#000';x.fillRect(0,0,1080,1920);
- function rule(y){x.save();x.globalAlpha=.18;x.fillStyle='white';x.fillRect(75,y,930,2);x.restore()}
- function dim(a){x.globalAlpha=a}
- x.textAlign='left';x.fillStyle='#fff';dim(.7);x.font='600 34px '+F;x.fillText('Quick recap '+DATA.year,75,165);dim(1);
- var tt=wrapTitle(x,c.title,F);x.fillStyle='#fff';x.font='700 '+tt.size+'px '+F;tt.lines.forEach(function(l,q){x.fillText(clip(x,l,930),75,300+q*tt.size*1.1)});
- var list=sections(c),hero=null,rest=[];
- list.forEach(function(s){if(!hero&&!s.wide&&!s.lines.length)hero=s;else rest.push(s)});
- var y=420+(tt.lines.length-1)*tt.size*1.1;
- if(hero){var size=fit(x,hero.big,isNum(hero.big)?330:170,60,930,F);x.fillStyle=ORANGE;x.fillText(clip(x,hero.big,930),75,y+size*.85);x.fillStyle='#fff';dim(.8);x.font='500 44px '+F;x.fillText(clip(x,hero.label,930),75,y+size*.85+86);dim(1);y+=size+166}
- y+=40;rule(y);
- rest.forEach(function(s){
-  if(s.lines.length){x.fillStyle='#fff';dim(.85);x.font='600 40px '+F;x.fillText(clip(x,s.label,930),75,y+84);dim(1);x.fillStyle=YELLOW;x.font='700 56px '+F;s.lines.forEach(function(t,q){var line=(q+1)+' '+t;if(x.measureText(line).width>930){while(line.length>4&&x.measureText(line+'...').width>930)line=line.slice(0,-1);line+='...'}x.fillText(line,75,y+160+q*72)});y+=130+72*s.lines.length}
-  else{x.font='500 42px '+F;var lab=clip(x,s.label,520),lw=x.measureText(lab).width;x.fillStyle='#fff';dim(.8);x.fillText(lab,75,y+92);dim(1);var room=930-lw-50;fit(x,s.big,92,40,room,F);x.fillStyle=YELLOW;x.textAlign='right';x.fillText(clip(x,s.big,room),1005,y+92);x.textAlign='left';y+=150}
-  rule(y)});
- x.fillStyle='#fff';dim(.65);x.textAlign='left';x.font='600 34px '+F;x.fillText('Made with AWS Quick',75,1846);dim(1);return cv}
-var ready=null;
-function prepare(){var key=ei+(names.checked?'n':'y'),cv;try{cv=draw(ei)}catch(err){ready=null;return}
- cv.toBlob(function(blob){if(blob)ready={key:key,blob:blob}},'image/png')}
-function savePreview(blob,why){preview.textContent='';var url=URL.createObjectURL(blob),img=el('img'),box=el('div');img.alt='Your share card';img.src=url;preview.appendChild(img);
- var a=el('a',null,'Save');a.href=url;a.download='quick-recap-'+(ei+1)+'.png';box.appendChild(a);
- var o=el('a',null,'Open');o.href=url;o.target='_blank';o.rel='noopener';box.appendChild(o);
- if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){var c=el('button',null,'Copy');c.type='button';c.addEventListener('click',function(){navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(function(){note.textContent='Copied. Paste it where you want to share.'},function(){note.textContent='Copy is blocked here. Press and hold the picture, or use Save.'})});box.appendChild(c)}
- preview.appendChild(box);note.textContent=why||'Sharing is not available here. Copy or save the picture, or press and hold it.'}
-function shareBlob(blob){var file=new File([blob],'quick-recap-'+(ei+1)+'.png',{type:'image/png'});
- if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:'My '+DATA.year+' Quick recap'}).then(clearShare,function(e){if(e&&e.name==='AbortError')clearShare();else savePreview(blob)})}
- else{savePreview(blob)}}
-document.getElementById('share').addEventListener('click',function(){var key=ei+(names.checked?'n':'y');preview.textContent='';
- if(ready&&ready.key===key){note.textContent='';shareBlob(ready.blob);return}
- note.textContent='Making your picture...';var cv;try{cv=draw(ei)}catch(err){note.textContent='Could not make the picture here: '+(err&&err.message?err.message:'unknown error');return}
- cv.toBlob(function(blob){if(!blob){note.textContent='Could not make the picture here.';return}shareBlob(blob)},'image/png')});
-prepare();
+buildRecap();arrows();
+car.addEventListener('scroll',function(){var f=car.firstElementChild;if(!f)return;var i=Math.max(0,Math.min(RECAP.length-1,Math.round(car.scrollLeft/(f.getBoundingClientRect().width+14))));if(i!==ei){ei=i;[].slice.call(dots.children).forEach(function(d,k){d.className=k===ei?'on':''});arrows()}});
+names.addEventListener('change',function(){stage.classList.toggle('names',names.checked);buildRecap();});
 fitAll();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);
 var rz=0;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(fitAll,120)});

@@ -197,6 +197,18 @@ class TestShippedTemplate(unittest.TestCase):
         self.assertIn("prefers-reduced-motion:no-preference", page)
         self.assertIn("prefers-reduced-motion", template_script())
 
+    def test_end_screen_can_reach_every_recap_card(self) -> None:
+        page = template_text()
+        for name in ("eprev", "enext"):
+            self.assertIn(f'id="{name}"', page)
+        self.assertIn("goRecap", template_script())
+
+    def test_page_has_no_share_or_copy_button(self) -> None:
+        page = template_text()
+        self.assertNotIn('id="share"', page)
+        self.assertNotIn("navigator.share", page)
+        self.assertNotIn("navigator.clipboard", page)
+
     def test_page_names_ember_first_with_no_font_file(self) -> None:
         page = template_text()
         self.assertIn("'Ember Modern Display'", page)
